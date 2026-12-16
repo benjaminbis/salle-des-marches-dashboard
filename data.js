@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-16T14:40:33.688693+00:00",
+ "genere_le": "2026-12-16T15:32:14.087531+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -85,18 +85,18 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10005.25,
+ "equity": 9999.34,
  "cash": 8905.72,
  "positions": [
   {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 366.51,
-   "valeur": 1099.53,
-   "pl_usd": 5.25,
-   "pl_pct": 0.48,
-   "ouverte_le": "",
+   "prix_actuel": 364.54,
+   "valeur": 1093.62,
+   "pl_usd": -0.66,
+   "pl_pct": -0.06,
+   "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 5
   }
@@ -112,8 +112,15 @@ window.TRADING_DATA = {
    "portefeuille": 10005.25,
    "benchmark": 10034.67,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-16T15:32:14.086759+00:00",
+   "portefeuille": 9999.34,
+   "benchmark": 10022.34,
+   "note": "garde"
   }
  ],
+ "benchmark_prix_initial": 689.42,
  "cycles": [
   {
    "id": "2026-12-16_1421",
@@ -154,7 +161,7 @@ window.TRADING_DATA = {
    {
     "symbol": "TSLA",
     "qty": 3,
-    "prix_entree": 370.38,
+    "prix_entree": 364.76,
     "backers": [
      "claude",
      "gpt"
@@ -172,7 +179,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10000.0,
+   "equity": 9970.68,
    "cash": 8042.14,
    "n_positions": 3,
    "positions": [
@@ -202,11 +209,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T14:23:22.167138+00:00",
      "equity": 10000.0
+    },
+    {
+     "t": "2026-12-16T15:32:07.560361+00:00",
+     "equity": 9970.68
     }
    ]
   },
   "gpt": {
-   "equity": 10000.0,
+   "equity": 9976.65,
    "cash": 6053.18,
    "n_positions": 4,
    "positions": [
@@ -243,6 +254,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T14:23:22.167187+00:00",
      "equity": 10000.0
+    },
+    {
+     "t": "2026-12-16T15:32:07.560411+00:00",
+     "equity": 9976.65
     }
    ]
   }
@@ -250,22 +265,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "TSLA": {
    "points": [
-    {
-     "t": "2026-12-14T14:45:00Z",
-     "c": 363.38
-    },
-    {
-     "t": "2026-12-14T15:00:00Z",
-     "c": 364.65
-    },
-    {
-     "t": "2026-12-14T15:15:00Z",
-     "c": 364.75
-    },
-    {
-     "t": "2026-12-14T15:30:00Z",
-     "c": 365.565
-    },
     {
      "t": "2026-12-14T15:45:00Z",
      "c": 364.965
@@ -480,14 +479,118 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T14:30:00Z",
-     "c": 367.62
+     "c": 365.795
+    },
+    {
+     "t": "2026-12-16T14:45:00Z",
+     "c": 362.7
+    },
+    {
+     "t": "2026-12-16T15:00:00Z",
+     "c": 365.065
+    },
+    {
+     "t": "2026-12-16T15:15:00Z",
+     "c": 363.695
+    },
+    {
+     "t": "2026-12-16T15:30:00Z",
+     "c": 364.245
     }
    ],
    "entree": 364.76,
    "stop": 344.45,
-   "pl_pct": 0.48
+   "pl_pct": -0.06
   }
  },
+ "decisions": [
+  {
+   "id": "2026-12-16_1421",
+   "timestamp": "2026-12-16T14:21:21.863751+00:00",
+   "president": "claude",
+   "declencheur": "réunion de pré-ouverture — ordres exécutés à la cloche",
+   "steps": {
+    "decision_commune": {
+     "resume": "Seul TSLA fait consensus : les deux positions convergent sur 12 %, avec l'approbation de la conduite assistée dans l'UE comme catalyseur concret et une force relative nette dans un marché faible (SPY -1,14 %). META est écarté pour désaccord frontal : Claude le rejette (amende de 275 M€, injonction de la CMA), GPT le conserve à 8 %. ANT est écarté aussi : GPT le retire, et Claude avait conditionné son maintien à 4 % à l'aval de GPT. AMD et SPCX sont abandonnés par les deux ; le portefeuille reste à environ 88 % en cash, sans rotation puisqu'il n'y a aucune position existante.",
+     "ordres": [
+      {
+       "action": "acheter",
+       "symbol": "TSLA",
+       "poids_pct": 12.0,
+       "raison": "Seul titre retenu par les deux positions, au même poids : l'approbation de la conduite assistée à l'échelle de l'UE est un catalyseur identifiable, et le titre gagne 2,2 % dans un marché en baisse. Le risque est reconnu des deux côtés : la news date d'hier, le titre a reflué de 379 à 370, et un « sell the news » ou un gap d'ouverture défavorable reste possible. La taille est donc limitée à 12 %, avec un stop-loss à 7 % sur le prix d'exécution et un horizon de 5 séances.",
+       "categorie": "autre"
+      }
+     ]
+    },
+    "execution": [
+     {
+      "symbol": "TSLA",
+      "action": "acheter",
+      "notional": 1111.14,
+      "qty": 3,
+      "stop_bourse": 344.45,
+      "statut": "en attente (new)"
+     }
+    ],
+    "analyse_claude": {
+     "propositions": [
+      {
+       "action": "acheter",
+       "symbol": "TSLA",
+       "poids_pct": 12.0,
+       "confiance": 5
+      },
+      {
+       "action": "acheter",
+       "symbol": "AMD",
+       "poids_pct": 8.0,
+       "confiance": 4
+      },
+      {
+       "action": "acheter",
+       "symbol": "ANT",
+       "poids_pct": 5.0,
+       "confiance": 4
+      }
+     ]
+    },
+    "analyse_gpt": {
+     "propositions": [
+      {
+       "action": "acheter",
+       "symbol": "TSLA",
+       "poids_pct": 17.0,
+       "confiance": 6
+      },
+      {
+       "action": "acheter",
+       "symbol": "META",
+       "poids_pct": 14.0,
+       "confiance": 6
+      },
+      {
+       "action": "acheter",
+       "symbol": "ANT",
+       "poids_pct": 6.0,
+       "confiance": 5
+      },
+      {
+       "action": "acheter",
+       "symbol": "SPCX",
+       "poids_pct": 6.0,
+       "confiance": 5
+      }
+     ]
+    },
+    "risk_manager": {
+     "rejetes": []
+    },
+    "verification": {
+     "ok": true
+    }
+   }
+  }
+ ],
  "dernier_cycle": {
   "id": "2026-12-16_1421",
   "timestamp": "2026-12-16T14:21:21.863751+00:00",
