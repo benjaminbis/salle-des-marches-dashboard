@@ -1113,5 +1113,52 @@ window.TRADING_DATA = {
    "PFE",
    "SPCX"
   ]
- }
+ },
+ "veille": [
+  {
+   "t": "2026-12-16T14:40:33.809256+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "AMD à +5,37% sur la journée, mouvement de ±5% ou plus sur un titre suivi."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": ""
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-16T15:32:13.813779+00:00",
+   "haiku": null,
+   "sonnet": {
+    "reveil": false,
+    "raison": ""
+   },
+   "note": "ronde horaire"
+  },
+  {
+   "t": "2026-12-16T15:45:20.831752+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "AMD +5,5% sur un titre suivi (seuil ±5%). Les candidats scanner (XENE, WOR, ALKS, etc.) ont des mouvements ≥8%, mais aucune news ne les explique."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": ""
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-16T15:55:36.067905+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "AMD +5,68% sur un titre suivi (seuil ±5%). Les autres signaux ne se déclenchent pas : positions dans ±3%, SPY +0,27%, aucune news de résultats, fusion ou enquête sur un titre suivi, et les mouvements"
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": ""
+   },
+   "note": ""
+  }
+ ]
 };

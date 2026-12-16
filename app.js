@@ -312,7 +312,8 @@
       const faits = lignes.filter((l) => l.fait).map((l) => `${etiquette(l.fait)} <b>${esc(l.symbol)}</b>`).join(" ");
       return { t: c.timestamp, reunion: true, faits,
         titre: faits || '<span class="tag hold">RIEN</span> Aucun ordre passé',
-        note: `réunion présidée par ${esc(NOMS[c.president] || c.president)}`,
+        note: (/urgence/.test(c.declencheur || "") ? "🔔 réunion d'urgence demandée par Sonnet, " : "réunion ") +
+          `présidée par ${esc(NOMS[c.president] || c.president)}`,
         corps: `${dec ? `<p>${esc(dec.resume)}</p>` : ""}
           ${lignes.length ? `<div class="defile"><table class="decisions"><thead><tr><th>Action</th><th>Claude proposait</th><th>GPT proposait</th><th>Décision finale</th><th>Pourquoi</th></tr></thead>
           <tbody>${lignes.map((l) => `<tr><td><b>${esc(l.symbol)}</b></td><td>${avisIA(l.claude)}</td><td>${avisIA(l.gpt)}</td>
@@ -335,6 +336,37 @@
       `<details class="entree" ${e === ouverteParDefaut ? "open" : ""}><summary><span class="quand">${fmtDate(e.t)}</span>
         <span>${e.titre}</span> <span class="muted">${e.note}</span></summary>${e.corps}</details>`).join("")
       || "<p class='empty'>Aucune décision pour l'instant.</p>";
+  }
+
+  // ================= La garde : Haiku puis Sonnet =================
+  const issueVeille = (v) => {
+    if (v.haiku && !v.haiku.suspect) return "Haiku n'a réveillé personne";
+    const debut = v.haiku ? "Haiku a réveillé Sonnet" : v.note === "ronde horaire" ? "Sonnet a fait sa ronde de l'heure" : "";
+    if (!v.sonnet) return debut ? debut + ", qui n'a pas pu répondre" : "Pas de vérification";
+    return debut + (v.sonnet.reveil ? " → Sonnet a réveillé Claude et GPT" : " → Sonnet a laissé dormir Claude et GPT");
+  };
+
+  function afficherVeille() {
+    const veille = [...(D.veille || [])].reverse(), el = $("veille");
+    if (!veille.length) {
+      $("r-veille").textContent = "Rien d'enregistré pour l'instant";
+      el.innerHTML = "<p class='empty'>Les avis apparaîtront au prochain passage du robot.</p>";
+      return;
+    }
+    const d = veille[0];
+    $("r-veille").textContent = `${fmtDate(d.t)} · ${issueVeille(d)}`;
+    $("r-veille-n").textContent = (d.sonnet && d.sonnet.raison && "Sonnet : " + d.sonnet.raison)
+      || (d.haiku && d.haiku.raison && "Haiku : " + d.haiku.raison) || d.note || "";
+    const haiku = (v) => v.haiku
+      ? `<span class="tag ${v.haiku.suspect ? "ext" : "hold"}">${v.haiku.suspect ? "RÉVEILLE SONNET" : "LAISSE DORMIR SONNET"}</span><p>${esc(v.haiku.raison)}</p>`
+      : `<span class="muted">${v.note === "ronde horaire" ? "Pas consulté : une fois par heure, Sonnet vérifie tout directement" : "—"}</span>`;
+    const sonnet = (v) => v.sonnet
+      ? `<span class="tag ${v.sonnet.reveil ? "ext" : "hold"}">${v.sonnet.reveil ? "RÉVEILLE CLAUDE ET GPT" : "LAISSE DORMIR"}</span><p>${esc(v.sonnet.raison || "Raison non enregistrée.")}</p>`
+      : `<span class="muted">${v.haiku && !v.haiku.suspect ? "Pas réveillé" : esc(v.note || "—")}</span>`;
+    const table = (l) => `<div class="defile"><table class="veille"><thead><tr><th>Passage</th><th>Haiku (premier regard)</th><th>Sonnet (vérifie)</th><th>Qui a réveillé qui</th></tr></thead>
+      <tbody>${l.map((v) => `<tr><td>${fmtDate(v.t)}</td><td>${haiku(v)}</td><td>${sonnet(v)}</td><td><b>${issueVeille(v)}</b></td></tr>`).join("")}</tbody></table></div>`;
+    el.innerHTML = table(veille.slice(0, 5)) + (veille.length > 5
+      ? `<details class="detail"><summary>Voir les passages précédents (${veille.length - 5})</summary>${table(veille.slice(5))}</details>` : "");
   }
 
   function afficherScores() {
@@ -425,6 +457,7 @@
 
   afficherPositions();
   afficherDecisions();
+  afficherVeille();
   afficherScores();
   renderCycle(D.dernier_cycle);
 

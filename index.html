@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <title>Salle des Marchés IA</title>
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body class="viz-root">
   <div class="wrap">
@@ -28,6 +28,7 @@
         <div><span class="r-label">Dernier ordre</span><b id="r-decision"></b><span class="muted" id="r-decision-t"></span></div>
         <div><span class="r-label">En tête</span><b id="r-tete"></b><span class="muted" id="r-tete-n"></span></div>
         <div><span class="r-label">Prochaine réunion</span><b id="r-reunion"></b><span class="muted">des deux IA</span></div>
+        <div class="large"><span class="r-label">Dernière surveillance (Haiku et Sonnet)</span><b id="r-veille"></b><span class="muted" id="r-veille-n"></span></div>
       </div>
       <div class="barre">
         <div id="vues-total"></div>
@@ -48,6 +49,12 @@
       <h2>Toutes les décisions <span class="hint">· la plus récente en premier, clique pour ouvrir</span></h2>
       <div id="decision"></div>
       <details class="detail"><summary>Lire le débat complet de la dernière réunion <span class="hint" id="cycle-meta"></span></summary><div class="agents" id="cycle"></div></details>
+    </section>
+
+    <section class="card section">
+      <h2>Haiku et Sonnet : la garde entre les réunions</h2>
+      <p class="muted">Haiku regarde vite si quelque chose cloche. Si oui, Sonnet vérifie et peut réveiller Claude et GPT pour une réunion d'urgence. Eux deux n'achètent et ne vendent jamais.</p>
+      <div id="veille"></div>
     </section>
 
     <section class="card section">
@@ -76,8 +83,8 @@
 
   <script src="data.js"></script>
   <script src="live.js"></script>
-  <script src="graph.js?v=3"></script>
-  <script src="flux.js?v=3"></script>
-  <script src="app.js?v=4"></script>
+  <script src="graph.js?v=5"></script>
+  <script src="flux.js?v=5"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

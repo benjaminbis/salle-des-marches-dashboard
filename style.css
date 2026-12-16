@@ -203,3 +203,10 @@ h2.groupe { margin: 28px 0 12px; }
 .decisions { min-width: 720px; }
 .decisions td { vertical-align: top; }
 .decisions .pourquoi { width: 45%; }
+.recap > .large { grid-column: 1 / -1; }
+
+/* La garde : Haiku et Sonnet */
+.veille { min-width: 700px; }
+.veille td { vertical-align: top; }
+.veille td:nth-child(2), .veille td:nth-child(3) { width: 34%; }
+.veille td p { margin-top: 4px; }
