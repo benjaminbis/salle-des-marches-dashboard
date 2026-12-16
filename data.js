@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-16T16:46:42.190490+00:00",
+ "genere_le": "2026-12-16T16:55:40.727728+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -15,11 +15,12 @@ window.TRADING_DATA = {
   },
   "style": "swing",
   "style_info": {
-   "label": "Swing court (1–5 jours, prolongeable)",
-   "description": "Une position est tenue 5 jours de bourse. À l'échéance, les agents peuvent décider de la prolonger de 2 jours (gestionnaire propose, risk manager accorde), au maximum 2 fois — jamais plus de 9 jours au total.",
-   "max_jours_position": 5,
-   "prolongation_jours": 2,
-   "prolongations_max": 2
+   "label": "Swing (1–7 jours, prolongeable jusqu'à 15, exceptionnellement au-delà)",
+   "description": "Une position est tenue 7 jours de bourse, mais peut être vendue à tout moment avant (2 heures comme 5 jours). À l'échéance, les agents peuvent la prolonger de 4 jours (gestionnaire propose, risk manager accorde) : jusqu'à 15 jours sur catalyseur concret, et au-delà (plafond absolu 23 jours) uniquement à titre EXCEPTIONNEL, pour une position gagnante dont le potentiel paraît loin d'être épuisé.",
+   "max_jours_position": 7,
+   "prolongation_jours": 4,
+   "prolongations_normales": 2,
+   "prolongations_max": 4
   },
   "watchlist": [
    "AAPL",
@@ -29,7 +30,13 @@ window.TRADING_DATA = {
    "AMZN",
    "GOOGL",
    "META",
-   "AMD"
+   "AMD",
+   "JPM",
+   "XOM",
+   "LLY",
+   "UNH",
+   "WMT",
+   "CAT"
   ],
   "capital_initial": 10000,
   "models": {
@@ -77,52 +84,53 @@ window.TRADING_DATA = {
     "prolongations_max": 0
    },
    "swing": {
-    "label": "Swing court (1–5 jours, prolongeable)",
-    "description": "Une position est tenue 5 jours de bourse. À l'échéance, les agents peuvent décider de la prolonger de 2 jours (gestionnaire propose, risk manager accorde), au maximum 2 fois — jamais plus de 9 jours au total.",
-    "max_jours_position": 5,
-    "prolongation_jours": 2,
-    "prolongations_max": 2
+    "label": "Swing (1–7 jours, prolongeable jusqu'à 15, exceptionnellement au-delà)",
+    "description": "Une position est tenue 7 jours de bourse, mais peut être vendue à tout moment avant (2 heures comme 5 jours). À l'échéance, les agents peuvent la prolonger de 4 jours (gestionnaire propose, risk manager accorde) : jusqu'à 15 jours sur catalyseur concret, et au-delà (plafond absolu 23 jours) uniquement à titre EXCEPTIONNEL, pour une position gagnante dont le potentiel paraît loin d'être épuisé.",
+    "max_jours_position": 7,
+    "prolongation_jours": 4,
+    "prolongations_normales": 2,
+    "prolongations_max": 4
    }
   }
  },
- "equity": 9994.62,
+ "equity": 10005.43,
  "cash": 7766.42,
  "positions": [
   {
    "symbol": "ALKS",
    "qty": 10.0,
    "prix_entree": 65.42,
-   "prix_actuel": 65.5,
-   "valeur": 655.0,
-   "pl_usd": 0.8,
-   "pl_pct": 0.12,
+   "prix_actuel": 65.775,
+   "valeur": 657.75,
+   "pl_usd": 3.55,
+   "pl_pct": 0.54,
    "ouverte_le": "2026-12-16T16:46:39.027235+00:00",
    "prolongations": 0,
-   "echeance_jours": 5
+   "echeance_jours": 7
   },
   {
    "symbol": "FRVO",
    "qty": 30.0,
    "prix_entree": 16.17,
-   "prix_actuel": 16.1899,
-   "valeur": 485.697,
-   "pl_usd": 0.597,
-   "pl_pct": 0.12,
+   "prix_actuel": 16.42,
+   "valeur": 492.6,
+   "pl_usd": 7.5,
+   "pl_pct": 1.55,
    "ouverte_le": "2026-12-16T16:46:41.625127+00:00",
    "prolongations": 0,
-   "echeance_jours": 5
+   "echeance_jours": 7
   },
   {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 362.7,
-   "valeur": 1088.1,
-   "pl_usd": -6.18,
-   "pl_pct": -0.56,
+   "prix_actuel": 362.93,
+   "valeur": 1088.79,
+   "pl_usd": -5.49,
+   "pl_pct": -0.5,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
-   "echeance_jours": 5
+   "echeance_jours": 7
   }
  ],
  "equity_history": [
@@ -177,6 +185,12 @@ window.TRADING_DATA = {
    "t": "2026-12-16T16:44:10.283798+00:00",
    "portefeuille": 9994.62,
    "benchmark": 10041.05
+  },
+  {
+   "t": "2026-12-16T16:55:40.726660+00:00",
+   "portefeuille": 10005.43,
+   "benchmark": 10035.75,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -275,7 +289,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 9955.17,
+   "equity": 9966.72,
    "cash": 6772.48,
    "n_positions": 5,
    "positions": [
@@ -347,11 +361,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T16:46:41.805241+00:00",
      "equity": 9955.17
+    },
+    {
+     "t": "2026-12-16T16:55:27.402300+00:00",
+     "equity": 9966.72
     }
    ]
   },
   "gpt": {
-   "equity": 9936.22,
+   "equity": 9951.99,
    "cash": 4527.3,
    "n_positions": 6,
    "positions": [
@@ -430,6 +448,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T16:46:41.805293+00:00",
      "equity": 9936.22
+    },
+    {
+     "t": "2026-12-16T16:55:27.402341+00:00",
+     "equity": 9951.99
     }
    ]
   }
@@ -647,12 +669,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T16:45:00Z",
-     "c": 65.34
+     "c": 65.84
     }
    ],
    "entree": 65.42,
    "stop": 60.81,
-   "pl_pct": 0.12
+   "pl_pct": 0.54
   },
   "FRVO": {
    "points": [
@@ -862,12 +884,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T16:45:00Z",
-     "c": 16.115
+     "c": 16.435
     }
    ],
    "entree": 16.17,
    "stop": 15.05,
-   "pl_pct": 0.12
+   "pl_pct": 1.55
   },
   "TSLA": {
    "points": [
@@ -1101,12 +1123,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T16:45:00Z",
-     "c": 362.29
+     "c": 363.185
     }
    ],
    "entree": 364.76,
    "stop": 344.45,
-   "pl_pct": -0.56
+   "pl_pct": -0.5
   }
  },
  "decisions": [
@@ -1385,6 +1407,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "TSLA (-0,86 % depuis l'entrée) et le marché (SPY +0,31 %) sont calmes, et aucun résultat n'est imminent. XENE a fait son mouvement de +23,6 % avant l'ouverture et recule de 2,15 % depuis, donc le gain n'est plus accessible. ALKS ne gagne que 6,13 % depuis l'ouverture, sous le seuil de 8 %, et l'essentiel de sa hausse est déjà passé : le comité la verra à sa prochaine réunion fixe."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-16T16:55:40.024089+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "ALKS (+23,24 %) et FRVO (+21,27 %) sont des positions qui ont varié de plus de 3 % aujourd'hui, avec des news identifiables (résultats Phase 2 positifs pour ALKS, engagement de 4,8 Md$ du DOE pour FRVO). Signaux d'opportunité aussi : XENE (+22,93 %, résultats Phase 3 positifs) et AG (-13,1 %, acquisition d'Endeavour Silver)."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "ALKS et FRVO affichent +23 % et +21 % sur le jour, mais le comité les a achetées il y a environ 11 minutes, après le mouvement : leur P/L depuis l'entrée est de +0,5 % et +1,5 %, et TSLA est à -0,5 %. Parmi les candidats, XENE (-2,7 % depuis l'ouverture) et AG (-3,8 %) ont fait leur mouvement pendant la nuit, et les autres (EXK, CBRS, SNDK, RKLB) n'ont pas de catalyseur majeur. Aucun résultat n'est imminent et le marché est calme."
    },
    "note": ""
   }
