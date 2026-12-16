@@ -14,6 +14,7 @@ window.Flux = (function () {
   const code = (s) => (s.includes("/") ? "BINANCE:" + s.split("/")[0] + "USDT" : s);
   const noms = {};       // code Finnhub -> notre symbole
   const introuvables = new Set();
+  let refusee = false;   // Finnhub ne reconnaît plus la clé : pas de direct, on le dit
 
   function recevoir(s, p, t) {
     const a = prix[s];
@@ -54,7 +55,7 @@ window.Flux = (function () {
   }
 
   async function demander() {
-    if (document.visibilityState !== "visible" || Date.now() < pause) return;
+    if (refusee || document.visibilityState !== "visible" || Date.now() < pause) return;
     // d'abord un prix pour chaque titre, puis un tour sur deux pour nos positions
     const tous = [...prioritaires, ...autres];
     if (!tous.length) return;
@@ -65,6 +66,7 @@ window.Flux = (function () {
     try {
       const r = await fetch(`https://finnhub.io/api/v1/quote?symbol=${encodeURIComponent(code(s))}&token=${token}`);
       if (r.status === 429) { pause = Date.now() + 20000; return; }
+      if (r.status === 401 || r.status === 403) { refusee = true; if (ws) { ws.onclose = null; ws.close(); } surPrix(null); return; }
       const q = await r.json();
       // Sans prix, on ne redemande pas ce symbole à chaque tour : les autres attendraient.
       if (!q || !q.c) { if (sans) { introuvables.add(s); autres = autres.filter((x) => x !== s); } return; }
@@ -77,7 +79,8 @@ window.Flux = (function () {
   }
 
   return {
-    actif: !!token,
+    get actif() { return !!token && !refusee; },
+    get refusee() { return refusee; },
     prix,
     suivre(prio, reste) {
       prioritaires = [...new Set(prio)];
@@ -92,6 +95,7 @@ window.Flux = (function () {
         await demander();
         // au démarrage, on remplit vite les prix manquants
         const manque = [...prioritaires, ...autres].some((s) => (!prix[s] || !prix[s].veille) && !introuvables.has(s));
+        if (refusee) return;
         setTimeout(boucle, manque && Date.now() >= pause ? 500 : 5000);
       };
       boucle();

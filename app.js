@@ -190,7 +190,7 @@
   function etat() {
     const el = $("etat"), age = Math.max(0, Math.round((Date.now() - dernierPrix()) / 1000));
     let classe = "", texte;
-    if (!Flux.actif) texte = `Prix relevés par le robot à ${fmtHeure(D.genere_le)} (pas de direct ici)`;
+    if (!Flux.actif) texte = `Prix relevés par le robot à ${fmtHeure(D.genere_le)} (${Flux.refusee ? "direct coupé : clé de prix refusée" : "pas de direct ici"})`;
     else if (age < 60) { classe = "direct"; texte = `En direct · dernier prix il y a ${age} s`; }
     else if (ouverte(Date.now())) { classe = "attente"; texte = dernierPrix() ? `Dernier prix reçu à ${fmtHeure(dernierPrix())}` : "Connexion au direct…"; }
     else texte = `Bourse fermée · rouvre ${prochaineOuverture()}`;
