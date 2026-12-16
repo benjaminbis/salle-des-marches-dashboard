@@ -556,20 +556,29 @@
   let quotesT = null;
 
   function applyLive(D) {
-    if (!quotesT || !D.positions || !D.positions.length) return D;
+    if (!quotesT) return D;
     const d = JSON.parse(JSON.stringify(D));
-    let total = d.cash || 0;
-    d.positions.forEach((p) => {
-      const q = quotes[p.symbol];
-      if (q) {
-        p.prix_actuel = q;
-        p.valeur = Math.round(p.qty * q * 100) / 100;
-        p.pl_usd = Math.round((q - p.prix_entree) * p.qty * 100) / 100;
-        p.pl_pct = Math.round((q / p.prix_entree - 1) * 10000) / 100;
-      }
-      total += p.valeur;
+    if (d.positions && d.positions.length) {
+      let total = d.cash || 0;
+      d.positions.forEach((p) => {
+        const q = quotes[p.symbol];
+        if (q) {
+          p.prix_actuel = q;
+          p.valeur = Math.round(p.qty * q * 100) / 100;
+          p.pl_usd = Math.round((q - p.prix_entree) * p.qty * 100) / 100;
+          p.pl_pct = Math.round((q / p.prix_entree - 1) * 10000) / 100;
+        }
+        total += p.valeur;
+      });
+      d.equity = Math.round(total * 100) / 100;
+    }
+    // Les fantômes vivent aussi : réévalués aux mêmes prix en direct.
+    Object.values(d.fantomes || {}).forEach((f) => {
+      if (!f.positions || !f.positions.length) return;
+      let eq = f.cash || 0;
+      f.positions.forEach((p) => { eq += p.qty * (quotes[p.symbol] || p.prix_entree); });
+      f.equity = Math.round(eq * 100) / 100;
     });
-    d.equity = Math.round(total * 100) / 100;
     d.live = quotesT;
     return d;
   }
@@ -595,15 +604,20 @@
     if (token) {
       const tick = async () => {
         if (document.visibilityState !== "visible") return;
-        const pos = currentD.positions || [];
-        if (!pos.length) return;
+        // Les titres du portefeuille réel + ceux des deux fantômes (dédupliqués).
+        const syms = [];
+        (currentD.positions || []).forEach((p) => syms.push(p.symbol));
+        Object.values(currentD.fantomes || {}).forEach((f) =>
+          (f.positions || []).forEach((p) => syms.push(p.symbol)));
+        const uniques = [...new Set(syms)].slice(0, 10);
+        if (!uniques.length) return;
         let recu = false;
-        for (const p of pos.slice(0, 8)) {
+        for (const sym of uniques) {
           try {
             const r = await fetch("https://finnhub.io/api/v1/quote?symbol="
-              + encodeURIComponent(p.symbol) + "&token=" + token);
+              + encodeURIComponent(sym) + "&token=" + token);
             const q = await r.json();
-            if (q && q.c) { quotes[p.symbol] = q.c; recu = true; }
+            if (q && q.c) { quotes[sym] = q.c; recu = true; }
           } catch (e) { /* on garde le dernier prix connu */ }
         }
         if (recu) {
