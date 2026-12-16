@@ -247,7 +247,14 @@
         `<div class="agent-card"><div class="agent-head"><span class="dot ${a.par}"></span>${esc(NOMS[a.par] || a.par)}</div>
          <p>${esc(a.analyse)}</p>
          ${(a.regles_a_ajouter || []).map((r) => `<p class="muted">➕ propose : ${esc(r)}</p>`).join("")}
-         ${(a.regles_a_retirer || []).map((r) => `<p class="muted">➖ retirer : ${esc(r)}</p>`).join("")}</div>`).join("")}</div>`;
+         ${(a.regles_a_retirer || []).map((r) => `<p class="muted">➖ retirer : ${esc(r)}</p>`).join("")}</div>`).join("")}</div>
+      ${(b.occasions && b.occasions.length) ? `
+      <h3 style="margin:14px 0 6px">👁 Occasions vues mais non prises — le verdict</h3>
+      <table><thead><tr><th>Action</th><th>Vu à</th><th>Clôture</th><th>Depuis</th><th>Pourquoi pas prise</th></tr></thead>
+      <tbody>${b.occasions.map((o) =>
+        `<tr><td><strong>${esc(o.symbol)}</strong></td><td>${fmtEUR(o.prix_quand_vu)}</td><td>${fmtEUR(o.prix_en_cloture)}</td>
+         <td class="${cls(o.variation_depuis_pct)}">${fmtPct(o.variation_depuis_pct)}</td>
+         <td class="muted">${esc(o.statut)}</td></tr>`).join("")}</tbody></table>` : ""}`;
     h.closest(".card").after(card);
   }
 
