@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-16T11:20:34.761490+00:00",
+ "genere_le": "2026-12-16T11:39:33.763525+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -88,6 +88,8 @@ window.TRADING_DATA = {
  "cycles": [],
  "incidents": [],
  "lecons": [],
+ "playbook": [],
+ "dernier_bilan": null,
  "score": {
   "stats": {
    "claude": {
@@ -112,5 +114,6 @@ window.TRADING_DATA = {
   "trades_ouverts": [],
   "derniers_trades": []
  },
+ "graphes_positions": {},
  "dernier_cycle": null
 };

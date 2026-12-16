@@ -1,12 +1,8 @@
-/* Dashboard — rend tout à partir de window.TRADING_DATA (généré par le moteur). */
+/* Dashboard — rend tout à partir de window.TRADING_DATA (généré par le moteur).
+   La page se ré-actualise toute seule toutes les 30 s (en ligne). */
 (function () {
-  const D = window.TRADING_DATA;
-  if (!D) {
-    document.querySelector(".wrap").innerHTML =
-      "<div class='card'><p class='empty'>Aucune donnée. Lance d'abord un cycle : " +
-      "<code>python3 -m engine.cycle --demo</code></p></div>";
-    return;
-  }
+  function render(D) {
+  document.querySelectorAll(".dyn-card").forEach((e) => e.remove());
 
   const fmtEUR = (v) => v.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " $";
   const fmtPct = (v, signe = true) =>
@@ -170,6 +166,13 @@
           <td class="num-col">${poids} %</td>
           <td class="num-col">${jours} j${ech ? " / " + ech + " j" : ""}${prol}</td></tr>`;
       }).join("")}</tbody></table>`;
+    const g = D.graphes_positions || {};
+    const graphes = D.positions
+      .filter((p) => g[p.symbol] && (g[p.symbol].points || []).length > 1)
+      .map((p) => miniChart(p, g[p.symbol])).join("");
+    if (graphes) {
+      posEl.innerHTML += `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:14px">${graphes}</div>`;
+    }
   }
 
   // ---- Dernier cycle ----
@@ -193,17 +196,41 @@
   // ---- Leçons retenues (mémoire du desk) ----
   if (D.lecons && D.lecons.length) {
     const card = document.createElement("div");
-    card.className = "card section";
+    card.className = "card section dyn-card";
     card.innerHTML = `<h2>Leçons retenues <span class="hint">· tirées des pertes passées, resservies aux analystes à chaque cycle</span></h2>
       <div class="props">${[...D.lecons].reverse().map((l) =>
         `<div class="prop"><span class="dot ${l.de}" style="margin-top:4px"></span><span>${esc(l.lecon)} <span class="muted">(${esc(NOMS[l.de] || l.de)}, ${fmtDate(l.t)})</span></span></div>`).join("")}</div>`;
     h.closest(".card").after(card);
   }
 
+  // ---- Playbook : les règles permanentes du desk ----
+  if (D.playbook && D.playbook.length) {
+    const card = document.createElement("div");
+    card.className = "card section dyn-card";
+    card.innerHTML = `<h2>📖 Playbook du desk <span class="hint">· ${D.playbook.length}/10 règles, relues avant chaque décision · évolue au bilan du soir</span></h2>
+      <div class="props">${D.playbook.map((r, i) =>
+        `<div class="prop"><span class="tag hold">${i + 1}</span><span>${esc(r)}</span></div>`).join("")}</div>`;
+    h.closest(".card").after(card);
+  }
+
+  // ---- Bilan du soir ----
+  if (D.dernier_bilan) {
+    const b = D.dernier_bilan;
+    const card = document.createElement("div");
+    card.className = "card section dyn-card";
+    card.innerHTML = `<h2>🌙 Dernier bilan du soir <span class="hint">· ${fmtDate(b.t)} · arbitré par ${esc(NOMS[b.arbitre] || b.arbitre)}</span></h2>
+      <div class="agents">${(b.avis || []).map((a) =>
+        `<div class="agent-card"><div class="agent-head"><span class="dot ${a.par}"></span>${esc(NOMS[a.par] || a.par)}</div>
+         <p>${esc(a.analyse)}</p>
+         ${(a.regles_a_ajouter || []).map((r) => `<p class="muted">➕ propose : ${esc(r)}</p>`).join("")}
+         ${(a.regles_a_retirer || []).map((r) => `<p class="muted">➖ retirer : ${esc(r)}</p>`).join("")}</div>`).join("")}</div>`;
+    h.closest(".card").after(card);
+  }
+
   // ---- Journal des incidents ----
   if (D.incidents && D.incidents.length) {
     const card = document.createElement("div");
-    card.className = "card section";
+    card.className = "card section dyn-card";
     card.innerHTML = `<h2>Journal des incidents <span class="hint">· ${D.incidents.length} récent(s), le système a continué en sécurité</span></h2>
       <table><thead><tr><th>Date</th><th>Cycle</th><th>Détail</th></tr></thead>
       <tbody>${[...D.incidents].reverse().map((i) =>
@@ -334,6 +361,30 @@
   }
 
   // ---- Graphique SVG : 2 séries, crosshair + tooltip ----
+  function miniChart(p, g) {
+    const pts = (g.points || []).map((x) => x.c);
+    if (pts.length < 2) return "";
+    const W = 260, H = 110, m = { t: 8, r: 8, b: 8, l: 8 };
+    const vals = pts.concat([g.entree]).concat(g.stop ? [g.stop] : []);
+    let lo = Math.min(...vals), hi = Math.max(...vals);
+    const pad = (hi - lo) * 0.08 || 1; lo -= pad; hi += pad;
+    const x = (i) => m.l + (i / (pts.length - 1)) * (W - m.l - m.r);
+    const y = (v) => m.t + (H - m.t - m.b) - ((v - lo) / (hi - lo)) * (H - m.t - m.b);
+    const path = pts.map((v, i) => (i ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1)).join(" ");
+    const ligne = (v, couleur, label) => v == null ? "" :
+      `<line x1="${m.l}" y1="${y(v)}" x2="${W - m.r}" y2="${y(v)}" stroke="${couleur}" stroke-width="1" stroke-dasharray="4 3"/>` +
+      `<text x="${m.l + 2}" y="${y(v) - 3}" font-size="9" fill="${couleur}">${label} ${v.toFixed(2)}</text>`;
+    return `<div style="border:1px solid var(--border);border-radius:10px;padding:10px">
+      <div style="font-size:13px;font-weight:600;margin-bottom:4px">${esc(p.symbol)}
+        <span class="${cls(g.pl_pct)}" style="font-weight:600">${fmtPct(g.pl_pct)}</span>
+        <span class="hint" style="float:right">${pts[pts.length - 1].toFixed(2)} $</span></div>
+      <svg viewBox="0 0 ${W} ${H}" style="width:100%;display:block">
+        <path d="${path}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round"/>
+        ${ligne(g.entree, "var(--text-secondary)", "achat")}
+        ${ligne(g.stop, "var(--critical)", "stop")}
+      </svg></div>`;
+  }
+
   function drawChart(points) {
     const svg = document.getElementById("equity-chart");
     const tip = document.getElementById("tooltip");
@@ -412,5 +463,26 @@
       tip.style.left = tx + "px"; tip.style.top = ty + "px";
     });
     hit.addEventListener("mouseleave", () => { hover.style.display = "none"; tip.style.display = "none"; });
+  }
+  }
+
+  const initial = window.TRADING_DATA;
+  if (!initial) {
+    document.querySelector(".wrap").innerHTML =
+      "<div class='card'><p class='empty'>Aucune donnée — la première réunion n'a pas encore eu lieu.</p></div>";
+    return;
+  }
+  render(initial);
+
+  // Auto-actualisation : recharge les données toutes les 30 s (en ligne uniquement).
+  if (location.protocol.indexOf("http") === 0) {
+    setInterval(async () => {
+      try {
+        const r = await fetch("data.js?t=" + Date.now(), { cache: "no-store" });
+        const txt = await r.text();
+        const D = JSON.parse(txt.slice(txt.indexOf("=") + 1).trim().replace(/;\s*$/, ""));
+        render(D);
+      } catch (e) { /* hors ligne : on garde l'affichage actuel */ }
+    }, 30000);
   }
 })();
