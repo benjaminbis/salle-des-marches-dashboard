@@ -346,11 +346,15 @@
     return debut + (v.sonnet.reveil ? " → Sonnet a réveillé Claude et GPT" : " → Sonnet a laissé dormir Claude et GPT");
   };
 
+  let jourVeille = "";
   function afficherVeille() {
-    const veille = [...(D.veille || [])].reverse(), el = $("veille");
+    // seulement les passages d'aujourd'hui : la liste repart de zéro chaque jour
+    jourVeille = new Date().toDateString();
+    const veille = (D.veille || []).filter((v) => new Date(v.t).toDateString() === jourVeille).reverse(), el = $("veille");
     if (!veille.length) {
-      $("r-veille").textContent = "Rien d'enregistré pour l'instant";
-      el.innerHTML = "<p class='empty'>Les avis apparaîtront au prochain passage du robot.</p>";
+      $("r-veille").textContent = "Pas encore de passage aujourd'hui";
+      $("r-veille-n").textContent = "";
+      el.innerHTML = "<p class='empty'>Pas encore de passage aujourd'hui. Les avis de Haiku et Sonnet apparaîtront pendant la séance.</p>";
       return;
     }
     const d = veille[0];
@@ -684,6 +688,7 @@
     setTimeout(() => { prevu = false; tictac(); }, 200);
   });
   setInterval(relever, 1000);
+  setInterval(() => { if (new Date().toDateString() !== jourVeille) afficherVeille(); }, 30000); // minuit
 
   if (location.protocol.startsWith("http")) {
     const rafraichir = async () => {
