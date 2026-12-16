@@ -119,6 +119,8 @@
     c.positions.forEach((p) => {
       const s = p.symbol, f = Flux.prix[s];
       ecrire("prix-" + s, p.prix, fmtEUR(p.prix), false, true);
+      ecrire("onglet-prix-" + s, p.prix, fmtEUR(p.prix), false, true);
+      ecrire("onglet-pct-" + s, p.pct, fmtPct(p.pct), true);
       ecrire("gain-" + s, p.gain, `${signe(p.gain)}${fmtEUR(p.gain)} (${fmtPct(p.pct)})`, true);
       ecrire("valeur-" + s, p.valeur, `${fmtEUR(p.valeur)} (${nb((p.valeur / c.total) * 100, 0)} %)`);
       if (f && f.veille) { const j = (f.p / f.veille - 1) * 100; ecrire("jour-" + s, j, fmtPct(j), true); }
@@ -226,6 +228,8 @@
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".vues button");
     if (b) { vues[b.parentElement.dataset.courbe] = b.dataset.vue; tictac(); }
+    const a = e.target.closest("[data-action]");
+    if (a) choisir(a.dataset.action);
   });
 
   function joursDeBourse(iso) {
@@ -236,6 +240,15 @@
     return n;
   }
 
+  // Une seule action affichée à la fois, choisie dans la rangée de boutons.
+  let choisie = null;
+  function choisir(sym) {
+    choisie = sym;
+    document.querySelectorAll("#positions [data-action]").forEach((b) =>
+      b.setAttribute("aria-pressed", String(b.dataset.action === sym)));
+    document.querySelectorAll("#positions .position").forEach((a) => { a.hidden = a.dataset.position !== sym; });
+  }
+
   function afficherPositions() {
     const el = $("positions");
     Object.keys(courbes).forEach((k) => { if (k !== "total") delete courbes[k]; });
@@ -244,11 +257,15 @@
       return;
     }
     const trades = Object.fromEntries(((D.score || {}).trades_ouverts || []).map((t) => [t.symbol, t]));
-    el.innerHTML = D.positions.map((p) => {
+    const onglets = D.positions.length < 2 ? "" : `<div class="onglets">${D.positions.map((p) => {
+      const s = esc(p.symbol);
+      return `<button type="button" data-action="${s}"><b>${s}</b><span id="onglet-prix-${s}"></span><span id="onglet-pct-${s}"></span></button>`;
+    }).join("")}</div>`;
+    el.innerHTML = onglets + D.positions.map((p) => {
       const s = esc(p.symbol), t = trades[p.symbol] || {};
       const stop = ((D.graphes_positions || {})[p.symbol] || {}).stop || t.stop_price;
       const depuis = p.ouverte_le || t.t_entree, max = p.echeance_jours || D.config.style_info.max_jours_position;
-      return `<article class="position">
+      return `<article class="position" data-position="${s}">
         <div class="pos-tete">
           <div><h3>${s}</h3><div class="pos-prix" id="prix-${s}"></div>
             <div class="muted">Aujourd'hui : <span id="jour-${s}">—</span></div></div>
@@ -264,6 +281,8 @@
         </dl></article>`;
     }).join("");
     D.positions.forEach((p) => { courbes[p.symbol] = new Courbe($("courbe-" + p.symbol), 240); });
+    // on garde l'action choisie, sauf si elle vient d'être vendue
+    choisir(D.positions.some((p) => p.symbol === choisie) ? choisie : D.positions[0].symbol);
   }
 
   // ================= Journal des décisions =================
@@ -500,7 +519,7 @@
   if (D.lecons && D.lecons.length) {
     const card = document.createElement("details");
     card.className = "card section dyn-card";
-    card.innerHTML = `<summary>Leçons retenues <span class="hint">· tirées des pertes passées, resservies aux analystes à chaque cycle</span></summary>
+    card.innerHTML = `<summary>Leçons retenues <span class="hint">· tirées des journées passées, relues avant chaque décision</span></summary>
       <div class="props">${[...D.lecons].reverse().map((l) =>
         `<div class="prop"><span class="dot ${l.de}" style="margin-top:4px"></span><span>${esc(l.lecon)} <span class="muted">(${esc(NOMS[l.de] || l.de)}, ${fmtDate(l.t)})</span></span></div>`).join("")}</div>`;
     document.getElementById("extras").append(card);
@@ -525,6 +544,7 @@
       <div class="agents">${(b.avis || []).map((a) =>
         `<div class="agent-card"><div class="agent-head"><span class="dot ${a.par}"></span>${esc(NOMS[a.par] || a.par)}</div>
          <p>${esc(a.analyse)}</p>
+         ${(a.lecons || []).map((l) => `<p class="muted">📌 retient : ${esc(l)}</p>`).join("")}
          ${(a.regles_a_ajouter || []).map((r) => `<p class="muted">➕ propose : ${esc(r)}</p>`).join("")}
          ${(a.regles_a_retirer || []).map((r) => `<p class="muted">➖ retirer : ${esc(r)}</p>`).join("")}</div>`).join("")}</div>
       ${(b.occasions && b.occasions.length) ? `
@@ -539,18 +559,20 @@
 
   // ---- Autopsies : pourquoi un titre a bougé sans le desk ----
   if (D.autopsies && D.autopsies.length) {
-    const tag = { "occasion ratée": "sell", "bonne abstention": "buy" };
+    const tag = { "occasion ratée": "sell", "bonne abstention": "buy", "bon achat": "buy", "mauvais achat": "sell" };
     const card = document.createElement("details");
     card.className = "card section dyn-card";
-    card.innerHTML = `<summary>🔎 Pourquoi ça a bougé sans nous <span class="hint">· enquête du soir, relue avant chaque décision</span></summary>
-      <div class="defile"><table class="decisions"><thead><tr><th>Action</th><th>Verdict</th><th>Si on avait acheté</th><th>Cause</th><th>À repérer la prochaine fois</th></tr></thead>
+    card.innerHTML = `<summary>🔎 Pourquoi ça a bougé <span class="hint">· enquête du soir, relue avant chaque décision</span></summary>
+      <div class="defile"><table class="decisions"><thead><tr><th>Action</th><th>Verdict</th><th>Résultat</th><th>Cause</th><th>À repérer la prochaine fois</th></tr></thead>
       <tbody>${[...D.autopsies].reverse().map((a) => {
         const s = a.simulation, lien = (a.preuves || []).find((p) => /^https?:/.test(p.url || ""));
         return `<tr><td><b>${esc(a.symbol)}</b><p class="muted">${esc(a.jour)}<br>${fmtPct(a.variation_jour_pct)} ce jour-là</p></td>
           <td><span class="tag ${tag[a.verdict] || "hold"}">${esc(a.verdict.toUpperCase())}</span></td>
-          <td>Achat à ${fmtEUR(s.prix_achat_possible)}<br>vente à +5 % ou le soir : <span class="${cls(s.vente_a_objectif_pct["+5%"])}">${fmtPct(s.vente_a_objectif_pct["+5%"])}</span><br>au plus haut : ${fmtPct(s.plus_haut_ensuite_pct)}</td>
+          <td>${a.trade ? `Notre achat à ${fmtEUR(a.prix_vu)} : <span class="${cls(a.trade.resultat_reel_pct)}">${fmtPct(a.trade.resultat_reel_pct)}</span>`
+            : `Si achat à ${fmtEUR(s.prix_achat_possible)}, vente à +5 % ou le soir : <span class="${cls(s.vente_a_objectif_pct["+5%"])}">${fmtPct(s.vente_a_objectif_pct["+5%"])}</span><br>au plus haut : ${fmtPct(s.plus_haut_ensuite_pct)}
+              ${a.suite && a.suite.seances_suivies ? `<br>${a.suite.seances_suivies} séance(s) plus tard : ${fmtPct(Object.values(a.suite.clotures_pct).pop())}` : ""}`}</td>
           <td>${esc(a.cause)} <span class="muted">(${esc(a.certitude)})</span>${lien ? ` <a href="${esc(lien.url)}" target="_blank" rel="noopener">source</a>` : ""}</td>
-          <td>${esc(a.signal_a_reperer)}<p class="muted">${esc(a.achat_et_vente)}</p></td></tr>`;
+          <td>${esc(a.signal_a_reperer)}<p class="muted">${esc(a.achat_et_vente)}</p>${a.erreur_de_raisonnement ? `<p class="muted">Notre raisonnement : ${esc(a.erreur_de_raisonnement)}</p>` : ""}</td></tr>`;
       }).join("")}</tbody></table></div>`;
     document.getElementById("extras").append(card);
   }

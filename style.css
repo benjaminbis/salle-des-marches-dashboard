@@ -166,7 +166,16 @@ footer { margin-top: 24px; font-size: 12px; color: var(--text-secondary); text-a
 .vues button { font: inherit; font-size: 13px; color: var(--text-secondary); background: none; border: 0; border-radius: 6px; padding: 5px 12px; cursor: pointer; }
 .vues button[aria-pressed="true"] { background: var(--surface-1); color: var(--text-primary); font-weight: 600; box-shadow: 0 0 0 1px var(--border); }
 
-.position + .position { border-top: 1px solid var(--grid); margin-top: 20px; padding-top: 20px; }
+.position[hidden] { display: none; }
+.onglets { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 6px; margin-bottom: 14px; }
+.onglets button {
+  flex: 1 0 118px; max-width: 220px; display: flex; flex-direction: column; gap: 1px; text-align: left;
+  font: inherit; font-size: 13px; color: var(--text-primary); font-variant-numeric: tabular-nums;
+  background: var(--surface-1); border: 0; box-shadow: inset 0 0 0 1px var(--border); border-radius: 10px; padding: 10px 14px; cursor: pointer;
+}
+.onglets button b { font-size: 15px; }
+.onglets button:hover { background: var(--chip); }
+.onglets button[aria-pressed="true"] { background: var(--chip); box-shadow: inset 0 0 0 2px var(--text-primary); }
 .position .vues { margin-bottom: 8px; }
 .pos-tete { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
 .pos-tete h3 { font-size: 15px; }
