@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-16T15:45:21.335524+00:00",
+ "genere_le": "2026-12-16T15:55:36.659522+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -85,17 +85,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 9995.62,
+ "equity": 9998.22,
  "cash": 8905.72,
  "positions": [
   {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 363.3,
-   "valeur": 1089.9,
-   "pl_usd": -4.38,
-   "pl_pct": -0.4,
+   "prix_actuel": 364.165,
+   "valeur": 1092.495,
+   "pl_usd": -1.785,
+   "pl_pct": -0.16,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 5
@@ -123,6 +123,12 @@ window.TRADING_DATA = {
    "t": "2026-12-16T15:45:21.334782+00:00",
    "portefeuille": 9995.62,
    "benchmark": 10004.5,
+   "note": "garde"
+  },
+  {
+   "t": "2026-12-16T15:55:36.658932+00:00",
+   "portefeuille": 9998.22,
+   "benchmark": 10014.0,
    "note": "garde"
   }
  ],
@@ -185,7 +191,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 9961.22,
+   "equity": 9959.16,
    "cash": 8042.14,
    "n_positions": 3,
    "positions": [
@@ -223,11 +229,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T15:45:10.950813+00:00",
      "equity": 9961.22
+    },
+    {
+     "t": "2026-12-16T15:55:24.285220+00:00",
+     "equity": 9959.16
     }
    ]
   },
   "gpt": {
-   "equity": 9951.84,
+   "equity": 9950.18,
    "cash": 6053.18,
    "n_positions": 4,
    "positions": [
@@ -272,6 +282,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T15:45:10.950890+00:00",
      "equity": 9951.84
+    },
+    {
+     "t": "2026-12-16T15:55:24.285253+00:00",
+     "equity": 9950.18
     }
    ]
   }
@@ -506,11 +520,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T15:30:00Z",
      "c": 363.065
+    },
+    {
+     "t": "2026-12-16T15:45:00Z",
+     "c": 364.595
     }
    ],
    "entree": 364.76,
    "stop": 344.45,
-   "pl_pct": -0.4
+   "pl_pct": -0.16
   }
  },
  "decisions": [
