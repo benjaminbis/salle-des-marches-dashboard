@@ -5157,5 +5157,23 @@ window.TRADING_DATA = {
    "FIL/USD",
    "LTC/USD"
   ]
+ },
+ "societes": {
+  "ALKS": "Laboratoire pharmaceutique, médicaments pour troubles neurologiques et psychiatriques",
+  "AMD": "Conçoit des processeurs pour ordinateurs, serveurs et jeux vidéo",
+  "ANT": "Entreprise d'intelligence artificielle, secteur technologique",
+  "CBRS": "Fabrique des puces géantes pour l'intelligence artificielle",
+  "CDNA": "Tests génétiques pour surveiller les greffes d'organes",
+  "CTRI": "Services d'infrastructure pour réseaux de gaz et d'électricité",
+  "FRVO": "Développe de l'électricité géothermique",
+  "GEV": "Fabrique turbines à gaz, éoliennes et équipements électriques",
+  "GLD": "Fonds qui détient de l'or physique et suit son cours",
+  "HAE": "Équipements médicaux pour la collecte et le traitement du sang",
+  "IEF": "Fonds qui suit des obligations du Trésor américain à 7-10 ans",
+  "META": "Réseaux sociaux Facebook, Instagram et WhatsApp, publicité en ligne",
+  "SGOV": "Fonds qui suit des bons du Trésor américain à très court terme",
+  "SPCX": "Fusées, satellites et services internet par satellite",
+  "SPY": "Fonds qui suit les 500 plus grandes entreprises américaines",
+  "TSLA": "Fabrique des voitures électriques, batteries et panneaux solaires"
  }
 };

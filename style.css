@@ -211,7 +211,8 @@ h2.groupe { margin: 28px 0 12px; }
 .defile { overflow-x: auto; margin-top: 10px; }
 .decisions { min-width: 720px; }
 .decisions td { vertical-align: top; }
-.decisions .pourquoi { width: 45%; }
+.decisions .pourquoi { width: 40%; }
+.decisions .societe { margin: 2px 0 0; font-size: 12px; line-height: 1.35; color: var(--text-secondary); font-weight: 400; min-width: 150px; max-width: 210px; white-space: normal; }
 .recap > .large { grid-column: 1 / -1; }
 
 /* La garde : Haiku et Sonnet */
@@ -219,3 +220,4 @@ h2.groupe { margin: 28px 0 12px; }
 .veille td { vertical-align: top; }
 .veille td:nth-child(2), .veille td:nth-child(3) { width: 34%; }
 .veille td p { margin-top: 4px; }
+.societe-pos { margin: 0 0 4px; }

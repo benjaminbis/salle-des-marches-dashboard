@@ -270,7 +270,7 @@
       const depuis = p.ouverte_le || t.t_entree, max = p.echeance_jours || D.config.style_info.max_jours_position;
       return `<article class="position" data-position="${s}">
         <div class="pos-tete">
-          <div><h3>${s}</h3><div class="pos-prix" id="prix-${s}"></div>
+          <div><h3>${s}</h3>${(D.societes || {})[p.symbol] ? `<p class="muted societe-pos">${esc(D.societes[p.symbol])}</p>` : ""}<div class="pos-prix" id="prix-${s}"></div>
             <div class="muted">Aujourd'hui : <span id="jour-${s}">—</span></div></div>
           <div class="pos-gain"><div class="muted">Gain ou perte depuis l'achat</div><div class="fort" id="gain-${s}"></div></div>
         </div>
@@ -340,7 +340,7 @@
           `présidée par ${esc(NOMS[c.president] || c.president)}`,
         corps: `${dec ? `<p>${esc(dec.resume)}</p>` : ""}
           ${lignes.length ? `<div class="defile"><table class="decisions"><thead><tr><th>Action</th><th>Claude proposait</th><th>GPT proposait</th><th>Décision finale</th><th>Pourquoi</th></tr></thead>
-          <tbody>${lignes.map((l) => `<tr><td><b>${esc(l.symbol)}</b></td><td>${avisIA(l.claude)}</td><td>${avisIA(l.gpt)}</td>
+          <tbody>${lignes.map((l) => `<tr><td><b>${esc(l.symbol)}</b>${(D.societes || {})[l.symbol] ? `<p class="societe">${esc(D.societes[l.symbol])}</p>` : ""}</td><td>${avisIA(l.claude)}</td><td>${avisIA(l.gpt)}</td>
             <td>${l.tag || '<span class="tag hold">ÉCARTÉE</span>'}${l.detail ? `<br><span class="muted">${esc(l.detail)}</span>` : ""}</td>
             <td class="pourquoi">${esc(l.raison || "Pas retenue par le comité.")}</td></tr>`).join("")}</tbody></table></div>` : ""}` };
     });
