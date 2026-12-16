@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-16T15:55:36.659522+00:00",
+ "genere_le": "2026-12-16T16:10:33.107965+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -85,17 +85,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 9998.22,
+ "equity": 9985.43,
  "cash": 8905.72,
  "positions": [
   {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 364.165,
-   "valeur": 1092.495,
-   "pl_usd": -1.785,
-   "pl_pct": -0.16,
+   "prix_actuel": 359.92,
+   "valeur": 1079.76,
+   "pl_usd": -14.52,
+   "pl_pct": -1.33,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 5
@@ -129,6 +129,12 @@ window.TRADING_DATA = {
    "t": "2026-12-16T15:55:36.658932+00:00",
    "portefeuille": 9998.22,
    "benchmark": 10014.0,
+   "note": "garde"
+  },
+  {
+   "t": "2026-12-16T16:10:33.107019+00:00",
+   "portefeuille": 9985.43,
+   "benchmark": 9983.46,
    "note": "garde"
   }
  ],
@@ -191,7 +197,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 9959.16,
+   "equity": 9935.02,
    "cash": 8042.14,
    "n_positions": 3,
    "positions": [
@@ -233,11 +239,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T15:55:24.285220+00:00",
      "equity": 9959.16
+    },
+    {
+     "t": "2026-12-16T16:10:25.302287+00:00",
+     "equity": 9935.02
     }
    ]
   },
   "gpt": {
-   "equity": 9950.18,
+   "equity": 9909.0,
    "cash": 6053.18,
    "n_positions": 4,
    "positions": [
@@ -286,6 +296,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T15:55:24.285253+00:00",
      "equity": 9950.18
+    },
+    {
+     "t": "2026-12-16T16:10:25.302334+00:00",
+     "equity": 9909.0
     }
    ]
   }
@@ -293,10 +307,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "TSLA": {
    "points": [
-    {
-     "t": "2026-12-14T16:00:00Z",
-     "c": 365.41
-    },
     {
      "t": "2026-12-14T16:15:00Z",
      "c": 363.85
@@ -523,12 +533,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T15:45:00Z",
-     "c": 364.595
+     "c": 363.45
+    },
+    {
+     "t": "2026-12-16T16:00:00Z",
+     "c": 360.64
     }
    ],
    "entree": 364.76,
    "stop": 344.45,
-   "pl_pct": -0.16
+   "pl_pct": -1.33
   }
  },
  "decisions": [
@@ -617,6 +631,62 @@ window.TRADING_DATA = {
      "ok": true
     }
    }
+  }
+ ],
+ "veille": [
+  {
+   "t": "2026-12-16T14:40:33.809256+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "AMD à +5,37% sur la journée, mouvement de ±5% ou plus sur un titre suivi."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": ""
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-16T15:32:13.813779+00:00",
+   "haiku": null,
+   "sonnet": {
+    "reveil": false,
+    "raison": ""
+   },
+   "note": "ronde horaire"
+  },
+  {
+   "t": "2026-12-16T15:45:20.831752+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "AMD +5,5% sur un titre suivi (seuil ±5%). Les candidats scanner (XENE, WOR, ALKS, etc.) ont des mouvements ≥8%, mais aucune news ne les explique."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": ""
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-16T15:55:36.067905+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "AMD +5,68% sur un titre suivi (seuil ±5%). Les autres signaux ne se déclenchent pas : positions dans ±3%, SPY +0,27%, aucune news de résultats, fusion ou enquête sur un titre suivi, et les mouvements"
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": ""
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-16T16:10:32.509400+00:00",
+   "haiku": {
+    "suspect": false,
+    "raison": "Aucun seuil atteint : positions et titres suivis sous ±3%/±5%, SPY à -0,02%. Les candidats scanner à forte hausse (XENE, ALKS) n'ont pas de raison identifiable dans les news. Les titres d'actualité ne"
+   },
+   "sonnet": null,
+   "note": ""
   }
  ],
  "dernier_cycle": {
@@ -1113,52 +1183,5 @@ window.TRADING_DATA = {
    "PFE",
    "SPCX"
   ]
- },
- "veille": [
-  {
-   "t": "2026-12-16T14:40:33.809256+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "AMD à +5,37% sur la journée, mouvement de ±5% ou plus sur un titre suivi."
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": ""
-   },
-   "note": ""
-  },
-  {
-   "t": "2026-12-16T15:32:13.813779+00:00",
-   "haiku": null,
-   "sonnet": {
-    "reveil": false,
-    "raison": ""
-   },
-   "note": "ronde horaire"
-  },
-  {
-   "t": "2026-12-16T15:45:20.831752+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "AMD +5,5% sur un titre suivi (seuil ±5%). Les candidats scanner (XENE, WOR, ALKS, etc.) ont des mouvements ≥8%, mais aucune news ne les explique."
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": ""
-   },
-   "note": ""
-  },
-  {
-   "t": "2026-12-16T15:55:36.067905+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "AMD +5,68% sur un titre suivi (seuil ±5%). Les autres signaux ne se déclenchent pas : positions dans ±3%, SPY +0,27%, aucune news de résultats, fusion ou enquête sur un titre suivi, et les mouvements"
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": ""
-   },
-   "note": ""
-  }
- ]
+ }
 };
