@@ -144,6 +144,48 @@
            <td class="num-col ${cls(t.pl_pct)}">${fmtPct(t.pl_pct)} (${t.pl_usd >= 0 ? "+" : ""}${t.pl_usd} $)</td>
            <td>${esc(t.raison_sortie)}</td></tr>`).join("")}</tbody></table>`;
     }
+    const strat = sc.par_strategie || {};
+    if (Object.keys(strat).length) {
+      html += `<h2 style="margin-top:14px">Performance par stratégie</h2><table>
+        <thead><tr><th>Stratégie</th><th class="num-col">Trades</th><th class="num-col">Réussite</th><th class="num-col">Gain moyen</th></tr></thead>
+        <tbody>${Object.entries(strat).map(([k, v]) =>
+          `<tr><td>${esc(k.replace(/_/g, " "))}</td><td class="num-col">${v.trades}</td>
+           <td class="num-col">${v.taux_reussite_pct} %</td>
+           <td class="num-col ${cls(v.pl_pct_moyen)}">${fmtPct(v.pl_pct_moyen)}</td></tr>`).join("")}</tbody></table>`;
+    }
+    const conf = sc.par_confiance || {};
+    if (Object.keys(conf).length) {
+      html += `<h2 style="margin-top:14px">Calibration : confiance annoncée vs réalité</h2><table>
+        <thead><tr><th>Confiance annoncée</th><th class="num-col">Trades</th><th class="num-col">Réussite réelle</th></tr></thead>
+        <tbody>${Object.entries(conf).sort((a, b) => Number(a[0]) - Number(b[0])).map(([k, v]) =>
+          `<tr><td>${esc(k)}/10</td><td class="num-col">${v.trades}</td>
+           <td class="num-col">${v.taux_reussite_pct} %</td></tr>`).join("")}</tbody></table>`;
+    }
+    // L'expérience : le comité (débat + contre-pouvoirs) vaut-il mieux que chaque IA seule ?
+    if (D.fantomes) {
+      const cap = D.config.capital_initial;
+      const tuile = (nom, eq, note, accent) => {
+        const pct = (eq / cap - 1) * 100;
+        return `<div class="card" style="border-top:3px solid ${accent}">
+          <div class="delta" style="color:var(--text-secondary)">${esc(nom)}</div>
+          <div class="value" style="font-size:24px;font-weight:700">${fmtEUR(eq)}</div>
+          <div class="delta ${cls(pct)}">${fmtPct(pct)}${note ? ` · ${esc(note)}` : ""}</div>
+        </div>`;
+      };
+      const bench = (D.equity_history || []).length
+        ? D.equity_history[D.equity_history.length - 1].benchmark : cap;
+      html += `<h2 style="margin-top:14px">🧪 L'expérience : le comité vaut-il mieux que chaque IA seule ?</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px">
+          ${tuile("Comité (portefeuille réel)", D.equity, "", "var(--good-text)")}
+          ${tuile("Claude seul (simulation)", D.fantomes.claude.equity,
+                  D.fantomes.claude.n_positions + " position(s)", "var(--series-2)")}
+          ${tuile("GPT seul (simulation)", D.fantomes.gpt.equity,
+                  D.fantomes.gpt.n_positions + " position(s)", "var(--series-1)")}
+          ${tuile("Marché (SPY)", bench, "", "var(--text-secondary)")}
+        </div>
+        <p class="empty" style="margin-top:6px">Les simulations « seul » rejouent les analyses indépendantes
+        de chaque IA avant le débat, avec les mêmes garde-fous et les mêmes prix — zéro coût API.</p>`;
+    }
     el.innerHTML = html;
   })();
 
