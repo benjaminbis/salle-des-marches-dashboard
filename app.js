@@ -491,8 +491,8 @@
   const r = D.config.risk;
   document.getElementById("risk-name").textContent = "· profil " + r.label.toLowerCase();
   document.getElementById("risk-list").innerHTML = `
-    <li><span class="k">Max par action (liste de base)</span><span class="v">${r.max_position_pct} %</span></li>
-    ${r.max_position_scanner_pct ? `<li><span class="k">Max par candidat du scanner</span><span class="v">${r.max_position_scanner_pct} %</span></li>` : ""}
+    <li><span class="k">Max par action (grandes valeurs de la watchlist)</span><span class="v">${r.max_position_pct} %</span></li>
+    ${r.max_position_scanner_pct ? `<li><span class="k">Max par autre action</span><span class="v">${r.max_position_scanner_pct} %</span></li>` : ""}
     <li><span class="k">Positions simultanées max</span><span class="v">${r.max_positions}</span></li>
     <li><span class="k">Perte max par jour</span><span class="v">${r.max_perte_jour_pct} %</span></li>
     <li><span class="k">Stop-loss par position</span><span class="v">${r.stop_loss_pct} %</span></li>
@@ -606,6 +606,20 @@
     document.getElementById("extras").append(card);
   }
 
+  // ---- L'ancienne liste contre la nouvelle ----
+  if (D.selection && D.selection.reunions_notees) {
+    const card = document.createElement("details");
+    card.className = "card section dyn-card";
+    const lignes = Object.entries(D.selection.horizons || {}).map(([n, h]) =>
+      `<tr><td>${esc(n)} séance(s) après</td><td class="${cls(h.ancienne)}">${fmtPct(h.ancienne)}</td>
+       <td class="${cls(h.nouvelle)}">${fmtPct(h.nouvelle)}</td><td>${h.nouvelle_gagne} sur ${h.reunions}</td></tr>`).join("");
+    card.innerHTML = `<summary>⚖️ La nouvelle sélection choisit-elle mieux ? <span class="hint">· ${D.selection.reunions_notees} réunion(s) notée(s)</span></summary>
+      ${lignes ? `<table><thead><tr><th>Écart moyen au S&P 500</th><th>Ancienne liste</th><th>Nouvelle liste</th><th>Nouvelle devant</th></tr></thead><tbody>${lignes}</tbody></table>
+      <p class="muted">Moyenne de toutes les actions montrées, achetées ou non. Les réunions proches se ressemblent : attendre plusieurs semaines avant de conclure.</p>`
+      : "<p class='muted'>Premiers résultats après la prochaine séance de Bourse.</p>"}`;
+    document.getElementById("extras").append(card);
+  }
+
   // ---- Journal des incidents ----
   if (D.incidents && D.incidents.length) {
     const card = document.createElement("details");
@@ -642,6 +656,17 @@
         `<div class="prop"><span class="tag hold">${esc(n.symbol)}</span><span>${esc(n.titre)} <span class="muted">(${esc(n.source)})</span></span></div>`).join("");
       cards.push(card("neutral", "Agent Recherche", "prix & actualités",
         `<p>${esc(s.recherche.resume || "Données de marché collectées.")}</p><div class="props">${news}</div>`));
+    }
+    if (s.selection && s.selection.fiches) {
+      const snaps = (s.recherche || {}).snapshots || {};
+      const rows = Object.entries(s.selection.fiches).map(([sym, f]) => {
+        const v = (snaps[sym] || {}).variation_jour_pct;
+        return `<div class="prop"><span class="tag ${v == null ? "hold" : v >= 0 ? "buy" : "sell"}">${v == null ? "—" : fmtPct(v)}</span>
+          <span><b>${esc(sym)}</b> · ${esc(f.societe)}<br><span class="muted">${esc(f.news_importante || f.pourquoi_ici)} · volume ×${esc(f.volume_relatif)}${f.deja_beaucoup_monte ? " · a déjà beaucoup monté" : ""}</span></span></div>`;
+      }).join("");
+      cards.push(card("neutral", "Sélection du moment",
+        `${s.selection.actions_examinees} actions examinées · ${s.selection.retenues} montrées aux IA`,
+        `<div class="props">${rows}</div>`));
     }
     if (s.scanner && s.scanner.candidats && Object.keys(s.scanner.candidats).length) {
       const rows = Object.entries(s.scanner.candidats).map(([sym, c]) =>
