@@ -537,6 +537,24 @@
     document.getElementById("extras").append(card);
   }
 
+  // ---- Autopsies : pourquoi un titre a bougé sans le desk ----
+  if (D.autopsies && D.autopsies.length) {
+    const tag = { "occasion ratée": "sell", "bonne abstention": "buy" };
+    const card = document.createElement("details");
+    card.className = "card section dyn-card";
+    card.innerHTML = `<summary>🔎 Pourquoi ça a bougé sans nous <span class="hint">· enquête du soir, relue avant chaque décision</span></summary>
+      <div class="defile"><table class="decisions"><thead><tr><th>Action</th><th>Verdict</th><th>Si on avait acheté</th><th>Cause</th><th>À repérer la prochaine fois</th></tr></thead>
+      <tbody>${[...D.autopsies].reverse().map((a) => {
+        const s = a.simulation, lien = (a.preuves || []).find((p) => /^https?:/.test(p.url || ""));
+        return `<tr><td><b>${esc(a.symbol)}</b><p class="muted">${esc(a.jour)}<br>${fmtPct(a.variation_jour_pct)} ce jour-là</p></td>
+          <td><span class="tag ${tag[a.verdict] || "hold"}">${esc(a.verdict.toUpperCase())}</span></td>
+          <td>Achat à ${fmtEUR(s.prix_achat_possible)}<br>vente à +5 % ou le soir : <span class="${cls(s.vente_a_objectif_pct["+5%"])}">${fmtPct(s.vente_a_objectif_pct["+5%"])}</span><br>au plus haut : ${fmtPct(s.plus_haut_ensuite_pct)}</td>
+          <td>${esc(a.cause)} <span class="muted">(${esc(a.certitude)})</span>${lien ? ` <a href="${esc(lien.url)}" target="_blank" rel="noopener">source</a>` : ""}</td>
+          <td>${esc(a.signal_a_reperer)}<p class="muted">${esc(a.achat_et_vente)}</p></td></tr>`;
+      }).join("")}</tbody></table></div>`;
+    document.getElementById("extras").append(card);
+  }
+
   // ---- Journal des incidents ----
   if (D.incidents && D.incidents.length) {
     const card = document.createElement("details");

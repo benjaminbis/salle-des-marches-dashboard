@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-16T16:10:33.107965+00:00",
+ "genere_le": "2026-12-16T16:25:44.334487+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -85,17 +85,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 9985.43,
+ "equity": 9987.28,
  "cash": 8905.72,
  "positions": [
   {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 359.92,
-   "valeur": 1079.76,
-   "pl_usd": -14.52,
-   "pl_pct": -1.33,
+   "prix_actuel": 360.4805,
+   "valeur": 1081.4415,
+   "pl_usd": -12.8385,
+   "pl_pct": -1.17,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 5
@@ -135,6 +135,12 @@ window.TRADING_DATA = {
    "t": "2026-12-16T16:10:33.107019+00:00",
    "portefeuille": 9985.43,
    "benchmark": 9983.46,
+   "note": "garde"
+  },
+  {
+   "t": "2026-12-16T16:25:44.333877+00:00",
+   "portefeuille": 9987.28,
+   "benchmark": 9993.33,
    "note": "garde"
   }
  ],
@@ -197,7 +203,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 9935.02,
+   "equity": 9939.0,
    "cash": 8042.14,
    "n_positions": 3,
    "positions": [
@@ -243,11 +249,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T16:10:25.302287+00:00",
      "equity": 9935.02
+    },
+    {
+     "t": "2026-12-16T16:25:33.773515+00:00",
+     "equity": 9939.0
     }
    ]
   },
   "gpt": {
-   "equity": 9909.0,
+   "equity": 9917.64,
    "cash": 6053.18,
    "n_positions": 4,
    "positions": [
@@ -300,6 +310,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T16:10:25.302334+00:00",
      "equity": 9909.0
+    },
+    {
+     "t": "2026-12-16T16:25:33.773553+00:00",
+     "equity": 9917.64
     }
    ]
   }
@@ -307,10 +321,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "TSLA": {
    "points": [
-    {
-     "t": "2026-12-14T16:15:00Z",
-     "c": 363.85
-    },
     {
      "t": "2026-12-14T16:30:00Z",
      "c": 363.52
@@ -537,12 +547,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T16:00:00Z",
-     "c": 360.64
+     "c": 359.765
+    },
+    {
+     "t": "2026-12-16T16:15:00Z",
+     "c": 361.11
     }
    ],
    "entree": 364.76,
    "stop": 344.45,
-   "pl_pct": -1.33
+   "pl_pct": -1.17
   }
  },
  "decisions": [
@@ -687,8 +701,18 @@ window.TRADING_DATA = {
    },
    "sonnet": null,
    "note": ""
+  },
+  {
+   "t": "2026-12-16T16:25:43.643733+00:00",
+   "haiku": null,
+   "sonnet": {
+    "reveil": false,
+    "raison": "TSLA, seule position, est à -1,1% depuis l'entrée, sous le seuil de ±3%, et SPY est stable (+0,09%). Les gros mouvements du scanner (XENE +24%, ALKS +21%, AG -14%) n'ont aucun catalyseur dans les news fournies, donc pas d'opportunité exceptionnelle établie. Aucun résultat imminent, et la dernière réunion date de 124 minutes."
+   },
+   "note": "ronde horaire"
   }
  ],
+ "autopsies": [],
  "dernier_cycle": {
   "id": "2026-12-16_1421",
   "timestamp": "2026-12-16T14:21:21.863751+00:00",
