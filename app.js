@@ -147,7 +147,8 @@
     }).join("");
   }
 
-  const vueDe = (k) => vues[k] || (Flux.actif && ouverte(Date.now()) ? "direct" : "histo");
+  // sans direct (pas de clé, ou clé refusée), on montre toujours les relevés du robot
+  const vueDe = (k) => (!Flux.actif ? "histo" : vues[k] || (ouverte(Date.now()) ? "direct" : "histo"));
 
   function dessiner(c) {
     const fige = Date.now() - dernierPrix() > 60000; // plus de prix : la courbe s'arrête

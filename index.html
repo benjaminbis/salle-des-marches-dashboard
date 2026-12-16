@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <title>Salle des Marchés IA</title>
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body class="viz-root">
   <div class="wrap">
@@ -82,9 +82,10 @@
   </div>
 
   <script src="data.js"></script>
-  <script src="live.js"></script>
-  <script src="graph.js?v=9"></script>
-  <script src="flux.js?v=9"></script>
-  <script src="app.js?v=9"></script>
+  <!-- la clé des prix peut changer : on ne la lit jamais depuis la mémoire du navigateur -->
+  <script>document.write('<script src="live.js?t=' + Date.now() + '"><\/script>');</script>
+  <script src="graph.js?v=10"></script>
+  <script src="flux.js?v=10"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>
