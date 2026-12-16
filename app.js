@@ -45,15 +45,14 @@
     return (memeJour ? "" : new Date(t).toLocaleDateString("fr-FR", { weekday: "long" }) + " ") + "à " + fmtHeure(t);
   }
   function prochaineReunion() {
-    const heures = [[14, 10], [17, 30], [20, 15], [20, 45]]; // UTC, comme trading.yml
-    const n = new Date();
-    for (let j = 0; j < 8; j++) {
-      for (const [h, m] of heures) {
-        const t = new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate() + j, h, m));
-        if (t > n && t.getUTCDay() % 6) {
-          return (j ? t.toLocaleDateString("fr-FR", { weekday: "long" }) + " " : "") + "vers " + fmtHeure(t);
-        }
-      }
+    const heures = ["09:05", "12:30", "15:15"]; // New York, comme engine/planning.py
+    const pas = 300000;
+    let t = Math.ceil(Date.now() / pas) * pas;
+    for (let i = 0; i < 1500; i++, t += pas) {
+      const p = Object.fromEntries(formatNY.formatToParts(t).map((x) => [x.type, x.value]));
+      if (p.weekday[0] === "S" || !heures.includes(`${p.hour}:${p.minute}`)) continue;
+      const memeJour = new Date(t).toDateString() === new Date().toDateString();
+      return (memeJour ? "" : new Date(t).toLocaleDateString("fr-FR", { weekday: "long" }) + " ") + "vers " + fmtHeure(t);
     }
     return "—";
   }
