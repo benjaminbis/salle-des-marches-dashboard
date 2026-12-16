@@ -264,6 +264,9 @@
     el.innerHTML = onglets + D.positions.map((p) => {
       const s = esc(p.symbol), t = trades[p.symbol] || {};
       const stop = ((D.graphes_positions || {})[p.symbol] || {}).stop || t.stop_price;
+      const cg = t.consigne_garde || {};
+      const consigne = [cg.reveil_si, cg.prix_haut && `le cours monte à ${fmtEUR(cg.prix_haut)}`,
+        cg.prix_bas && `le cours descend à ${fmtEUR(cg.prix_bas)}`].filter(Boolean).join(" ; ");
       const depuis = p.ouverte_le || t.t_entree, max = p.echeance_jours || D.config.style_info.max_jours_position;
       return `<article class="position" data-position="${s}">
         <div class="pos-tete">
@@ -276,7 +279,8 @@
         <dl class="faits">
           <div><dt>Acheté</dt><dd>${p.qty.toLocaleString("fr-FR")} action${p.qty > 1 ? "s" : ""} à ${fmtEUR(p.prix_entree)}</dd></div>
           <div><dt>Vaut maintenant (part du total)</dt><dd id="valeur-${s}"></dd></div>
-          ${stop ? `<div><dt>Vendue automatiquement si elle tombe à</dt><dd>${fmtEUR(stop)}</dd></div>` : ""}
+          ${stop ? `<div><dt>Vendue automatiquement si elle tombe à</dt><dd>${fmtEUR(stop)}${t.filet_pct ? ` <span class="muted">(filet : ${t.filet_pct.toLocaleString("fr-FR")} % sous son plus haut, il monte avec le cours)</span>` : ""}</dd></div>` : ""}
+          ${consigne ? `<div><dt>Le comité a demandé à être réveillé si</dt><dd>${esc(consigne)}</dd></div>` : ""}
           ${max ? `<div><dt>Durée</dt><dd>${depuis ? (joursDeBourse(depuis) ? `Depuis ${joursDeBourse(depuis)} j de bourse, ${max} max` : `Achetée aujourd'hui, ${max} j max`) : `${max} jours de bourse max`}</dd></div>` : ""}
         </dl></article>`;
     }).join("");
@@ -331,7 +335,8 @@
       const faits = lignes.filter((l) => l.fait).map((l) => `${etiquette(l.fait)} <b>${esc(l.symbol)}</b>`).join(" ");
       return { t: c.timestamp, reunion: true, faits,
         titre: faits || '<span class="tag hold">RIEN</span> Aucun ordre passé',
-        note: (/urgence/.test(c.declencheur || "") ? "🔔 réunion d'urgence demandée par Sonnet, " : "réunion ") +
+        note: (/comité lui-même/.test(c.declencheur || "") ? "🔔 réunion d'urgence : un cours de réveil fixé par le comité a été atteint, "
+          : /urgence/.test(c.declencheur || "") ? "🔔 réunion d'urgence demandée par Sonnet, " : "réunion ") +
           `présidée par ${esc(NOMS[c.president] || c.president)}`,
         corps: `${dec ? `<p>${esc(dec.resume)}</p>` : ""}
           ${lignes.length ? `<div class="defile"><table class="decisions"><thead><tr><th>Action</th><th>Claude proposait</th><th>GPT proposait</th><th>Décision finale</th><th>Pourquoi</th></tr></thead>
@@ -360,6 +365,7 @@
   // ================= La garde : Haiku puis Sonnet =================
   const issueVeille = (v) => {
     if (v.placement) return "Sonnet a placé l'argent en attente";
+    if (/^cours de réveil atteint/.test(v.note || "")) return "Un cours fixé par le comité a été atteint → Claude et GPT réveillés";
     if (v.haiku && !v.haiku.suspect) return "Haiku n'a réveillé personne";
     const debut = v.haiku ? "Haiku a réveillé Sonnet" : v.note === "ronde horaire" ? "Sonnet a fait sa ronde de l'heure" : "";
     if (!v.sonnet) return debut ? debut + ", qui n'a pas pu répondre" : "Pas de vérification";
