@@ -359,6 +359,7 @@
 
   // ================= La garde : Haiku puis Sonnet =================
   const issueVeille = (v) => {
+    if (v.placement) return "Sonnet a placé l'argent en attente";
     if (v.haiku && !v.haiku.suspect) return "Haiku n'a réveillé personne";
     const debut = v.haiku ? "Haiku a réveillé Sonnet" : v.note === "ronde horaire" ? "Sonnet a fait sa ronde de l'heure" : "";
     if (!v.sonnet) return debut ? debut + ", qui n'a pas pu répondre" : "Pas de vérification";
@@ -378,12 +379,14 @@
     }
     const d = veille[0];
     $("r-veille").textContent = `${fmtDate(d.t)} · ${issueVeille(d)}`;
-    $("r-veille-n").textContent = (d.sonnet && d.sonnet.raison && "Sonnet : " + d.sonnet.raison)
+    $("r-veille-n").textContent = (d.placement && "Sonnet : " + d.placement.raison) || (d.sonnet && d.sonnet.raison && "Sonnet : " + d.sonnet.raison)
       || (d.haiku && d.haiku.raison && "Haiku : " + d.haiku.raison) || d.note || "";
-    const haiku = (v) => v.haiku
+    const achats = (v) => v.placement.achats.map((a) => `${a.qty} ${a.symbol} (${Math.round(a.notional)} $)`).join(", ");
+    const haiku = (v) => v.placement ? `<span class="muted">Pas consulté</span>` : v.haiku
       ? `<span class="tag ${v.haiku.suspect ? "ext" : "hold"}">${v.haiku.suspect ? "RÉVEILLE SONNET" : "LAISSE DORMIR SONNET"}</span><p>${esc(v.haiku.raison)}</p>`
       : `<span class="muted">${v.note === "ronde horaire" ? "Pas consulté : une fois par heure, Sonnet vérifie tout directement" : "—"}</span>`;
-    const sonnet = (v) => v.sonnet
+    const sonnet = (v) => v.placement
+      ? `<span class="tag ext">PLACE L'ARGENT</span><p>${esc(achats(v))}</p><p>${esc(v.placement.raison)}</p>` : v.sonnet
       ? `<span class="tag ${v.sonnet.reveil ? "ext" : "hold"}">${v.sonnet.reveil ? "RÉVEILLE CLAUDE ET GPT" : "LAISSE DORMIR"}</span><p>${esc(v.sonnet.raison || "Raison non enregistrée.")}</p>`
       : `<span class="muted">${v.haiku && !v.haiku.suspect ? "Pas réveillé" : esc(v.note || "—")}</span>`;
     const table = (l) => `<div class="defile"><table class="veille"><thead><tr><th>Passage</th><th>Haiku (premier regard)</th><th>Sonnet (vérifie)</th><th>Qui a réveillé qui</th></tr></thead>
