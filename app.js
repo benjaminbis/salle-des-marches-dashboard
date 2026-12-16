@@ -534,6 +534,28 @@
     document.getElementById("extras").append(card);
   }
 
+  // ---- Carnet crypto : les envolées du marché entier, observées sans rien acheter ----
+  if (D.carnet_crypto) {
+    const k = D.carnet_crypto;
+    const ligne = (nom, b) => `<tr><td><b>${nom}</b></td><td>${b.cas}</td><td>${b.mesures}</td>${b.mesures
+      ? `<td class="${cls(b.moyenne_j1_pct)}">${fmtPct(b.moyenne_j1_pct)}</td><td class="${cls(b.moyenne_j3_pct)}">${fmtPct(b.moyenne_j3_pct)}</td>
+         <td>${b.moyenne_j7_pct == null ? "—" : `<span class="${cls(b.moyenne_j7_pct)}">${fmtPct(b.moyenne_j7_pct)}</span>`}</td>
+         <td>${b.gagnants_j3_pct} %</td><td>${b.stop_touche_pct} %</td>
+         <td class="${cls(b.resultat_moyen_3j_avec_stop_pct)}"><b>${fmtPct(b.resultat_moyen_3j_avec_stop_pct)}</b></td>`
+      : `<td colspan="6" class="muted">premiers résultats 3 jours après la première envolée notée</td>`}</tr>`;
+    const suite = (s, c) => (s && s[c] != null ? `<span class="${cls(s[c])}">${fmtPct(s[c])}</span>` : "…");
+    const card = document.createElement("details");
+    card.className = "card section dyn-card";
+    card.innerHTML = `<summary>📓 Carnet crypto <span class="hint">· les cryptos du monde entier qui s'envolent, notées sans rien acheter (depuis le ${esc(k.depuis)})</span></summary>
+      <p class="muted">Alpaca ne vend qu'une trentaine de cryptos. Ici, le robot note chaque crypto qui prend 20 % ou plus en 24 h parmi les 500 plus grosses, puis ce qu'elle fait ensuite. La dernière colonne répond à la question : acheter au moment où on la voit, stop à 12 %, revente 3 jours après, ça donne quoi en moyenne ? Frais non comptés (environ 1 %).</p>
+      <div class="defile"><table class="decisions"><thead><tr><th></th><th>Envolées notées</th><th>Mesurées</th><th>1 jour après</th><th>3 jours après</th><th>7 jours après</th><th>Gagnantes à 3 j</th><th>Stop touché</th><th>Résultat d'un achat</th></tr></thead>
+      <tbody>${ligne("Tout le marché", k.tout_le_marche)}${ligne("Pas chez Alpaca", k.hors_alpaca)}${ligne("Chez Alpaca", k.chez_alpaca)}</tbody></table></div>
+      <div class="defile"><table class="decisions"><thead><tr><th>Jour</th><th>Crypto</th><th>Hausse en 24 h</th><th>1 j après</th><th>3 j après</th><th>7 j après</th></tr></thead>
+      <tbody>${k.dernieres.map((l) => `<tr><td>${esc(l.jour)}</td><td><b>${esc(l.symbol)}</b> <span class="muted">${esc(l.nom)}${l.chez_alpaca ? " · chez Alpaca" : ""}</span></td>
+        <td class="up">${fmtPct(l.variation_24h_pct)}</td><td>${suite(l.suite, "j1")}</td><td>${suite(l.suite, "j3")}</td><td>${suite(l.suite, "j7")}</td></tr>`).join("")}</tbody></table></div>`;
+    document.getElementById("extras").append(card);
+  }
+
   // ---- Règles : en test, actives, archivées ----
   if (D.regles && D.regles.length) {
     const etat = { "active": "buy", "en test": "ext", "archivée": "hold" };
