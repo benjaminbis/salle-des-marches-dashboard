@@ -1,0 +1,1 @@
+window.FINNHUB_TOKEN = "";

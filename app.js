@@ -50,7 +50,9 @@
   document.getElementById("subtitle").textContent =
     `Deux IA décident ensemble, en paper trading, avec ${D.config.capital_initial.toLocaleString("fr-FR")} $ virtuels · ` +
     `dernière mise à jour : ${fmtDate(D.genere_le)}` +
-    (enSeance ? " · 🟢 séance en cours, données rafraîchies ~15 min" : " · ⚪ bourse fermée, l'usine dort") +
+    (D.live
+      ? ` · ⚡ prix en direct (${D.live.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit", second: "2-digit" })})`
+      : (enSeance ? " · 🟢 séance en cours, données rafraîchies ~15 min" : " · ⚪ bourse fermée, l'usine dort")) +
     prochaine;
 
   // ---- Bandeau d'état (coupe-circuit, mode dégradé, erreurs) ----
@@ -545,17 +547,69 @@
       "<div class='card'><p class='empty'>Aucune donnée — la première réunion n'a pas encore eu lieu.</p></div>";
     return;
   }
-  render(initial);
 
-  // Auto-actualisation : recharge les données toutes les 30 s (en ligne uniquement).
+  // ---- Couche « prix en direct » ----
+  // quotes : derniers prix reçus de Finnhub (clé DÉDIÉE au dashboard : données de
+  // marché publiques uniquement — aucune clé de trading n'est jamais exposée ici).
+  let currentD = initial;
+  let quotes = {};
+  let quotesT = null;
+
+  function applyLive(D) {
+    if (!quotesT || !D.positions || !D.positions.length) return D;
+    const d = JSON.parse(JSON.stringify(D));
+    let total = d.cash || 0;
+    d.positions.forEach((p) => {
+      const q = quotes[p.symbol];
+      if (q) {
+        p.prix_actuel = q;
+        p.valeur = Math.round(p.qty * q * 100) / 100;
+        p.pl_usd = Math.round((q - p.prix_entree) * p.qty * 100) / 100;
+        p.pl_pct = Math.round((q / p.prix_entree - 1) * 10000) / 100;
+      }
+      total += p.valeur;
+    });
+    d.equity = Math.round(total * 100) / 100;
+    d.live = quotesT;
+    return d;
+  }
+
+  render(currentD);
+
   if (location.protocol.indexOf("http") === 0) {
+    // Auto-actualisation : recharge les données complètes toutes les 30 s.
     setInterval(async () => {
       try {
         const r = await fetch("data.js?t=" + Date.now(), { cache: "no-store" });
         const txt = await r.text();
-        const D = JSON.parse(txt.slice(txt.indexOf("=") + 1).trim().replace(/;\s*$/, ""));
-        render(D);
+        currentD = JSON.parse(txt.slice(txt.indexOf("=") + 1).trim().replace(/;\s*$/, ""));
+        render(applyLive(currentD));
       } catch (e) { /* hors ligne : on garde l'affichage actuel */ }
     }, 30000);
+
+    // ⚡ Prix en direct toutes les 10 s sur les positions ouvertes (onglet visible).
+    const token = window.FINNHUB_TOKEN;
+    if (token) {
+      const tick = async () => {
+        if (document.visibilityState !== "visible") return;
+        const pos = currentD.positions || [];
+        if (!pos.length) return;
+        let recu = false;
+        for (const p of pos.slice(0, 8)) {
+          try {
+            const r = await fetch("https://finnhub.io/api/v1/quote?symbol="
+              + encodeURIComponent(p.symbol) + "&token=" + token);
+            const q = await r.json();
+            if (q && q.c) { quotes[p.symbol] = q.c; recu = true; }
+          } catch (e) { /* on garde le dernier prix connu */ }
+        }
+        if (recu) {
+          quotesT = new Date();
+          render(applyLive(currentD));
+        }
+      };
+      tick();
+      setInterval(tick, 10000);
+    }
   }
 })();
