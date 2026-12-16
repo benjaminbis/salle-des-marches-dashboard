@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-16T16:55:40.727728+00:00",
+ "genere_le": "2026-12-16T17:10:46.520004+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10005.43,
+ "equity": 10006.57,
  "cash": 7766.42,
  "positions": [
   {
    "symbol": "ALKS",
    "qty": 10.0,
    "prix_entree": 65.42,
-   "prix_actuel": 65.775,
-   "valeur": 657.75,
-   "pl_usd": 3.55,
-   "pl_pct": 0.54,
+   "prix_actuel": 65.89,
+   "valeur": 658.9,
+   "pl_usd": 4.7,
+   "pl_pct": 0.72,
    "ouverte_le": "2026-12-16T16:46:39.027235+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "FRVO",
    "qty": 30.0,
    "prix_entree": 16.17,
-   "prix_actuel": 16.42,
-   "valeur": 492.6,
-   "pl_usd": 7.5,
-   "pl_pct": 1.55,
+   "prix_actuel": 16.39,
+   "valeur": 491.7,
+   "pl_usd": 6.6,
+   "pl_pct": 1.36,
    "ouverte_le": "2026-12-16T16:46:41.625127+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -124,10 +124,10 @@ window.TRADING_DATA = {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 362.93,
-   "valeur": 1088.79,
-   "pl_usd": -5.49,
-   "pl_pct": -0.5,
+   "prix_actuel": 363.1838,
+   "valeur": 1089.5514,
+   "pl_usd": -4.7286,
+   "pl_pct": -0.43,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -190,6 +190,12 @@ window.TRADING_DATA = {
    "t": "2026-12-16T16:55:40.726660+00:00",
    "portefeuille": 10005.43,
    "benchmark": 10035.75,
+   "note": "garde"
+  },
+  {
+   "t": "2026-12-16T17:10:46.519183+00:00",
+   "portefeuille": 10006.57,
+   "benchmark": 10052.51,
    "note": "garde"
   }
  ],
@@ -289,7 +295,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 9966.72,
+   "equity": 9967.52,
    "cash": 6772.48,
    "n_positions": 5,
    "positions": [
@@ -365,11 +371,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T16:55:27.402300+00:00",
      "equity": 9966.72
+    },
+    {
+     "t": "2026-12-16T17:10:34.781385+00:00",
+     "equity": 9967.52
     }
    ]
   },
   "gpt": {
-   "equity": 9951.99,
+   "equity": 9951.84,
    "cash": 4527.3,
    "n_positions": 6,
    "positions": [
@@ -452,6 +462,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T16:55:27.402341+00:00",
      "equity": 9951.99
+    },
+    {
+     "t": "2026-12-16T17:10:34.781421+00:00",
+     "equity": 9951.84
     }
    ]
   }
@@ -459,10 +473,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "ALKS": {
    "points": [
-    {
-     "t": "2026-12-14T17:00:00Z",
-     "c": 53.82
-    },
     {
      "t": "2026-12-14T17:15:00Z",
      "c": 53.635
@@ -669,19 +679,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T16:45:00Z",
-     "c": 65.84
+     "c": 65.765
+    },
+    {
+     "t": "2026-12-16T17:00:00Z",
+     "c": 65.965
     }
    ],
    "entree": 65.42,
    "stop": 60.81,
-   "pl_pct": 0.54
+   "pl_pct": 0.72
   },
   "FRVO": {
    "points": [
-    {
-     "t": "2026-12-14T17:00:00Z",
-     "c": 12.335
-    },
     {
      "t": "2026-12-14T17:15:00Z",
      "c": 12.35
@@ -884,19 +894,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T16:45:00Z",
-     "c": 16.435
+     "c": 16.485
+    },
+    {
+     "t": "2026-12-16T17:00:00Z",
+     "c": 16.345
     }
    ],
    "entree": 16.17,
    "stop": 15.05,
-   "pl_pct": 1.55
+   "pl_pct": 1.36
   },
   "TSLA": {
    "points": [
-    {
-     "t": "2026-12-14T17:00:00Z",
-     "c": 362.785
-    },
     {
      "t": "2026-12-14T17:15:00Z",
      "c": 362.16
@@ -1123,12 +1133,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T16:45:00Z",
-     "c": 363.185
+     "c": 363.01
+    },
+    {
+     "t": "2026-12-16T17:00:00Z",
+     "c": 362.84
     }
    ],
    "entree": 364.76,
    "stop": 344.45,
-   "pl_pct": -0.5
+   "pl_pct": -0.43
   }
  },
  "decisions": [
@@ -1419,6 +1433,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "ALKS et FRVO affichent +23 % et +21 % sur le jour, mais le comité les a achetées il y a environ 11 minutes, après le mouvement : leur P/L depuis l'entrée est de +0,5 % et +1,5 %, et TSLA est à -0,5 %. Parmi les candidats, XENE (-2,7 % depuis l'ouverture) et AG (-3,8 %) ont fait leur mouvement pendant la nuit, et les autres (EXK, CBRS, SNDK, RKLB) n'ont pas de catalyseur majeur. Aucun résultat n'est imminent et le marché est calme."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-16T17:10:46.344537+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "Deux positions en forte hausse : ALKS +23,55 % (résultats Phase 2 positifs) et FRVO +21,12 % (engagement de 4,8 Md$ du DOE), bien au-delà du seuil de ±3 %."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "ALKS (+0,98 %) et FRVO (+1,3 %) sont à peine au-dessus de leur prix d'entrée : le desk a acheté après le saut de +23 % et +21 %, et la dernière réunion date de 27 min. Parmi les candidats du scanner, XENE a fait son mouvement de nuit (−2,29 % depuis l'ouverture) et ABSI n'a pas de catalyseur frais (news du 15/12), donc aucune opportunité exceptionnelle."
    },
    "note": ""
   }
