@@ -368,7 +368,7 @@
       ? `<span class="tag ${v.sonnet.reveil ? "ext" : "hold"}">${v.sonnet.reveil ? "RÉVEILLE CLAUDE ET GPT" : "LAISSE DORMIR"}</span><p>${esc(v.sonnet.raison || "Raison non enregistrée.")}</p>`
       : `<span class="muted">${v.haiku && !v.haiku.suspect ? "Pas réveillé" : esc(v.note || "—")}</span>`;
     const table = (l) => `<div class="defile"><table class="veille"><thead><tr><th>Passage</th><th>Haiku (premier regard)</th><th>Sonnet (vérifie)</th><th>Qui a réveillé qui</th></tr></thead>
-      <tbody>${l.map((v) => `<tr><td>${fmtDate(v.t)}</td><td>${haiku(v)}</td><td>${sonnet(v)}</td><td><b>${issueVeille(v)}</b></td></tr>`).join("")}</tbody></table></div>`;
+      <tbody>${l.map((v) => `<tr><td>${fmtDate(v.t)}${v.rapprochee ? "<p class='muted'>surveillance rapprochée</p>" : ""}</td><td>${haiku(v)}</td><td>${sonnet(v)}</td><td><b>${issueVeille(v)}</b></td></tr>`).join("")}</tbody></table></div>`;
     el.innerHTML = table(veille.slice(0, 5)) + (veille.length > 5
       ? `<details class="detail"><summary>Voir les passages précédents (${veille.length - 5})</summary>${table(veille.slice(5))}</details>` : "");
   }
