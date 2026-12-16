@@ -577,15 +577,18 @@
   render(currentD);
 
   if (location.protocol.indexOf("http") === 0) {
-    // Auto-actualisation : recharge les données complètes toutes les 30 s.
-    setInterval(async () => {
+    // Auto-actualisation : les données complètes, TOUT DE SUITE au chargement
+    // (le navigateur sert d'abord une copie en cache, parfois périmée), puis toutes les 30 s.
+    const rafraichir = async () => {
       try {
         const r = await fetch("data.js?t=" + Date.now(), { cache: "no-store" });
         const txt = await r.text();
         currentD = JSON.parse(txt.slice(txt.indexOf("=") + 1).trim().replace(/;\s*$/, ""));
         render(applyLive(currentD));
       } catch (e) { /* hors ligne : on garde l'affichage actuel */ }
-    }, 30000);
+    };
+    rafraichir();
+    setInterval(rafraichir, 30000);
 
     // ⚡ Prix en direct toutes les 10 s sur les positions ouvertes (onglet visible).
     const token = window.FINNHUB_TOKEN;
