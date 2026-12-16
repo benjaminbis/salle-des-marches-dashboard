@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-16T17:32:42.935635+00:00",
+ "genere_le": "2026-12-16T17:40:39.846528+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 9999.13,
+ "equity": 10002.81,
  "cash": 2225.04,
  "positions": [
   {
    "symbol": "ALKS",
    "qty": 10.0,
    "prix_entree": 65.42,
-   "prix_actuel": 65.785,
-   "valeur": 657.85,
-   "pl_usd": 3.65,
-   "pl_pct": 0.56,
+   "prix_actuel": 65.99,
+   "valeur": 659.9,
+   "pl_usd": 5.7,
+   "pl_pct": 0.87,
    "ouverte_le": "2026-12-16T16:46:39.027235+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "FRVO",
    "qty": 30.0,
    "prix_entree": 16.17,
-   "prix_actuel": 16.36,
-   "valeur": 490.8,
-   "pl_usd": 5.7,
-   "pl_pct": 1.18,
+   "prix_actuel": 16.42,
+   "valeur": 492.6,
+   "pl_usd": 7.5,
+   "pl_pct": 1.55,
    "ouverte_le": "2026-12-16T16:46:41.625127+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -124,9 +124,9 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 1.0,
    "prix_entree": 331.99,
-   "prix_actuel": 331.86,
-   "valeur": 331.86,
-   "pl_usd": -0.13,
+   "prix_actuel": 331.87,
+   "valeur": 331.87,
+   "pl_usd": -0.12,
    "pl_pct": -0.04,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
@@ -135,10 +135,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 10.0,
    "prix_entree": 91.81,
-   "prix_actuel": 91.785,
-   "valeur": 917.85,
-   "pl_usd": -0.25,
-   "pl_pct": -0.03,
+   "prix_actuel": 91.735,
+   "valeur": 917.35,
+   "pl_usd": -0.75,
+   "pl_pct": -0.08,
    "ouverte_le": "2026-12-16T17:22:42.010952+00:00",
    "prolongations": 0
   },
@@ -157,10 +157,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 3.0,
    "prix_entree": 692.843333,
-   "prix_actuel": 692.52,
-   "valeur": 2077.56,
-   "pl_usd": -0.969999,
-   "pl_pct": -0.05,
+   "prix_actuel": 692.7901,
+   "valeur": 2078.3703,
+   "pl_usd": -0.159699,
+   "pl_pct": -0.01,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   },
@@ -168,10 +168,10 @@ window.TRADING_DATA = {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 361.835,
-   "valeur": 1085.505,
-   "pl_usd": -8.775,
-   "pl_pct": -0.8,
+   "prix_actuel": 361.67,
+   "valeur": 1085.01,
+   "pl_usd": -9.27,
+   "pl_pct": -0.85,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -253,6 +253,12 @@ window.TRADING_DATA = {
    "portefeuille": 9999.13,
    "benchmark": 10043.95,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-16T17:40:39.845734+00:00",
+   "portefeuille": 10002.81,
+   "benchmark": 10052.51,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -278,7 +284,9 @@ window.TRADING_DATA = {
  ],
  "incidents": [],
  "lecons": [],
- "playbook": [],
+ "regles": [],
+ "statistiques": null,
+ "calibration": null,
  "dernier_bilan": null,
  "score": {
   "stats": {
@@ -395,7 +403,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 9965.1,
+   "equity": 9971.92,
    "cash": 6772.48,
    "n_positions": 5,
    "positions": [
@@ -483,11 +491,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T17:32:29.923299+00:00",
      "equity": 9965.1
+    },
+    {
+     "t": "2026-12-16T17:40:31.849315+00:00",
+     "equity": 9971.92
     }
    ]
   },
   "gpt": {
-   "equity": 9955.72,
+   "equity": 9965.19,
    "cash": 4527.3,
    "n_positions": 6,
    "positions": [
@@ -582,8 +594,109 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T17:32:29.923329+00:00",
      "equity": 9955.72
+    },
+    {
+     "t": "2026-12-16T17:40:31.849355+00:00",
+     "equity": 9965.19
     }
    ]
+  },
+  "temoin": {
+   "equity": 9971.92,
+   "cash": 6772.48,
+   "n_positions": 5,
+   "positions": [
+    {
+     "symbol": "TSLA",
+     "qty": 3,
+     "prix_entree": 370.38,
+     "stop": 344.45,
+     "ouverte_le": "2026-12-16T14:23:22.167138+00:00"
+    },
+    {
+     "symbol": "AMD",
+     "qty": 1,
+     "prix_entree": 444.78,
+     "stop": 413.65,
+     "ouverte_le": "2026-12-16T14:23:22.167138+00:00"
+    },
+    {
+     "symbol": "ANT",
+     "qty": 3,
+     "prix_entree": 133.98,
+     "stop": 124.6,
+     "ouverte_le": "2026-12-16T14:23:22.167138+00:00"
+    },
+    {
+     "symbol": "ALKS",
+     "qty": 12,
+     "prix_entree": 65.58,
+     "stop": 60.99,
+     "ouverte_le": "2026-12-16T16:46:41.805241+00:00"
+    },
+    {
+     "symbol": "FRVO",
+     "qty": 30,
+     "prix_entree": 16.09,
+     "stop": 14.96,
+     "ouverte_le": "2026-12-16T16:46:41.805241+00:00"
+    }
+   ],
+   "history": [
+    {
+     "t": "2026-12-16T14:23:22.167138+00:00",
+     "equity": 10000.0
+    },
+    {
+     "t": "2026-12-16T15:32:07.560361+00:00",
+     "equity": 9970.68
+    },
+    {
+     "t": "2026-12-16T15:45:10.950813+00:00",
+     "equity": 9961.22
+    },
+    {
+     "t": "2026-12-16T15:55:24.285220+00:00",
+     "equity": 9959.16
+    },
+    {
+     "t": "2026-12-16T16:10:25.302287+00:00",
+     "equity": 9935.02
+    },
+    {
+     "t": "2026-12-16T16:25:33.773515+00:00",
+     "equity": 9939.0
+    },
+    {
+     "t": "2026-12-16T16:40:30.482519+00:00",
+     "equity": 9946.45
+    },
+    {
+     "t": "2026-12-16T16:46:41.805241+00:00",
+     "equity": 9955.17
+    },
+    {
+     "t": "2026-12-16T16:55:27.402300+00:00",
+     "equity": 9966.72
+    },
+    {
+     "t": "2026-12-16T17:10:34.781385+00:00",
+     "equity": 9967.52
+    },
+    {
+     "t": "2026-12-16T17:22:19.051578+00:00",
+     "equity": 9962.89
+    },
+    {
+     "t": "2026-12-16T17:32:29.923299+00:00",
+     "equity": 9965.1
+    },
+    {
+     "t": "2026-12-16T17:40:31.849372+00:00",
+     "equity": 9971.92
+    }
+   ],
+   "depuis": "2026-12-16T17:40:31.816109+00:00"
   }
  },
  "graphes_positions": {
@@ -799,12 +912,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T17:30:00Z",
-     "c": 65.845
+     "c": 65.9
     }
    ],
    "entree": 65.42,
    "stop": 60.81,
-   "pl_pct": 0.56
+   "pl_pct": 0.87
   },
   "FRVO": {
    "points": [
@@ -1014,12 +1127,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T17:30:00Z",
-     "c": 16.27
+     "c": 16.44
     }
    ],
    "entree": 16.17,
    "stop": 15.05,
-   "pl_pct": 1.18
+   "pl_pct": 1.55
   },
   "GLD": {
    "points": [
@@ -1237,7 +1350,7 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T17:30:00Z",
-     "c": 331.82
+     "c": 331.96
     }
    ],
    "entree": 331.99,
@@ -1457,11 +1570,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T17:15:00Z",
      "c": 91.81
+    },
+    {
+     "t": "2026-12-16T17:30:00Z",
+     "c": 91.78
     }
    ],
    "entree": 91.81,
    "stop": 85.37,
-   "pl_pct": -0.03
+   "pl_pct": -0.08
   },
   "SGOV": {
    "points": [
@@ -1794,12 +1911,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T17:30:00Z",
-     "c": 691.97
+     "c": 693.08
     }
    ],
    "entree": 692.843333,
    "stop": 644.37,
-   "pl_pct": -0.05
+   "pl_pct": -0.01
   },
   "TSLA": {
    "points": [
@@ -2033,12 +2150,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T17:30:00Z",
-     "c": 361.57
+     "c": 361.555
     }
    ],
    "entree": 364.76,
    "stop": 344.45,
-   "pl_pct": -0.8
+   "pl_pct": -0.85
   }
  },
  "decisions": [
@@ -2397,6 +2514,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "ALKS et FRVO ont été achetées à 16:46, après leur saut : elles ne gagnent que +0,56 % et +1,21 % depuis l'entrée, et la dernière réunion date de 48 minutes. XENE a fait son mouvement avant l'ouverture (-2,4 % depuis l'ouverture) ; CBRS (+2,8 % depuis l'ouverture) ne repose que sur une initiation d'analyste ; ABSI (+10,6 % depuis l'ouverture) s'appuie sur une news de la veille, donc sans catalyseur net du jour. Le marché est calme et aucun résultat n'est imminent."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-16T17:40:39.717816+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "ALKS (position) en hausse de +23,43% sur la journée, avec une news de résultats Phase 2 positifs ; FRVO (position) en hausse de +21,64%, avec un engagement de 4,8 Md$ du DOE."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "ALKS et FRVO affichent +23% et +22% sur la journée, mais le desk les a achetées après le saut (P/L depuis l'entrée +0,9% et +1,6%), et la réunion date de 56 minutes. Aucune position ne bouge de ±3% depuis la réunion, il n'y a pas de résultats imminents ni de surveillance rapprochée, et XENE (-2,2% depuis l'ouverture) a fait son mouvement de nuit."
    },
    "note": ""
   }

@@ -522,19 +522,44 @@
   if (D.lecons && D.lecons.length) {
     const card = document.createElement("details");
     card.className = "card section dyn-card";
-    card.innerHTML = `<summary>Leçons retenues <span class="hint">· tirées des journées passées, relues avant chaque décision</span></summary>
+    card.innerHTML = `<summary>Leçons retenues <span class="hint">· notes des 15 derniers jours, pas encore vérifiées</span></summary>
       <div class="props">${[...D.lecons].reverse().map((l) =>
         `<div class="prop"><span class="dot ${l.de}" style="margin-top:4px"></span><span>${esc(l.lecon)} <span class="muted">(${esc(NOMS[l.de] || l.de)}, ${fmtDate(l.t)})</span></span></div>`).join("")}</div>`;
     document.getElementById("extras").append(card);
   }
 
-  // ---- Playbook : les règles permanentes du desk ----
-  if (D.playbook && D.playbook.length) {
+  // ---- Règles : en test, actives, archivées ----
+  if (D.regles && D.regles.length) {
+    const etat = { "active": "buy", "en test": "ext", "archivée": "hold" };
     const card = document.createElement("details");
     card.className = "card section dyn-card";
-    card.innerHTML = `<summary>📖 Playbook du desk <span class="hint">· ${D.playbook.length}/10 règles, relues avant chaque décision · évolue au bilan du soir</span></summary>
-      <div class="props">${D.playbook.map((r, i) =>
-        `<div class="prop"><span class="tag hold">${i + 1}</span><span>${esc(r)}</span></div>`).join("")}</div>`;
+    card.innerHTML = `<summary>📖 Règles du desk <span class="hint">· une règle est testée en secret, puis appliquée seulement si elle rapporte</span></summary>
+      <div class="defile"><table class="decisions"><thead><tr><th>État</th><th>Règle</th><th>Mesure</th></tr></thead>
+      <tbody>${D.regles.map((r) => {
+        const m = r.mesure || {};
+        return `<tr><td><span class="tag ${etat[r.statut] || "hold"}">${esc(r.statut.toUpperCase())}</span></td>
+          <td><b>${esc(r.sens)}</b> : ${esc(r.texte)}<p class="muted">${esc(r.raison_statut)}, depuis le ${esc(r.statut_depuis)}</p></td>
+          <td>${m.cas ? `${m.cas}/30 cas, ${m.jours}/15 jours<br><span class="${cls(m.effet_moyen_pct)}">${fmtPct(m.effet_moyen_pct)}</span> en moyenne` : `${r.cas_notes} cas noté(s), résultats attendus`}</td></tr>`;
+      }).join("")}</tbody></table></div>`;
+    document.getElementById("extras").append(card);
+  }
+
+  // ---- Est-ce que le robot apprend ? ----
+  const temoin = (D.fantomes || {}).temoin, avecMemoire = (D.fantomes || {}).claude;
+  if (temoin && avecMemoire) {
+    const noms = { hausse_demain: "Hausse demain", hausse_7_seances: "Hausse dans 7 séances", plus5_avant_stop: "+5 % avant le stop" };
+    const cal = Object.entries(D.calibration || {});
+    const b = (x) => (x ? `${x.brier.toLocaleString("fr-FR")} <span class="muted">(${x.previsions})</span>` : "—");
+    const card = document.createElement("details");
+    card.className = "card section dyn-card";
+    card.innerHTML = `<summary>🎓 Le robot apprend-il vraiment ? <span class="hint">· Claude avec mémoire contre Claude sans mémoire</span></summary>
+      <p>Avec mémoire : <b>${fmtEUR(avecMemoire.equity)}</b> · sans mémoire : <b>${fmtEUR(temoin.equity)}</b>
+        <span class="muted">(simulation, même point de départ le ${fmtDate(temoin.depuis)})</span></p>
+      ${cal.length ? `<div class="defile"><table><thead><tr><th>Prévision</th><th class="num-col">Claude</th><th class="num-col">GPT</th><th class="num-col">Sans mémoire</th><th class="num-col">À battre</th></tr></thead>
+        <tbody>${cal.map(([q, c]) => `<tr><td>${noms[q]}</td><td class="num-col">${b(c.claude)}</td><td class="num-col">${b(c.gpt)}</td><td class="num-col">${b(c.temoin)}</td>
+          <td class="num-col">${c.brier_si_on_annoncait_toujours_cette_moyenne.toLocaleString("fr-FR")}</td></tr>`).join("")}</tbody></table></div>
+        <p class="muted">Erreur de prévision : plus c'est bas, mieux c'est. Entre parenthèses, le nombre de prévisions notées.</p>`
+      : "<p class='empty'>Les premières notes arriveront après une séance complète.</p>"}`;
     document.getElementById("extras").append(card);
   }
 
@@ -550,6 +575,7 @@
          ${(a.lecons || []).map((l) => `<p class="muted">📌 retient : ${esc(l)}</p>`).join("")}
          ${(a.regles_a_ajouter || []).map((r) => `<p class="muted">➕ propose : ${esc(r)}</p>`).join("")}
          ${(a.regles_a_retirer || []).map((r) => `<p class="muted">➖ retirer : ${esc(r)}</p>`).join("")}</div>`).join("")}</div>
+      ${(b.regles_mises_en_test || []).map((r) => `<p>🧪 mise en test : ${esc(r)}</p>`).join("")}
       ${(b.occasions && b.occasions.length) ? `
       <h3 style="margin:14px 0 6px">👁 Occasions vues mais non prises — le verdict</h3>
       <table><thead><tr><th>Action</th><th>Vu à</th><th>Clôture</th><th>Depuis</th><th>Pourquoi pas prise</th></tr></thead>
