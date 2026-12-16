@@ -25,9 +25,33 @@
     `<span class="badge">${esc(NOMS.gpt)}</span>` +
     `<span class="badge">Risque : ${esc(D.config.risk.label)}</span>` +
     `<span class="badge">${esc(D.config.style_info.label)}</span>`;
+  const reunions = [[14, 10, "pré-ouverture"], [17, 30, "milieu de séance"],
+                    [20, 15, "fin de séance"], [20, 45, "bilan du soir"]];
+  let prochaine = "";
+  const mtn = new Date();
+  for (let add = 0; add < 8 && !prochaine; add++) {
+    const base = new Date(Date.UTC(mtn.getUTCFullYear(), mtn.getUTCMonth(), mtn.getUTCDate() + add));
+    if (base.getUTCDay() === 0 || base.getUTCDay() === 6) continue;
+    for (const [h, m, label] of reunions) {
+      const t = new Date(Date.UTC(base.getUTCFullYear(), base.getUTCMonth(), base.getUTCDate(), h, m));
+      if (t > mtn) {
+        const minutes = Math.round((t - mtn) / 60000);
+        const attente = minutes < 60 ? `dans ${minutes} min` : `dans ${Math.floor(minutes / 60)} h ${String(minutes % 60).padStart(2, "0")}`;
+        prochaine = ` · ⏳ prochaine réunion : ${t.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })} (${label}, ${attente})`;
+        break;
+      }
+    }
+  }
+  const enSeance = (() => {
+    const u = mtn.getUTCHours() * 60 + mtn.getUTCMinutes();
+    const jour = mtn.getUTCDay();
+    return jour >= 1 && jour <= 5 && u >= 870 && u <= 1260; // 14h30–21h00 UTC
+  })();
   document.getElementById("subtitle").textContent =
     `Deux IA décident ensemble, en paper trading, avec ${D.config.capital_initial.toLocaleString("fr-FR")} $ virtuels · ` +
-    `dernière mise à jour : ${fmtDate(D.genere_le)}`;
+    `dernière mise à jour : ${fmtDate(D.genere_le)}` +
+    (enSeance ? " · 🟢 séance en cours, données rafraîchies ~15 min" : " · ⚪ bourse fermée, l'usine dort") +
+    prochaine;
 
   // ---- Bandeau d'état (coupe-circuit, mode dégradé, erreurs) ----
   const banner = document.getElementById("banner");
