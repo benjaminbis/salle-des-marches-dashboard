@@ -10,6 +10,10 @@ window.Flux = (function () {
   let abonnes = new Set(), surPrix = () => {};
   const token = window.FINNHUB_TOKEN;
   const suspects = {};
+  // Une crypto (SOL/USD) s'appelle BINANCE:SOLUSDT chez Finnhub.
+  const code = (s) => (s.includes("/") ? "BINANCE:" + s.split("/")[0] + "USDT" : s);
+  const noms = {};       // code Finnhub -> notre symbole
+  const introuvables = new Set();
 
   function recevoir(s, p, t) {
     const a = prix[s];
@@ -28,8 +32,9 @@ window.Flux = (function () {
   function abonner() {
     if (!ws || ws.readyState !== 1) return;
     const voulus = new Set([...prioritaires, ...autres].slice(0, 45));
-    voulus.forEach((s) => { if (!abonnes.has(s)) ws.send(JSON.stringify({ type: "subscribe", symbol: s })); });
-    abonnes.forEach((s) => { if (!voulus.has(s)) ws.send(JSON.stringify({ type: "unsubscribe", symbol: s })); });
+    voulus.forEach((s) => { noms[code(s)] = s; });
+    voulus.forEach((s) => { if (!abonnes.has(s)) ws.send(JSON.stringify({ type: "subscribe", symbol: code(s) })); });
+    abonnes.forEach((s) => { if (!voulus.has(s)) ws.send(JSON.stringify({ type: "unsubscribe", symbol: code(s) })); });
     abonnes = voulus;
   }
 
@@ -40,7 +45,7 @@ window.Flux = (function () {
       const m = JSON.parse(e.data);
       if (m.type !== "trade") return;
       attente = 2000;
-      (m.data || []).forEach((x) => recevoir(x.s, x.p, x.t));
+      (m.data || []).forEach((x) => recevoir(noms[x.s] || x.s, x.p, x.t));
     };
     ws.onclose = () => {
       setTimeout(connecter, attente);
@@ -53,15 +58,16 @@ window.Flux = (function () {
     // d'abord un prix pour chaque titre, puis un tour sur deux pour nos positions
     const tous = [...prioritaires, ...autres];
     if (!tous.length) return;
-    const sans = tous.find((s) => !prix[s] || !prix[s].veille);
+    const sans = tous.find((s) => (!prix[s] || !prix[s].veille) && !introuvables.has(s));
     tour++;
     const liste = tour % 2 || !autres.length ? prioritaires : autres;
     const s = sans || liste[Math.floor(tour / 2) % liste.length];
     try {
-      const r = await fetch(`https://finnhub.io/api/v1/quote?symbol=${encodeURIComponent(s)}&token=${token}`);
+      const r = await fetch(`https://finnhub.io/api/v1/quote?symbol=${encodeURIComponent(code(s))}&token=${token}`);
       if (r.status === 429) { pause = Date.now() + 20000; return; }
       const q = await r.json();
-      if (!q || !q.c) { if (sans) autres = autres.filter((x) => x !== s); return; }
+      // Sans prix, on ne redemande pas ce symbole à chaque tour : les autres attendraient.
+      if (!q || !q.c) { if (sans) { introuvables.add(s); autres = autres.filter((x) => x !== s); } return; }
       // l'heure de l'API est à la seconde : une transaction de la même seconde fait foi
       const a = prix[s], t = q.t * 1000;
       if (!a) { prix[s] = { p: q.c, t, veille: q.pc }; surPrix(s); return; }
@@ -85,7 +91,7 @@ window.Flux = (function () {
       const boucle = async () => {
         await demander();
         // au démarrage, on remplit vite les prix manquants
-        const manque = [...prioritaires, ...autres].some((s) => !prix[s] || !prix[s].veille);
+        const manque = [...prioritaires, ...autres].some((s) => (!prix[s] || !prix[s].veille) && !introuvables.has(s));
         setTimeout(boucle, manque && Date.now() >= pause ? 500 : 5000);
       };
       boucle();
