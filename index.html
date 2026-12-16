@@ -5,62 +5,78 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <title>Salle des Marchés IA</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body class="viz-root">
   <div class="wrap">
     <header>
       <h1>Salle des Marchés IA</h1>
-      <div class="badges" id="badges"></div>
+      <span class="badge" id="mode"></span>
+      <div class="etat" id="etat"></div>
     </header>
-    <p class="subtitle" id="subtitle"></p>
 
     <div class="banner" id="banner"></div>
 
-    <div class="tiles" id="tiles"></div>
-
-    <div class="card section">
-      <h2>🥊 Le match : Claude vs GPT <span class="hint">· chaque trade est porté au compte des IA qui l'ont défendu</span></h2>
-      <div id="match"></div>
-    </div>
-
-    <div class="grid-2">
-      <div class="card chart-box">
-        <h2>Portefeuille vs S&amp;P 500 <span class="hint">· base 10 000 $</span></h2>
-        <div class="legend" id="legend"></div>
-        <svg id="equity-chart" viewBox="0 0 720 300" role="img" aria-label="Évolution du portefeuille comparée au S&P 500"></svg>
-        <div class="tooltip" id="tooltip"></div>
+    <section class="card section">
+      <div class="muted">Valeur du portefeuille</div>
+      <div><span class="total" id="total"></span></div>
+      <div class="gain"><span id="gain"></span> <span class="muted">depuis le départ à <span id="depart"></span></span></div>
+      <p class="resume" id="resume"></p>
+      <div class="barre">
+        <div id="vues-total"></div>
+        <div class="legend" id="legend">
+          <span><span class="swatch" style="background:var(--series-1)"></span>Les IA</span>
+          <span><span class="swatch" style="background:var(--marche)"></span>Le marché (S&amp;P 500, même mise)</span>
+        </div>
       </div>
-      <div class="card">
-        <h2>Mandat de risque <span class="hint" id="risk-name"></span></h2>
-        <ul class="risk-list" id="risk-list"></ul>
-        <p class="style-note" id="style-note"></p>
-      </div>
-    </div>
+      <div id="courbe-total"></div>
+      <dl class="faits">
+        <div><dt>Placé en actions</dt><dd id="f-investi"></dd></div>
+        <div><dt>En cash</dt><dd id="f-cash"></dd></div>
+        <div><dt>Le marché sur la même période</dt><dd id="f-marche"></dd></div>
+        <div><dt>Prochaine réunion des IA</dt><dd id="f-reunion"></dd></div>
+      </dl>
+    </section>
 
-    <div class="card section">
-      <h2>Positions ouvertes</h2>
+    <section class="card section">
+      <h2>Les actions détenues</h2>
       <div id="positions"></div>
-    </div>
+    </section>
 
-    <div class="card section">
-      <h2>Dernier cycle de décision <span class="hint" id="cycle-meta"></span></h2>
-      <div class="agents" id="cycle"></div>
-    </div>
+    <section class="card section">
+      <h2>Qui gagne ?</h2>
+      <table class="classement"><tbody id="classement"></tbody></table>
+      <details class="detail"><summary>Le score détaillé de Claude et de GPT</summary><div id="match"></div></details>
+    </section>
 
-    <div class="card section">
-      <h2>Historique des cycles</h2>
+    <section class="card section">
+      <h2>La dernière décision <span class="hint" id="cycle-meta"></span></h2>
+      <div id="decision"></div>
+      <details class="detail"><summary>Lire tout le débat entre les IA</summary><div class="agents" id="cycle"></div></details>
+    </section>
+
+    <h2 class="groupe">Pour aller plus loin</h2>
+    <details class="card section">
+      <summary>Les règles de sécurité <span class="hint" id="risk-name"></span></summary>
+      <ul class="risk-list" id="risk-list"></ul>
+      <p class="style-note" id="style-note"></p>
+    </details>
+    <details class="card section">
+      <summary>Toutes les réunions</summary>
       <div id="history"></div>
-    </div>
+    </details>
+    <div id="extras"></div>
 
     <footer>
-      Expérience de paper trading — argent 100&nbsp;% virtuel. Les décisions sont prises
-      conjointement par deux IA et ne constituent pas un conseil en investissement.
+      <p id="maj"></p>
+      <p>Argent 100&nbsp;% virtuel (paper trading). Ceci n'est pas un conseil en investissement.</p>
     </footer>
   </div>
 
   <script src="data.js"></script>
   <script src="live.js"></script>
-  <script src="app.js"></script>
+  <script src="graph.js?v=2"></script>
+  <script src="flux.js?v=2"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>

@@ -1,135 +1,304 @@
-/* Dashboard — rend tout à partir de window.TRADING_DATA (généré par le moteur).
-   La page se ré-actualise toute seule toutes les 30 s (en ligne). */
+/* Dashboard — tout vient de window.TRADING_DATA (écrit par le moteur) et de Flux
+   (prix en direct). Deux vitesses :
+   - afficher(D)  : la structure, seulement quand le moteur publie du nouveau ;
+   - tictac()     : les chiffres et les courbes, en continu, sans reconstruire la page. */
 (function () {
-  function render(D) {
-  document.querySelectorAll(".dyn-card").forEach((e) => e.remove());
+  const NOMS = { claude: "Claude Fable 5.2", gpt: "GPT-6.3 Astra" };
+  const BLEU = "var(--series-1)", GRIS = "var(--marche)";
+  const DUREE_DIRECT = 5 * 60 * 1000; // la vue « Direct » montre les 5 dernières minutes
+  const $ = (id) => document.getElementById(id);
 
-  const fmtEUR = (v) => v.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " $";
-  const fmtPct = (v, signe = true) =>
-    (signe && v > 0 ? "+" : "") + v.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " %";
+  const nb = (v, d = 2) => v.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
+  const fmtEUR = (v) => nb(v) + " $";
+  const signe = (v) => (v > 0 ? "+" : "");
+  const fmtPct = (v) => signe(v) + nb(v) + " %";
   const fmtDate = (iso) => new Date(iso).toLocaleString("fr-FR", {
-    day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit",
-  });
+    day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+  const fmtHeure = (t) => new Date(t).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const cls = (v) => (v >= 0 ? "up" : "down");
 
-  const NOMS = { claude: "Claude Fable 5.2", gpt: "GPT-6.3 Astra" };
+  if (!window.TRADING_DATA) {
+    document.querySelector(".wrap").innerHTML =
+      "<div class='card'><p class='empty'>Aucune donnée : la première réunion n'a pas encore eu lieu.</p></div>";
+    return;
+  }
 
-  // ---- Badges & sous-titre ----
-  const badges = document.getElementById("badges");
-  badges.innerHTML =
-    (D.mode === "demo"
-      ? '<span class="badge demo">MODE DÉMO — données simulées</span>'
-      : '<span class="badge live">LIVE · paper trading</span>') +
-    `<span class="badge">${esc(NOMS.claude)}</span>` +
-    `<span class="badge">${esc(NOMS.gpt)}</span>` +
-    `<span class="badge">Risque : ${esc(D.config.risk.label)}</span>` +
-    `<span class="badge">${esc(D.config.style_info.label)}</span>`;
-  const reunions = [[14, 10, "pré-ouverture"], [17, 30, "milieu de séance"],
-                    [20, 15, "fin de séance"], [20, 45, "bilan du soir"]];
-  let prochaine = "";
-  const mtn = new Date();
-  for (let add = 0; add < 8 && !prochaine; add++) {
-    const base = new Date(Date.UTC(mtn.getUTCFullYear(), mtn.getUTCMonth(), mtn.getUTCDate() + add));
-    if (base.getUTCDay() === 0 || base.getUTCDay() === 6) continue;
-    for (const [h, m, label] of reunions) {
-      const t = new Date(Date.UTC(base.getUTCFullYear(), base.getUTCMonth(), base.getUTCDate(), h, m));
-      if (t > mtn) {
-        const minutes = Math.round((t - mtn) / 60000);
-        const attente = minutes < 60 ? `dans ${minutes} min` : `dans ${Math.floor(minutes / 60)} h ${String(minutes % 60).padStart(2, "0")}`;
-        prochaine = ` · ⏳ prochaine réunion : ${t.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })} (${label}, ${attente})`;
-        break;
+  let D = window.TRADING_DATA;
+  const courbes = {};        // "total" ou symbole -> Courbe
+  const vues = {};           // vue choisie par l'utilisateur : "direct" | "histo"
+  let releves = {};          // "total" ou symbole -> [{t, v}] : un point par seconde
+
+  // ================= Horaires de la bourse (heure de New York) =================
+  const formatNY = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/New_York", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+  function ouverte(t) {
+    const p = Object.fromEntries(formatNY.formatToParts(t).map((x) => [x.type, x.value]));
+    const min = +p.hour * 60 + +p.minute;
+    return p.weekday !== "Sat" && p.weekday !== "Sun" && min >= 570 && min < 960;
+  }
+  function prochaineOuverture() {
+    const quart = 900000;
+    let t = Math.ceil(Date.now() / quart) * quart;
+    for (let i = 0; i < 400 && !ouverte(t); i++) t += quart;
+    const memeJour = new Date(t).toDateString() === new Date().toDateString();
+    return (memeJour ? "" : new Date(t).toLocaleDateString("fr-FR", { weekday: "long" }) + " ") + "à " + fmtHeure(t);
+  }
+  function prochaineReunion() {
+    const heures = [[14, 10], [17, 30], [20, 15], [20, 45]]; // UTC, comme trading.yml
+    const n = new Date();
+    for (let j = 0; j < 8; j++) {
+      for (const [h, m] of heures) {
+        const t = new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate() + j, h, m));
+        if (t > n && t.getUTCDay() % 6) {
+          return (j ? t.toLocaleDateString("fr-FR", { weekday: "long" }) + " " : "") + "vers " + fmtHeure(t);
+        }
       }
     }
-  }
-  const enSeance = (() => {
-    const u = mtn.getUTCHours() * 60 + mtn.getUTCMinutes();
-    const jour = mtn.getUTCDay();
-    return jour >= 1 && jour <= 5 && u >= 870 && u <= 1260; // 14h30–21h00 UTC
-  })();
-  document.getElementById("subtitle").textContent =
-    `Deux IA décident ensemble, en paper trading, avec ${D.config.capital_initial.toLocaleString("fr-FR")} $ virtuels · ` +
-    `dernière mise à jour : ${fmtDate(D.genere_le)}` +
-    (D.live
-      ? ` · ⚡ prix en direct (${D.live.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit", second: "2-digit" })})`
-      : (enSeance ? " · 🟢 séance en cours, données rafraîchies ~15 min" : " · ⚪ bourse fermée, l'usine dort")) +
-    prochaine;
-
-  // ---- Bandeau d'état (coupe-circuit, mode dégradé, erreurs) ----
-  const banner = document.getElementById("banner");
-  const dc = D.dernier_cycle || {};
-  const alertes = [];
-  if (dc.coupe_circuit) {
-    alertes.push(`<b>⛔ Coupe-circuit actif</b> : ${fmtPct(dc.coupe_circuit.perte_jour_pct)} aujourd'hui ` +
-      `(limite ${dc.coupe_circuit.limite_pct} %) — achats suspendus, ventes permises.`);
-  }
-  if (dc.mode_degrade) {
-    alertes.push(`<b>⚠ Mode dégradé au dernier cycle</b> : ${esc(dc.mode_degrade)}.`);
-  }
-  if (dc.erreurs && dc.erreurs.length) {
-    alertes.push(`<b>⚠ ${dc.erreurs.length} erreur(s) au dernier cycle</b> (le cycle a continué en sécurité) :` +
-      `<ul>${dc.erreurs.slice(0, 5).map((e) => `<li>${esc(e)}</li>`).join("")}</ul>`);
-  }
-  if (alertes.length) {
-    banner.className = "banner " + (dc.coupe_circuit ? "crit" : "warn");
-    banner.innerHTML = alertes.join("<br>");
+    return "—";
   }
 
-  // ---- Tuiles ----
-  const capital = D.config.capital_initial;
-  const pl = D.equity - capital;
-  const plPct = (pl / capital) * 100;
-  const hist = D.equity_history || [];
-  const benchLast = hist.length ? hist[hist.length - 1].benchmark : capital;
-  const benchPct = ((benchLast - capital) / capital) * 100;
-  const ecart = plPct - benchPct;
+  // ================= Calculs en direct =================
+  const prixDe = (s, secours) => (Flux.prix[s] ? Flux.prix[s].p : secours);
 
-  document.getElementById("tiles").innerHTML = `
-    <div class="card tile">
-      <div class="label">Valeur du portefeuille</div>
-      <div class="value">${fmtEUR(D.equity)}</div>
-      <div class="delta ${cls(pl)}">${pl >= 0 ? "+" : ""}${fmtEUR(pl).replace("$", "$")} depuis le départ</div>
-    </div>
-    <div class="card tile">
-      <div class="label">Performance</div>
-      <div class="value ${cls(plPct)}">${fmtPct(plPct)}</div>
-      <div class="delta">S&amp;P 500 sur la période : ${fmtPct(benchPct)}</div>
-    </div>
-    <div class="card tile">
-      <div class="label">Écart vs S&amp;P 500</div>
-      <div class="value ${cls(ecart)}">${fmtPct(ecart)}</div>
-      <div class="delta">${ecart >= 0 ? "les IA battent l'indice" : "l'indice fait mieux"}</div>
-    </div>
-    <div class="card tile">
-      <div class="label">Cash disponible</div>
-      <div class="value">${fmtEUR(D.cash)}</div>
-      <div class="delta">${((D.cash / D.equity) * 100).toFixed(0)} % du portefeuille</div>
-    </div>`;
+  function calculer() {
+    const cap = D.config.capital_initial;
+    let total = D.cash || 0;
+    const positions = (D.positions || []).map((p) => {
+      const prix = prixDe(p.symbol, p.prix_actuel), valeur = p.qty * prix;
+      total += valeur;
+      return { ...p, prix, valeur, gain: (prix - p.prix_entree) * p.qty, pct: (prix / p.prix_entree - 1) * 100 };
+    });
+    const h = D.equity_history || [];
+    const spy = Flux.prix.SPY;
+    const marche = spy && D.benchmark_prix_initial
+      ? (cap * spy.p) / D.benchmark_prix_initial
+      : (h.length ? h[h.length - 1].benchmark : cap);
+    const seul = (qui) => {
+      const f = (D.fantomes || {})[qui];
+      if (!f) return null;
+      if (!(f.positions || []).some((p) => Flux.prix[p.symbol])) return f.equity;
+      return f.positions.reduce((s, p) => s + p.qty * prixDe(p.symbol, p.prix_entree), f.cash || 0);
+    };
+    return { cap, total, positions, marche, claude: seul("claude"), gpt: seul("gpt") };
+  }
 
-  // ---- Le match Claude vs GPT ----
-  (function renderMatch() {
-    const el = document.getElementById("match");
-    const sc = D.score;
+  // Écrit un nombre et le fait clignoter en vert ou rouge quand il bouge.
+  function chiffre(el, v, texte, clignote) {
+    if (!el || el.textContent === texte) return;
+    const avant = el._v;
+    el.textContent = texte; el._v = v;
+    if (clignote && avant !== undefined && v !== avant) {
+      el.classList.remove("monte", "baisse");
+      void el.offsetWidth; // relance l'animation
+      el.classList.add(v > avant ? "monte" : "baisse");
+    }
+  }
+  function ecrire(id, v, texte, couleur, clignote) {
+    const el = $(id);
     if (!el) return;
-    if (!sc || !sc.stats) { el.innerHTML = "<p class='empty'>Les scores apparaîtront après les premiers cycles.</p>"; return; }
-    const côtés = [["claude", "var(--series-2)"], ["gpt", "var(--series-1)"]];
+    chiffre(el, v, texte, clignote);
+    if (couleur) { el.classList.toggle("up", v >= 0); el.classList.toggle("down", v < 0); }
+  }
+
+  // ================= Mise à jour continue =================
+  function tictac() {
+    const c = calculer(), gain = c.total - c.cap, pct = (gain / c.cap) * 100;
+    const pctM = (c.marche / c.cap - 1) * 100, ecart = c.total - c.marche;
+
+    ecrire("total", c.total, fmtEUR(c.total), false, true);
+    ecrire("gain", gain, `${signe(gain)}${fmtEUR(gain)} (${fmtPct(pct)})`, true);
+    const n = c.positions.length;
+    $("resume").textContent =
+      (n ? `Les IA détiennent ${n} action${n > 1 ? "s" : ""} en ce moment (${c.positions.map((p) => p.symbol).join(", ")}). `
+         : "Les IA n'ont aucune action en ce moment, tout est en cash. ") +
+      (Math.abs(ecart) < 1 ? "Elles font jeu égal avec le marché."
+        : ecart > 0 ? `Elles font mieux que le marché, de ${fmtEUR(ecart)}.`
+                    : `Elles font moins bien que le marché, de ${fmtEUR(-ecart)}.`);
+    ecrire("f-investi", c.total - D.cash, fmtEUR(c.total - D.cash));
+    ecrire("f-cash", D.cash, fmtEUR(D.cash));
+    ecrire("f-marche", pctM, fmtPct(pctM), true);
+
+    c.positions.forEach((p) => {
+      const s = p.symbol, f = Flux.prix[s];
+      ecrire("prix-" + s, p.prix, fmtEUR(p.prix), false, true);
+      ecrire("gain-" + s, p.gain, `${signe(p.gain)}${fmtEUR(p.gain)} (${fmtPct(p.pct)})`, true);
+      ecrire("valeur-" + s, p.valeur, `${fmtEUR(p.valeur)} (${nb((p.valeur / c.total) * 100, 0)} %)`);
+      if (f && f.veille) { const j = (f.p / f.veille - 1) * 100; ecrire("jour-" + s, j, fmtPct(j), true); }
+    });
+    classement(c);
+    dessiner(c);
+    etat();
+  }
+
+  function classement(c) {
+    const lignes = [
+      ["Les deux IA ensemble", "le vrai portefeuille", c.total, BLEU],
+      ["Claude tout seul", "simulation", c.claude, "var(--series-2)"],
+      ["GPT tout seul", "simulation", c.gpt, "var(--series-3)"],
+      ["Le marché", "10 000 $ placés sur le S&P 500".replace("10 000", nb(c.cap, 0)), c.marche, GRIS],
+    ].filter((l) => l[2] != null).sort((a, b) => b[2] - a[2]);
+    $("classement").innerHTML = lignes.map(([nom, note, v, coul], i) => {
+      const p = (v / c.cap - 1) * 100;
+      return `<tr><td class="rang">${i + 1}</td>
+        <td><span class="dot" style="background:${coul}"></span><b>${nom}</b> <span class="muted">${esc(note)}</span></td>
+        <td class="num-col">${fmtEUR(v)}</td><td class="num-col ${cls(p)}">${fmtPct(p)}</td></tr>`;
+    }).join("");
+  }
+
+  const vueDe = (k) => vues[k] || (Flux.actif && ouverte(Date.now()) ? "direct" : "histo");
+
+  function dessiner(c) {
+    const fige = Date.now() - dernierPrix() > 60000; // plus de prix : la courbe s'arrête
+    // seule sur son graphique, une courbe est verte au-dessus du départ (ou de l'achat), rouge en dessous
+    const couleur = (v, ref) => (v >= ref ? "var(--good)" : "var(--critical)");
+    const un = (k, titre, coul, histo, valeur, reperes) => {
+      const g = courbes[k];
+      if (!g) return;
+      const direct = vueDe(k) === "direct";
+      document.querySelectorAll(`[data-courbe="${k}"] button`).forEach((b) =>
+        b.setAttribute("aria-pressed", String(b.dataset.vue === vueDe(k))));
+      if (k === "total") $("legend").hidden = direct;
+      g.maj(direct
+        ? { titre, direct, fige, reperes, ecartMin: valeur * (k === "total" ? 0.0002 : 0.0005),
+            series: [{ nom: titre, couleur: coul, pts: releves[k] || [] }],
+            vide: ouverte(Date.now()) ? "En attente des premiers prix…" : "Bourse fermée : rien ne bouge pour l'instant" }
+        : { titre, reperes, series: histo, vide: "La courbe apparaîtra après quelques relevés" });
+    };
+    const now = Date.now(), h = D.equity_history || [];
+    const serie = (cle, v) => h.map((p) => ({ t: +new Date(p.t), v: p[cle] })).concat(Flux.actif ? [{ t: now, v }] : []);
+    un("total", "Portefeuille", couleur(c.total, c.cap), [
+      { nom: "Les IA", couleur: BLEU, pts: serie("portefeuille", c.total) },
+      { nom: "Le marché", couleur: GRIS, pts: serie("benchmark", c.marche) }], c.total);
+    c.positions.forEach((p) => {
+      const g = (D.graphes_positions || {})[p.symbol] || {};
+      const pts = (g.points || []).map((x) => ({ t: +new Date(x.t), v: x.c }));
+      const f = Flux.prix[p.symbol];
+      if (f && pts.length && f.t > pts[pts.length - 1].t) pts.push({ t: f.t, v: f.p });
+      const coul = couleur(p.prix, p.prix_entree);
+      un(p.symbol, p.symbol, coul, [{ nom: p.symbol, couleur: coul, pts }], p.prix,
+        [{ nom: "Acheté à", v: p.prix_entree }].concat(g.stop ? [{ nom: "Vente automatique à", v: g.stop }] : []));
+    });
+  }
+
+  function dernierPrix() {
+    return Math.max(0, ...(D.positions || []).map((p) => p.symbol).concat("SPY")
+      .map((s) => (Flux.prix[s] ? Flux.prix[s].t : 0)));
+  }
+
+  function etat() {
+    const el = $("etat"), age = Math.max(0, Math.round((Date.now() - dernierPrix()) / 1000));
+    let classe = "", texte;
+    if (!Flux.actif) texte = `Prix relevés par le robot à ${fmtHeure(D.genere_le)} (pas de direct ici)`;
+    else if (age < 60) { classe = "direct"; texte = `En direct · dernier prix il y a ${age} s`; }
+    else if (ouverte(Date.now())) { classe = "attente"; texte = dernierPrix() ? `Dernier prix reçu à ${fmtHeure(dernierPrix())}` : "Connexion au direct…"; }
+    else texte = `Bourse fermée · rouvre ${prochaineOuverture()}`;
+    el.className = "etat " + classe;
+    el.textContent = texte;
+  }
+
+  // Un point par seconde pour les courbes « Direct » (gardés si on recharge la page).
+  function relever() {
+    const now = Date.now();
+    if (now - dernierPrix() < 60000) {
+      const c = calculer();
+      const ajouter = (k, v) => {
+        const r = (releves[k] = releves[k] || []);
+        r.push({ t: now, v });
+        while (r.length && r[0].t < now - DUREE_DIRECT) r.shift();
+      };
+      if (c.positions.every((p) => Flux.prix[p.symbol])) ajouter("total", c.total);
+      c.positions.forEach((p) => { if (Flux.prix[p.symbol]) ajouter(p.symbol, p.prix); });
+    }
+    tictac();
+  }
+  const CLE = "releves-v1";
+  try {
+    const s = JSON.parse(sessionStorage.getItem(CLE));
+    if (s && Date.now() - s.t < 60000) releves = s.releves;
+  } catch (e) { /* stockage indisponible : on repart de zéro */ }
+  addEventListener("pagehide", () => {
+    try { sessionStorage.setItem(CLE, JSON.stringify({ t: Date.now(), releves })); } catch (e) { /* idem */ }
+  });
+
+  // ================= Structure de la page =================
+  const boutons = (k, histo) => `<div class="vues" data-courbe="${esc(k)}">
+    <button type="button" data-vue="direct">Direct</button><button type="button" data-vue="histo">${histo}</button></div>`;
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest(".vues button");
+    if (b) { vues[b.parentElement.dataset.courbe] = b.dataset.vue; tictac(); }
+  });
+
+  function joursDeBourse(iso) {
+    let n = 0;
+    const fin = new Date(); fin.setHours(0, 0, 0, 0);
+    const d = new Date(iso); d.setHours(0, 0, 0, 0);
+    while (d < fin) { d.setDate(d.getDate() + 1); if (d.getDay() % 6) n++; }
+    return n;
+  }
+
+  function afficherPositions() {
+    const el = $("positions");
+    Object.keys(courbes).forEach((k) => { if (k !== "total") delete courbes[k]; });
+    if (!(D.positions || []).length) {
+      el.innerHTML = "<p class='empty'>Aucune action en ce moment : tout est en cash.</p>";
+      return;
+    }
+    const trades = Object.fromEntries(((D.score || {}).trades_ouverts || []).map((t) => [t.symbol, t]));
+    el.innerHTML = D.positions.map((p) => {
+      const s = esc(p.symbol), t = trades[p.symbol] || {};
+      const stop = ((D.graphes_positions || {})[p.symbol] || {}).stop || t.stop_price;
+      const depuis = p.ouverte_le || t.t_entree, max = p.echeance_jours || D.config.style_info.max_jours_position;
+      return `<article class="position">
+        <div class="pos-tete">
+          <div><h3>${s}</h3><div class="pos-prix" id="prix-${s}"></div>
+            <div class="muted">Aujourd'hui : <span id="jour-${s}">—</span></div></div>
+          <div class="pos-gain"><div class="muted">Gain ou perte depuis l'achat</div><div class="fort" id="gain-${s}"></div></div>
+        </div>
+        ${boutons(p.symbol, "2 jours")}
+        <div id="courbe-${s}"></div>
+        <dl class="faits">
+          <div><dt>Acheté</dt><dd>${p.qty.toLocaleString("fr-FR")} action${p.qty > 1 ? "s" : ""} à ${fmtEUR(p.prix_entree)}</dd></div>
+          <div><dt>Vaut maintenant (part du total)</dt><dd id="valeur-${s}"></dd></div>
+          ${stop ? `<div><dt>Vendue automatiquement si elle tombe à</dt><dd>${fmtEUR(stop)}</dd></div>` : ""}
+          ${max ? `<div><dt>Durée</dt><dd>${depuis ? (joursDeBourse(depuis) ? `Depuis ${joursDeBourse(depuis)} j de bourse, ${max} max` : `Achetée aujourd'hui, ${max} j max`) : `${max} jours de bourse max`}</dd></div>` : ""}
+        </dl></article>`;
+    }).join("");
+    D.positions.forEach((p) => { courbes[p.symbol] = new Courbe($("courbe-" + p.symbol), 240); });
+  }
+
+  function afficherDecision() {
+    const c = D.dernier_cycle, el = $("decision");
+    if (!c) { el.innerHTML = "<p class='empty'>Aucune réunion pour l'instant.</p>"; return; }
+    const s = c.steps || {}, dec = s.decision_commune;
+    const ordres = (s.execution || []).map((e) =>
+      `<div class="prop"><span class="tag ${e.action === "vendre" ? "sell" : "buy"}">${e.action === "vendre" ? "VENTE" : "ACHAT"}</span>
+       <span><b>${esc(e.symbol)}</b>${e.notional ? " · " + fmtEUR(e.notional) : ""} · ${esc(String(e.statut).replace(/^en attente.*/, "ordre envoyé"))}</span></div>`).join("");
+    el.innerHTML = `<p>${esc(dec ? dec.resume : "Pas de décision commune à cette réunion.")}</p>
+      <div class="props">${ordres || "<p class='muted'>Aucun ordre passé.</p>"}</div>`;
+  }
+
+  function afficherScores() {
+    const sc = D.score, el = $("match");
+    if (!sc || !sc.stats) { el.innerHTML = "<p class='empty'>Les scores apparaîtront après les premières réunions.</p>"; return; }
+    const côtés = [["claude", "var(--series-2)"], ["gpt", "var(--series-3)"]];
     const aDesTrades = côtés.some(([m]) => (sc.stats[m] || {}).trades_clos > 0);
-    const colonne = ([m, couleur]) => {
+    const colonne = ([m]) => {
       const s = sc.stats[m] || {};
       const taux = s.taux_reussite_pct;
-      return `<div class="card" style="border-top:3px solid ${couleur}">
+      return `<div class="ia">
         <div class="agent-head"><span class="dot ${m}"></span>${esc(NOMS[m])}</div>
         <div class="value" style="font-size:30px;font-weight:700">${taux == null ? "—" : taux.toLocaleString("fr-FR") + " %"}</div>
         <div class="delta" style="color:var(--text-secondary)">de trades gagnants (${s.trades_gagnes || 0}/${s.trades_clos || 0} clôturés)</div>
         <ul class="risk-list" style="margin-top:8px">
-          <li><span class="k">P&amp;L attribué</span><span class="v ${cls(s.pl_usd_attribue || 0)}">${(s.pl_usd_attribue >= 0 ? "+" : "") + (s.pl_usd_attribue || 0).toLocaleString("fr-FR")} $</span></li>
+          <li><span class="k">Gain ou perte attribué</span><span class="v ${cls(s.pl_usd_attribue || 0)}">${(s.pl_usd_attribue >= 0 ? "+" : "") + (s.pl_usd_attribue || 0).toLocaleString("fr-FR")} $</span></li>
           <li><span class="k">Propositions adoptées</span><span class="v">${s.propositions_adoptees || 0}</span></li>
-          <li><span class="k">Vetos posés (risk manager)</span><span class="v">${s.vetos_poses || 0}</span></li>
-          <li><span class="k">Cycles présidés</span><span class="v">${s.cycles_presides || 0}</span></li>
+          <li><span class="k">Ordres bloqués (veto)</span><span class="v">${s.vetos_poses || 0}</span></li>
+          <li><span class="k">Réunions présidées</span><span class="v">${s.cycles_presides || 0}</span></li>
         </ul>
       </div>`;
     };
-    let html = `<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">${côtés.map(colonne).join("")}</div>`;
+    let html = `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px">${côtés.map(colonne).join("")}</div>`;
     if (!aDesTrades) {
       html += `<p class="empty" style="margin-top:8px">Les pourcentages de réussite apparaîtront dès les premiers trades clôturés.
         Un trade défendu par les deux IA compte pour les deux.</p>`;
@@ -163,33 +332,42 @@
           `<tr><td>${esc(k)}/10</td><td class="num-col">${v.trades}</td>
            <td class="num-col">${v.taux_reussite_pct} %</td></tr>`).join("")}</tbody></table>`;
     }
-    // L'expérience : le comité (débat + contre-pouvoirs) vaut-il mieux que chaque IA seule ?
-    if (D.fantomes) {
-      const cap = D.config.capital_initial;
-      const tuile = (nom, eq, note, accent) => {
-        const pct = (eq / cap - 1) * 100;
-        return `<div class="card" style="border-top:3px solid ${accent}">
-          <div class="delta" style="color:var(--text-secondary)">${esc(nom)}</div>
-          <div class="value" style="font-size:24px;font-weight:700">${fmtEUR(eq)}</div>
-          <div class="delta ${cls(pct)}">${fmtPct(pct)}${note ? ` · ${esc(note)}` : ""}</div>
-        </div>`;
-      };
-      const bench = (D.equity_history || []).length
-        ? D.equity_history[D.equity_history.length - 1].benchmark : cap;
-      html += `<h2 style="margin-top:14px">🧪 L'expérience : le comité vaut-il mieux que chaque IA seule ?</h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px">
-          ${tuile("Comité (portefeuille réel)", D.equity, "", "var(--good-text)")}
-          ${tuile("Claude seul (simulation)", D.fantomes.claude.equity,
-                  D.fantomes.claude.n_positions + " position(s)", "var(--series-2)")}
-          ${tuile("GPT seul (simulation)", D.fantomes.gpt.equity,
-                  D.fantomes.gpt.n_positions + " position(s)", "var(--series-1)")}
-          ${tuile("Marché (SPY)", bench, "", "var(--text-secondary)")}
-        </div>
-        <p class="empty" style="margin-top:6px">Les simulations « seul » rejouent les analyses indépendantes
-        de chaque IA avant le débat, avec les mêmes garde-fous et les mêmes prix — zéro coût API.</p>`;
-    }
     el.innerHTML = html;
-  })();
+  }
+
+  function afficher() {
+  document.querySelectorAll(".dyn-card").forEach((e) => e.remove());
+  $("mode").textContent = D.mode === "demo" ? "Mode démo : données simulées" : "Argent virtuel";
+  $("depart").textContent = nb(D.config.capital_initial, 0) + " $";
+  $("f-reunion").textContent = prochaineReunion();
+  $("maj").textContent = `Dernier passage du robot : ${fmtDate(D.genere_le)}. ` +
+    "Il revérifie les positions toutes les 15 minutes environ pendant la séance ; un achat ou une vente apparaît ici à son passage suivant. Le S&P 500 est mis à jour environ une fois par minute.";
+
+  const banner = document.getElementById("banner");
+  const dc = D.dernier_cycle || {};
+  const alertes = [];
+  if (dc.coupe_circuit) {
+    alertes.push(`<b>⛔ Coupe-circuit actif</b> : ${fmtPct(dc.coupe_circuit.perte_jour_pct)} aujourd'hui ` +
+      `(limite ${dc.coupe_circuit.limite_pct} %) — achats suspendus, ventes permises.`);
+  }
+  if (dc.mode_degrade) {
+    alertes.push(`<b>⚠ Mode dégradé à la dernière réunion</b> : ${esc(dc.mode_degrade)}.`);
+  }
+  if (dc.erreurs && dc.erreurs.length) {
+    alertes.push(`<b>⚠ ${dc.erreurs.length} erreur(s) à la dernière réunion</b> (la réunion a continué en sécurité) :` +
+      `<ul>${dc.erreurs.slice(0, 5).map((e) => `<li>${esc(e)}</li>`).join("")}</ul>`);
+  }
+  banner.className = "banner"; banner.innerHTML = "";
+  if (alertes.length) {
+    banner.className = "banner " + (dc.coupe_circuit ? "crit" : "warn");
+    banner.innerHTML = alertes.join("<br>");
+  }
+
+
+  afficherPositions();
+  afficherDecision();
+  afficherScores();
+  renderCycle(D.dernier_cycle);
 
   // ---- Mandat de risque ----
   const r = D.config.risk;
@@ -207,52 +385,13 @@
   document.getElementById("style-note").textContent =
     D.config.style_info.description + " Ces limites sont appliquées par le code, en plus du risk manager IA.";
 
-  // ---- Graphique portefeuille vs S&P 500 ----
-  drawChart(hist);
-
-  // ---- Positions ----
-  const posEl = document.getElementById("positions");
-  if (!D.positions || !D.positions.length) {
-    posEl.innerHTML = "<p class='empty'>Aucune position ouverte — tout est en cash.</p>";
-  } else {
-    const maxJ = D.config.style_info.max_jours_position;
-    posEl.innerHTML = `<table>
-      <thead><tr><th class="sym">Action</th><th class="num-col">Quantité</th><th class="num-col">Entrée</th>
-      <th class="num-col">Actuel</th><th class="num-col">Valeur</th><th class="num-col">P&amp;L</th>
-      <th class="num-col">Poids</th><th class="num-col">Ouverte depuis</th></tr></thead>
-      <tbody>${D.positions.map((p) => {
-        const jours = p.ouverte_le ? Math.max(0, Math.floor((Date.now() - new Date(p.ouverte_le)) / 86400000)) : 0;
-        const poids = ((p.valeur / D.equity) * 100).toFixed(1);
-        const ech = p.echeance_jours || maxJ || 0;
-        const prol = p.prolongations ? ` (+${p.prolongations} prol.)` : "";
-        return `<tr><td class="sym">${esc(p.symbol)}</td>
-          <td class="num-col">${p.qty.toLocaleString("fr-FR")}</td>
-          <td class="num-col">${p.prix_entree.toFixed(2)}</td>
-          <td class="num-col">${p.prix_actuel.toFixed(2)}</td>
-          <td class="num-col">${fmtEUR(p.valeur)}</td>
-          <td class="num-col ${cls(p.pl_pct)}">${fmtPct(p.pl_pct)}</td>
-          <td class="num-col">${poids} %</td>
-          <td class="num-col">${jours} j${ech ? " / " + ech + " j" : ""}${prol}</td></tr>`;
-      }).join("")}</tbody></table>`;
-    const g = D.graphes_positions || {};
-    const graphes = D.positions
-      .filter((p) => g[p.symbol] && (g[p.symbol].points || []).length > 1)
-      .map((p) => miniChart(p, g[p.symbol])).join("");
-    if (graphes) {
-      posEl.innerHTML += `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:14px">${graphes}</div>`;
-    }
-  }
-
-  // ---- Dernier cycle ----
-  renderCycle(D.dernier_cycle);
-
   // ---- Historique ----
   const h = document.getElementById("history");
   if (!D.cycles || !D.cycles.length) {
-    h.innerHTML = "<p class='empty'>Aucun cycle encore enregistré.</p>";
+    h.innerHTML = "<p class='empty'>Aucune réunion pour l'instant.</p>";
   } else {
     h.innerHTML = `<table>
-      <thead><tr><th>Date</th><th>Président du comité</th><th class="num-col">Ordres exécutés</th>
+      <thead><tr><th>Date</th><th>Présidée par</th><th class="num-col">Ordres exécutés</th>
       <th class="num-col">Rejetés</th><th class="num-col">Erreurs</th><th class="num-col">Portefeuille</th></tr></thead>
       <tbody>${[...D.cycles].reverse().map((c) =>
         `<tr><td>${fmtDate(c.t)}</td><td>${esc(NOMS[c.president] || c.president)}</td>
@@ -263,30 +402,30 @@
 
   // ---- Leçons retenues (mémoire du desk) ----
   if (D.lecons && D.lecons.length) {
-    const card = document.createElement("div");
+    const card = document.createElement("details");
     card.className = "card section dyn-card";
-    card.innerHTML = `<h2>Leçons retenues <span class="hint">· tirées des pertes passées, resservies aux analystes à chaque cycle</span></h2>
+    card.innerHTML = `<summary>Leçons retenues <span class="hint">· tirées des pertes passées, resservies aux analystes à chaque cycle</span></summary>
       <div class="props">${[...D.lecons].reverse().map((l) =>
         `<div class="prop"><span class="dot ${l.de}" style="margin-top:4px"></span><span>${esc(l.lecon)} <span class="muted">(${esc(NOMS[l.de] || l.de)}, ${fmtDate(l.t)})</span></span></div>`).join("")}</div>`;
-    h.closest(".card").after(card);
+    document.getElementById("extras").append(card);
   }
 
   // ---- Playbook : les règles permanentes du desk ----
   if (D.playbook && D.playbook.length) {
-    const card = document.createElement("div");
+    const card = document.createElement("details");
     card.className = "card section dyn-card";
-    card.innerHTML = `<h2>📖 Playbook du desk <span class="hint">· ${D.playbook.length}/10 règles, relues avant chaque décision · évolue au bilan du soir</span></h2>
+    card.innerHTML = `<summary>📖 Playbook du desk <span class="hint">· ${D.playbook.length}/10 règles, relues avant chaque décision · évolue au bilan du soir</span></summary>
       <div class="props">${D.playbook.map((r, i) =>
         `<div class="prop"><span class="tag hold">${i + 1}</span><span>${esc(r)}</span></div>`).join("")}</div>`;
-    h.closest(".card").after(card);
+    document.getElementById("extras").append(card);
   }
 
   // ---- Bilan du soir ----
   if (D.dernier_bilan) {
     const b = D.dernier_bilan;
-    const card = document.createElement("div");
+    const card = document.createElement("details");
     card.className = "card section dyn-card";
-    card.innerHTML = `<h2>🌙 Dernier bilan du soir <span class="hint">· ${fmtDate(b.t)} · arbitré par ${esc(NOMS[b.arbitre] || b.arbitre)}</span></h2>
+    card.innerHTML = `<summary>🌙 Dernier bilan du soir <span class="hint">· ${fmtDate(b.t)} · arbitré par ${esc(NOMS[b.arbitre] || b.arbitre)}</span></summary>
       <div class="agents">${(b.avis || []).map((a) =>
         `<div class="agent-card"><div class="agent-head"><span class="dot ${a.par}"></span>${esc(NOMS[a.par] || a.par)}</div>
          <p>${esc(a.analyse)}</p>
@@ -299,25 +438,30 @@
         `<tr><td><strong>${esc(o.symbol)}</strong></td><td>${fmtEUR(o.prix_quand_vu)}</td><td>${fmtEUR(o.prix_en_cloture)}</td>
          <td class="${cls(o.variation_depuis_pct)}">${fmtPct(o.variation_depuis_pct)}</td>
          <td class="muted">${esc(o.statut)}</td></tr>`).join("")}</tbody></table>` : ""}`;
-    h.closest(".card").after(card);
+    document.getElementById("extras").append(card);
   }
 
   // ---- Journal des incidents ----
   if (D.incidents && D.incidents.length) {
-    const card = document.createElement("div");
+    const card = document.createElement("details");
     card.className = "card section dyn-card";
-    card.innerHTML = `<h2>Journal des incidents <span class="hint">· ${D.incidents.length} récent(s), le système a continué en sécurité</span></h2>
+    card.innerHTML = `<summary>Journal des incidents <span class="hint">· ${D.incidents.length} récent(s), le système a continué en sécurité</span></summary>
       <table><thead><tr><th>Date</th><th>Cycle</th><th>Détail</th></tr></thead>
       <tbody>${[...D.incidents].reverse().map((i) =>
         `<tr><td>${fmtDate(i.t)}</td><td>${esc(i.cycle)}</td><td>${esc(i.detail)}</td></tr>`).join("")}</tbody></table>`;
-    h.closest(".card").after(card);
+    document.getElementById("extras").append(card);
   }
 
-  // ================= Fonctions =================
 
+    Flux.suivre((D.positions || []).map((p) => p.symbol).concat("SPY"),
+      Object.values(D.fantomes || {}).flatMap((f) => (f.positions || []).map((p) => p.symbol)));
+    tictac();
+  }
+
+  // ================= Détail d'une réunion =================
   function renderCycle(c) {
     const el = document.getElementById("cycle");
-    if (!c) { el.innerHTML = "<p class='empty'>Aucun cycle encore enregistré.</p>"; return; }
+    if (!c) { el.innerHTML = "<p class='empty'>Aucune réunion pour l'instant.</p>"; return; }
     document.getElementById("cycle-meta").textContent =
       `· ${fmtDate(c.timestamp)} · présidé par ${NOMS[c.president] || c.president}` +
       (c.declencheur ? ` · 🔔 ${c.declencheur}` : "");
@@ -435,198 +579,31 @@
       <span><b>${esc(p.symbol)}</b>${detail ? " · " + detail : ""}${p.raison ? " — " + esc(p.raison) : ""}</span></div>`;
   }
 
-  // ---- Graphique SVG : 2 séries, crosshair + tooltip ----
-  function miniChart(p, g) {
-    const pts = (g.points || []).map((x) => x.c);
-    if (pts.length < 2) return "";
-    const W = 260, H = 110, m = { t: 8, r: 8, b: 8, l: 8 };
-    const vals = pts.concat([g.entree]).concat(g.stop ? [g.stop] : []);
-    let lo = Math.min(...vals), hi = Math.max(...vals);
-    const pad = (hi - lo) * 0.08 || 1; lo -= pad; hi += pad;
-    const x = (i) => m.l + (i / (pts.length - 1)) * (W - m.l - m.r);
-    const y = (v) => m.t + (H - m.t - m.b) - ((v - lo) / (hi - lo)) * (H - m.t - m.b);
-    const path = pts.map((v, i) => (i ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1)).join(" ");
-    const ligne = (v, couleur, label) => v == null ? "" :
-      `<line x1="${m.l}" y1="${y(v)}" x2="${W - m.r}" y2="${y(v)}" stroke="${couleur}" stroke-width="1" stroke-dasharray="4 3"/>` +
-      `<text x="${m.l + 2}" y="${y(v) - 3}" font-size="9" fill="${couleur}">${label} ${v.toFixed(2)}</text>`;
-    return `<div style="border:1px solid var(--border);border-radius:10px;padding:10px">
-      <div style="font-size:13px;font-weight:600;margin-bottom:4px">${esc(p.symbol)}
-        <span class="${cls(g.pl_pct)}" style="font-weight:600">${fmtPct(g.pl_pct)}</span>
-        <span class="hint" style="float:right">${pts[pts.length - 1].toFixed(2)} $</span></div>
-      <svg viewBox="0 0 ${W} ${H}" style="width:100%;display:block">
-        <path d="${path}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round"/>
-        ${ligne(g.entree, "var(--text-secondary)", "achat")}
-        ${ligne(g.stop, "var(--critical)", "stop")}
-      </svg></div>`;
-  }
 
-  function drawChart(points) {
-    const svg = document.getElementById("equity-chart");
-    const tip = document.getElementById("tooltip");
-    document.getElementById("legend").innerHTML =
-      `<span><span class="swatch" style="background:var(--series-1)"></span>Portefeuille IA</span>` +
-      `<span><span class="swatch" style="background:var(--series-2)"></span>S&amp;P 500 (même mise)</span>`;
-    if (!points || points.length < 2) {
-      svg.outerHTML = "<p class='empty'>La courbe apparaîtra après quelques cycles.</p>";
-      return;
-    }
-    const W = 720, H = 300, m = { t: 14, r: 96, b: 30, l: 56 };
-    const iw = W - m.l - m.r, ih = H - m.t - m.b;
-    const vals = points.flatMap((p) => [p.portefeuille, p.benchmark]);
-    let lo = Math.min(...vals), hi = Math.max(...vals);
-    const pad = (hi - lo) * 0.12 || 50; lo -= pad; hi += pad;
-    const x = (i) => m.l + (i / (points.length - 1)) * iw;
-    const y = (v) => m.t + ih - ((v - lo) / (hi - lo)) * ih;
-    const path = (key) => points.map((p, i) => (i ? "L" : "M") + x(i).toFixed(1) + " " + y(p[key]).toFixed(1)).join(" ");
+  // ================= Démarrage =================
+  $("vues-total").innerHTML = boutons("total", "Depuis le début");
+  courbes.total = new Courbe($("courbe-total"), 280);
+  afficher();
 
-    // grille + axe Y (4 ticks)
-    let g = "";
-    for (let i = 0; i <= 3; i++) {
-      const v = lo + ((hi - lo) * i) / 3, yy = y(v);
-      g += `<line x1="${m.l}" y1="${yy}" x2="${W - m.r}" y2="${yy}" stroke="var(--grid)" stroke-width="1"/>` +
-           `<text x="${m.l - 8}" y="${yy + 4}" text-anchor="end" font-size="11" fill="var(--text-secondary)">${Math.round(v).toLocaleString("fr-FR")}</text>`;
-    }
-    // ticks X : premier point de chaque jour
-    let lastDay = "";
-    points.forEach((p, i) => {
-      const d = new Date(p.t), day = d.toLocaleDateString("fr-FR", { day: "2-digit", month: "2-digit" });
-      if (day !== lastDay) {
-        lastDay = day;
-        g += `<text x="${x(i)}" y="${H - 8}" text-anchor="middle" font-size="11" fill="var(--text-secondary)">${day}</text>`;
-      }
-    });
-    g += `<line x1="${m.l}" y1="${m.t + ih}" x2="${W - m.r}" y2="${m.t + ih}" stroke="var(--axis)" stroke-width="1"/>`;
-    // séries
-    g += `<path d="${path("benchmark")}" fill="none" stroke="var(--series-2)" stroke-width="2" stroke-linejoin="round"/>`;
-    g += `<path d="${path("portefeuille")}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round"/>`;
-    // étiquettes directes en bout de ligne (pastille couleur + texte en encre de texte)
-    const last = points[points.length - 1];
-    const endLabel = (key, label) => {
-      const yy = y(last[key]);
-      return `<circle cx="${W - m.r + 6}" cy="${yy}" r="4" fill="var(--series-${key === "portefeuille" ? 1 : 2})"/>` +
-             `<text x="${W - m.r + 14}" y="${yy + 4}" font-size="11" fill="var(--text-primary)">${label}</text>`;
-    };
-    let y1 = y(last.portefeuille), y2 = y(last.benchmark);
-    if (Math.abs(y1 - y2) < 14) { if (y1 < y2) { y1 -= 7; y2 += 7; } else { y1 += 7; y2 -= 7; } }
-    g += `<circle cx="${W - m.r + 6}" cy="${y1}" r="4" fill="var(--series-1)"/><text x="${W - m.r + 14}" y="${y1 + 4}" font-size="11" fill="var(--text-primary)">Portefeuille</text>`;
-    g += `<circle cx="${W - m.r + 6}" cy="${y2}" r="4" fill="var(--series-2)"/><text x="${W - m.r + 14}" y="${y2 + 4}" font-size="11" fill="var(--text-primary)">S&amp;P 500</text>`;
-    // couche interactive
-    g += `<g id="hover" style="display:none"><line id="hv" y1="${m.t}" y2="${m.t + ih}" stroke="var(--axis)" stroke-width="1" stroke-dasharray="3 3"/>` +
-         `<circle id="c1" r="4.5" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="2"/>` +
-         `<circle id="c2" r="4.5" fill="var(--series-2)" stroke="var(--surface-1)" stroke-width="2"/></g>` +
-         `<rect id="hit" x="${m.l}" y="${m.t}" width="${iw}" height="${ih}" fill="transparent"/>`;
-    svg.innerHTML = g;
+  let prevu = false;
+  Flux.demarrer(() => { // regroupe les rafales : 5 affichages par seconde au plus
+    if (prevu) return;
+    prevu = true;
+    setTimeout(() => { prevu = false; tictac(); }, 200);
+  });
+  setInterval(relever, 1000);
 
-    const hover = svg.querySelector("#hover"), hv = svg.querySelector("#hv"),
-      c1 = svg.querySelector("#c1"), c2 = svg.querySelector("#c2"), hit = svg.querySelector("#hit");
-    hit.addEventListener("mousemove", (ev) => {
-      const rect = svg.getBoundingClientRect();
-      const px = ((ev.clientX - rect.left) / rect.width) * W;
-      const i = Math.max(0, Math.min(points.length - 1, Math.round(((px - m.l) / iw) * (points.length - 1))));
-      const p = points[i], xx = x(i);
-      hover.style.display = "";
-      hv.setAttribute("x1", xx); hv.setAttribute("x2", xx);
-      c1.setAttribute("cx", xx); c1.setAttribute("cy", y(p.portefeuille));
-      c2.setAttribute("cx", xx); c2.setAttribute("cy", y(p.benchmark));
-      tip.style.display = "block";
-      tip.innerHTML = `<div class="t-date">${fmtDate(p.t)}</div>
-        <div class="row"><span class="swatch" style="background:var(--series-1);width:8px;height:8px;border-radius:2px;display:inline-block"></span>Portefeuille<span class="num">${fmtEUR(p.portefeuille)}</span></div>
-        <div class="row"><span class="swatch" style="background:var(--series-2);width:8px;height:8px;border-radius:2px;display:inline-block"></span>S&amp;P 500<span class="num">${fmtEUR(p.benchmark)}</span></div>`;
-      const box = svg.parentElement.getBoundingClientRect();
-      let tx = ev.clientX - box.left + 14, ty = ev.clientY - box.top - 10;
-      if (tx + tip.offsetWidth > box.width - 8) tx -= tip.offsetWidth + 26;
-      tip.style.left = tx + "px"; tip.style.top = ty + "px";
-    });
-    hit.addEventListener("mouseleave", () => { hover.style.display = "none"; tip.style.display = "none"; });
-  }
-  }
-
-  const initial = window.TRADING_DATA;
-  if (!initial) {
-    document.querySelector(".wrap").innerHTML =
-      "<div class='card'><p class='empty'>Aucune donnée — la première réunion n'a pas encore eu lieu.</p></div>";
-    return;
-  }
-
-  // ---- Couche « prix en direct » ----
-  // quotes : derniers prix reçus de Finnhub (clé DÉDIÉE au dashboard : données de
-  // marché publiques uniquement — aucune clé de trading n'est jamais exposée ici).
-  let currentD = initial;
-  let quotes = {};
-  let quotesT = null;
-
-  function applyLive(D) {
-    if (!quotesT) return D;
-    const d = JSON.parse(JSON.stringify(D));
-    if (d.positions && d.positions.length) {
-      let total = d.cash || 0;
-      d.positions.forEach((p) => {
-        const q = quotes[p.symbol];
-        if (q) {
-          p.prix_actuel = q;
-          p.valeur = Math.round(p.qty * q * 100) / 100;
-          p.pl_usd = Math.round((q - p.prix_entree) * p.qty * 100) / 100;
-          p.pl_pct = Math.round((q / p.prix_entree - 1) * 10000) / 100;
-        }
-        total += p.valeur;
-      });
-      d.equity = Math.round(total * 100) / 100;
-    }
-    // Les fantômes vivent aussi : réévalués aux mêmes prix en direct.
-    Object.values(d.fantomes || {}).forEach((f) => {
-      if (!f.positions || !f.positions.length) return;
-      let eq = f.cash || 0;
-      f.positions.forEach((p) => { eq += p.qty * (quotes[p.symbol] || p.prix_entree); });
-      f.equity = Math.round(eq * 100) / 100;
-    });
-    d.live = quotesT;
-    return d;
-  }
-
-  render(currentD);
-
-  if (location.protocol.indexOf("http") === 0) {
-    // Auto-actualisation : les données complètes, TOUT DE SUITE au chargement
-    // (le navigateur sert d'abord une copie en cache, parfois périmée), puis toutes les 30 s.
+  if (location.protocol.startsWith("http")) {
     const rafraichir = async () => {
       try {
         const r = await fetch("data.js?t=" + Date.now(), { cache: "no-store" });
+        if (!r.ok) return;
         const txt = await r.text();
-        currentD = JSON.parse(txt.slice(txt.indexOf("=") + 1).trim().replace(/;\s*$/, ""));
-        render(applyLive(currentD));
+        const neuf = JSON.parse(txt.slice(txt.indexOf("=") + 1).trim().replace(/;\s*$/, ""));
+        if (neuf.genere_le !== D.genere_le) { D = neuf; afficher(); }
       } catch (e) { /* hors ligne : on garde l'affichage actuel */ }
     };
     rafraichir();
     setInterval(rafraichir, 30000);
-
-    // ⚡ Prix en direct toutes les 10 s sur les positions ouvertes (onglet visible).
-    const token = window.FINNHUB_TOKEN;
-    if (token) {
-      const tick = async () => {
-        if (document.visibilityState !== "visible") return;
-        // Les titres du portefeuille réel + ceux des deux fantômes (dédupliqués).
-        const syms = [];
-        (currentD.positions || []).forEach((p) => syms.push(p.symbol));
-        Object.values(currentD.fantomes || {}).forEach((f) =>
-          (f.positions || []).forEach((p) => syms.push(p.symbol)));
-        const uniques = [...new Set(syms)].slice(0, 10);
-        if (!uniques.length) return;
-        let recu = false;
-        for (const sym of uniques) {
-          try {
-            const r = await fetch("https://finnhub.io/api/v1/quote?symbol="
-              + encodeURIComponent(sym) + "&token=" + token);
-            const q = await r.json();
-            if (q && q.c) { quotes[sym] = q.c; recu = true; }
-          } catch (e) { /* on garde le dernier prix connu */ }
-        }
-        if (recu) {
-          quotesT = new Date();
-          render(applyLive(currentD));
-        }
-      };
-      tick();
-      setInterval(tick, 10000);
-    }
   }
 })();
