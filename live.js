@@ -1,1 +1,1 @@
-window.FINNHUB_TOKEN = "dcha4k9r01qjf6mqkun0dcha4k9r01qjf6mqkung";
+window.FINNHUB_TOKEN = "dchdjv1r01qjqdh0vio0dchdjv1r01qjqdh0viog";
