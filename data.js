@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-16T16:40:41.250079+00:00",
+ "genere_le": "2026-12-16T16:46:42.190490+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -85,17 +85,41 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 9990.13,
- "cash": 8905.72,
+ "equity": 9994.62,
+ "cash": 7766.42,
  "positions": [
+  {
+   "symbol": "ALKS",
+   "qty": 10.0,
+   "prix_entree": 65.42,
+   "prix_actuel": 65.5,
+   "valeur": 655.0,
+   "pl_usd": 0.8,
+   "pl_pct": 0.12,
+   "ouverte_le": "2026-12-16T16:46:39.027235+00:00",
+   "prolongations": 0,
+   "echeance_jours": 5
+  },
+  {
+   "symbol": "FRVO",
+   "qty": 30.0,
+   "prix_entree": 16.17,
+   "prix_actuel": 16.1899,
+   "valeur": 485.697,
+   "pl_usd": 0.597,
+   "pl_pct": 0.12,
+   "ouverte_le": "2026-12-16T16:46:41.625127+00:00",
+   "prolongations": 0,
+   "echeance_jours": 5
+  },
   {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 361.47,
-   "valeur": 1084.41,
-   "pl_usd": -9.87,
-   "pl_pct": -0.9,
+   "prix_actuel": 362.7,
+   "valeur": 1088.1,
+   "pl_usd": -6.18,
+   "pl_pct": -0.56,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 5
@@ -148,6 +172,11 @@ window.TRADING_DATA = {
    "portefeuille": 9990.13,
    "benchmark": 10018.13,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-16T16:44:10.283798+00:00",
+   "portefeuille": 9994.62,
+   "benchmark": 10041.05
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -160,6 +189,15 @@ window.TRADING_DATA = {
    "n_rejetes": 0,
    "n_erreurs": 0,
    "equity": 10000.0
+  },
+  {
+   "id": "2026-12-16_1644",
+   "t": "2026-12-16T16:44:10.283798+00:00",
+   "president": "gpt",
+   "n_executes": 2,
+   "n_rejetes": 0,
+   "n_erreurs": 0,
+   "equity": 9994.62
   }
  ],
  "incidents": [],
@@ -169,7 +207,7 @@ window.TRADING_DATA = {
  "score": {
   "stats": {
    "claude": {
-    "propositions_adoptees": 1,
+    "propositions_adoptees": 3,
     "trades_clos": 0,
     "trades_gagnes": 0,
     "pl_usd_attribue": 0.0,
@@ -178,12 +216,12 @@ window.TRADING_DATA = {
     "taux_reussite_pct": null
    },
    "gpt": {
-    "propositions_adoptees": 1,
+    "propositions_adoptees": 3,
     "trades_clos": 0,
     "trades_gagnes": 0,
     "pl_usd_attribue": 0.0,
     "vetos_poses": 0,
-    "cycles_presides": 0,
+    "cycles_presides": 1,
     "taux_reussite_pct": null
    }
   },
@@ -201,6 +239,34 @@ window.TRADING_DATA = {
     "t_entree": "2026-12-16T14:23:22.164975+00:00",
     "categorie": "momentum_news",
     "confiance": 6
+   },
+   {
+    "symbol": "ALKS",
+    "qty": 10,
+    "prix_entree": 65.42,
+    "backers": [
+     "claude",
+     "gpt"
+    ],
+    "stop_price": 60.81,
+    "cycle_entree": "2026-12-16_1644",
+    "t_entree": "2026-12-16T16:46:41.626279+00:00",
+    "categorie": "momentum_news",
+    "confiance": 7
+   },
+   {
+    "symbol": "FRVO",
+    "qty": 30,
+    "prix_entree": 16.17,
+    "backers": [
+     "claude",
+     "gpt"
+    ],
+    "stop_price": 15.05,
+    "cycle_entree": "2026-12-16_1644",
+    "t_entree": "2026-12-16T16:46:41.626292+00:00",
+    "categorie": "cassure_volume",
+    "confiance": 7
    }
   ],
   "derniers_trades": [],
@@ -209,9 +275,9 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 9946.45,
-   "cash": 8042.14,
-   "n_positions": 3,
+   "equity": 9955.17,
+   "cash": 6772.48,
+   "n_positions": 5,
    "positions": [
     {
      "symbol": "TSLA",
@@ -233,6 +299,20 @@ window.TRADING_DATA = {
      "prix_entree": 133.98,
      "stop": 124.6,
      "ouverte_le": "2026-12-16T14:23:22.167138+00:00"
+    },
+    {
+     "symbol": "ALKS",
+     "qty": 12,
+     "prix_entree": 65.58,
+     "stop": 60.99,
+     "ouverte_le": "2026-12-16T16:46:41.805241+00:00"
+    },
+    {
+     "symbol": "FRVO",
+     "qty": 30,
+     "prix_entree": 16.09,
+     "stop": 14.96,
+     "ouverte_le": "2026-12-16T16:46:41.805241+00:00"
     }
    ],
    "history": [
@@ -263,13 +343,17 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T16:40:30.482519+00:00",
      "equity": 9946.45
+    },
+    {
+     "t": "2026-12-16T16:46:41.805241+00:00",
+     "equity": 9955.17
     }
    ]
   },
   "gpt": {
-   "equity": 9921.3,
-   "cash": 6053.18,
-   "n_positions": 4,
+   "equity": 9936.22,
+   "cash": 4527.3,
+   "n_positions": 6,
    "positions": [
     {
      "symbol": "TSLA",
@@ -298,6 +382,20 @@ window.TRADING_DATA = {
      "prix_entree": 148.91,
      "stop": 138.49,
      "ouverte_le": "2026-12-16T14:23:22.167187+00:00"
+    },
+    {
+     "symbol": "ALKS",
+     "qty": 11,
+     "prix_entree": 65.58,
+     "stop": 60.99,
+     "ouverte_le": "2026-12-16T16:46:41.805293+00:00"
+    },
+    {
+     "symbol": "FRVO",
+     "qty": 50,
+     "prix_entree": 16.09,
+     "stop": 14.96,
+     "ouverte_le": "2026-12-16T16:46:41.805293+00:00"
     }
    ],
    "history": [
@@ -328,17 +426,451 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T16:40:30.482564+00:00",
      "equity": 9921.3
+    },
+    {
+     "t": "2026-12-16T16:46:41.805293+00:00",
+     "equity": 9936.22
     }
    ]
   }
  },
  "graphes_positions": {
-  "TSLA": {
+  "ALKS": {
    "points": [
     {
-     "t": "2026-12-14T16:45:00Z",
-     "c": 362.755
+     "t": "2026-12-14T17:00:00Z",
+     "c": 53.82
     },
+    {
+     "t": "2026-12-14T17:15:00Z",
+     "c": 53.635
+    },
+    {
+     "t": "2026-12-14T17:30:00Z",
+     "c": 53.52
+    },
+    {
+     "t": "2026-12-14T17:45:00Z",
+     "c": 53.675
+    },
+    {
+     "t": "2026-12-14T18:00:00Z",
+     "c": 53.795
+    },
+    {
+     "t": "2026-12-14T18:15:00Z",
+     "c": 53.735
+    },
+    {
+     "t": "2026-12-14T18:30:00Z",
+     "c": 53.74
+    },
+    {
+     "t": "2026-12-14T18:45:00Z",
+     "c": 53.66
+    },
+    {
+     "t": "2026-12-14T19:00:00Z",
+     "c": 53.37
+    },
+    {
+     "t": "2026-12-14T19:15:00Z",
+     "c": 53.49
+    },
+    {
+     "t": "2026-12-14T19:30:00Z",
+     "c": 53.545
+    },
+    {
+     "t": "2026-12-14T19:45:00Z",
+     "c": 53.57
+    },
+    {
+     "t": "2026-12-14T20:00:00Z",
+     "c": 53.65
+    },
+    {
+     "t": "2026-12-14T20:15:00Z",
+     "c": 53.8
+    },
+    {
+     "t": "2026-12-14T20:30:00Z",
+     "c": 53.67
+    },
+    {
+     "t": "2026-12-14T20:45:00Z",
+     "c": 53.36
+    },
+    {
+     "t": "2026-12-15T14:30:00Z",
+     "c": 54.06
+    },
+    {
+     "t": "2026-12-15T14:45:00Z",
+     "c": 54.47
+    },
+    {
+     "t": "2026-12-15T15:00:00Z",
+     "c": 54.3
+    },
+    {
+     "t": "2026-12-15T15:15:00Z",
+     "c": 54.3
+    },
+    {
+     "t": "2026-12-15T15:30:00Z",
+     "c": 53.98
+    },
+    {
+     "t": "2026-12-15T15:45:00Z",
+     "c": 53.85
+    },
+    {
+     "t": "2026-12-15T16:00:00Z",
+     "c": 53.51
+    },
+    {
+     "t": "2026-12-15T16:15:00Z",
+     "c": 53.55
+    },
+    {
+     "t": "2026-12-15T16:30:00Z",
+     "c": 53.5
+    },
+    {
+     "t": "2026-12-15T16:45:00Z",
+     "c": 53.5
+    },
+    {
+     "t": "2026-12-15T17:00:00Z",
+     "c": 53.44
+    },
+    {
+     "t": "2026-12-15T17:15:00Z",
+     "c": 53.45
+    },
+    {
+     "t": "2026-12-15T17:30:00Z",
+     "c": 53.52
+    },
+    {
+     "t": "2026-12-15T17:45:00Z",
+     "c": 53.35
+    },
+    {
+     "t": "2026-12-15T18:00:00Z",
+     "c": 53.32
+    },
+    {
+     "t": "2026-12-15T18:15:00Z",
+     "c": 53.34
+    },
+    {
+     "t": "2026-12-15T18:30:00Z",
+     "c": 53.15
+    },
+    {
+     "t": "2026-12-15T18:45:00Z",
+     "c": 53
+    },
+    {
+     "t": "2026-12-15T19:00:00Z",
+     "c": 53.11
+    },
+    {
+     "t": "2026-12-15T19:15:00Z",
+     "c": 53.28
+    },
+    {
+     "t": "2026-12-15T19:30:00Z",
+     "c": 53.45
+    },
+    {
+     "t": "2026-12-15T19:45:00Z",
+     "c": 53.42
+    },
+    {
+     "t": "2026-12-15T20:00:00Z",
+     "c": 53.51
+    },
+    {
+     "t": "2026-12-15T20:15:00Z",
+     "c": 53.57
+    },
+    {
+     "t": "2026-12-15T20:30:00Z",
+     "c": 53.36
+    },
+    {
+     "t": "2026-12-15T20:45:00Z",
+     "c": 53.39
+    },
+    {
+     "t": "2026-12-16T13:15:00Z",
+     "c": 60.5
+    },
+    {
+     "t": "2026-12-16T14:30:00Z",
+     "c": 63.745
+    },
+    {
+     "t": "2026-12-16T14:45:00Z",
+     "c": 63.03
+    },
+    {
+     "t": "2026-12-16T15:00:00Z",
+     "c": 62.345
+    },
+    {
+     "t": "2026-12-16T15:15:00Z",
+     "c": 63.63
+    },
+    {
+     "t": "2026-12-16T15:30:00Z",
+     "c": 63.7
+    },
+    {
+     "t": "2026-12-16T15:45:00Z",
+     "c": 64.12
+    },
+    {
+     "t": "2026-12-16T16:00:00Z",
+     "c": 64.14
+    },
+    {
+     "t": "2026-12-16T16:15:00Z",
+     "c": 64.27
+    },
+    {
+     "t": "2026-12-16T16:30:00Z",
+     "c": 65.595
+    },
+    {
+     "t": "2026-12-16T16:45:00Z",
+     "c": 65.34
+    }
+   ],
+   "entree": 65.42,
+   "stop": 60.81,
+   "pl_pct": 0.12
+  },
+  "FRVO": {
+   "points": [
+    {
+     "t": "2026-12-14T17:00:00Z",
+     "c": 12.335
+    },
+    {
+     "t": "2026-12-14T17:15:00Z",
+     "c": 12.35
+    },
+    {
+     "t": "2026-12-14T17:30:00Z",
+     "c": 12.345
+    },
+    {
+     "t": "2026-12-14T17:45:00Z",
+     "c": 12.27
+    },
+    {
+     "t": "2026-12-14T18:00:00Z",
+     "c": 12.2
+    },
+    {
+     "t": "2026-12-14T18:15:00Z",
+     "c": 12.215
+    },
+    {
+     "t": "2026-12-14T18:30:00Z",
+     "c": 12.37
+    },
+    {
+     "t": "2026-12-14T18:45:00Z",
+     "c": 12.425
+    },
+    {
+     "t": "2026-12-14T19:00:00Z",
+     "c": 12.535
+    },
+    {
+     "t": "2026-12-14T19:15:00Z",
+     "c": 12.46
+    },
+    {
+     "t": "2026-12-14T19:30:00Z",
+     "c": 12.64
+    },
+    {
+     "t": "2026-12-14T19:45:00Z",
+     "c": 12.725
+    },
+    {
+     "t": "2026-12-14T20:00:00Z",
+     "c": 12.79
+    },
+    {
+     "t": "2026-12-14T20:15:00Z",
+     "c": 12.845
+    },
+    {
+     "t": "2026-12-14T20:30:00Z",
+     "c": 13.045
+    },
+    {
+     "t": "2026-12-14T20:45:00Z",
+     "c": 12.88
+    },
+    {
+     "t": "2026-12-15T14:30:00Z",
+     "c": 13.24
+    },
+    {
+     "t": "2026-12-15T14:45:00Z",
+     "c": 13.105
+    },
+    {
+     "t": "2026-12-15T15:00:00Z",
+     "c": 12.6
+    },
+    {
+     "t": "2026-12-15T15:15:00Z",
+     "c": 12.745
+    },
+    {
+     "t": "2026-12-15T15:30:00Z",
+     "c": 12.86
+    },
+    {
+     "t": "2026-12-15T15:45:00Z",
+     "c": 12.88
+    },
+    {
+     "t": "2026-12-15T16:00:00Z",
+     "c": 13.03
+    },
+    {
+     "t": "2026-12-15T16:15:00Z",
+     "c": 13.04
+    },
+    {
+     "t": "2026-12-15T16:30:00Z",
+     "c": 13.18
+    },
+    {
+     "t": "2026-12-15T16:45:00Z",
+     "c": 13.195
+    },
+    {
+     "t": "2026-12-15T17:00:00Z",
+     "c": 13.095
+    },
+    {
+     "t": "2026-12-15T17:15:00Z",
+     "c": 13.05
+    },
+    {
+     "t": "2026-12-15T17:30:00Z",
+     "c": 13.07
+    },
+    {
+     "t": "2026-12-15T17:45:00Z",
+     "c": 13.14
+    },
+    {
+     "t": "2026-12-15T18:00:00Z",
+     "c": 13.34
+    },
+    {
+     "t": "2026-12-15T18:15:00Z",
+     "c": 13.37
+    },
+    {
+     "t": "2026-12-15T18:30:00Z",
+     "c": 13.33
+    },
+    {
+     "t": "2026-12-15T18:45:00Z",
+     "c": 13.285
+    },
+    {
+     "t": "2026-12-15T19:00:00Z",
+     "c": 13.27
+    },
+    {
+     "t": "2026-12-15T19:15:00Z",
+     "c": 13.21
+    },
+    {
+     "t": "2026-12-15T19:30:00Z",
+     "c": 13.375
+    },
+    {
+     "t": "2026-12-15T19:45:00Z",
+     "c": 13.555
+    },
+    {
+     "t": "2026-12-15T20:00:00Z",
+     "c": 13.535
+    },
+    {
+     "t": "2026-12-15T20:15:00Z",
+     "c": 13.515
+    },
+    {
+     "t": "2026-12-15T20:30:00Z",
+     "c": 13.53
+    },
+    {
+     "t": "2026-12-15T20:45:00Z",
+     "c": 13.515
+    },
+    {
+     "t": "2026-12-16T14:30:00Z",
+     "c": 16.12
+    },
+    {
+     "t": "2026-12-16T14:45:00Z",
+     "c": 15.58
+    },
+    {
+     "t": "2026-12-16T15:00:00Z",
+     "c": 15.97
+    },
+    {
+     "t": "2026-12-16T15:15:00Z",
+     "c": 15.635
+    },
+    {
+     "t": "2026-12-16T15:30:00Z",
+     "c": 15.42
+    },
+    {
+     "t": "2026-12-16T15:45:00Z",
+     "c": 15.705
+    },
+    {
+     "t": "2026-12-16T16:00:00Z",
+     "c": 15.64
+    },
+    {
+     "t": "2026-12-16T16:15:00Z",
+     "c": 15.695
+    },
+    {
+     "t": "2026-12-16T16:30:00Z",
+     "c": 16.11
+    },
+    {
+     "t": "2026-12-16T16:45:00Z",
+     "c": 16.115
+    }
+   ],
+   "entree": 16.17,
+   "stop": 15.05,
+   "pl_pct": 0.12
+  },
+  "TSLA": {
+   "points": [
     {
      "t": "2026-12-14T17:00:00Z",
      "c": 362.785
@@ -565,12 +1097,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T16:30:00Z",
-     "c": 361.14
+     "c": 362.8
+    },
+    {
+     "t": "2026-12-16T16:45:00Z",
+     "c": 362.29
     }
    ],
    "entree": 364.76,
    "stop": 344.45,
-   "pl_pct": -0.9
+   "pl_pct": -0.56
   }
  },
  "decisions": [
@@ -649,6 +1185,121 @@ window.TRADING_DATA = {
        "symbol": "SPCX",
        "poids_pct": 6.0,
        "confiance": 5
+      }
+     ]
+    },
+    "risk_manager": {
+     "rejetes": []
+    },
+    "verification": {
+     "ok": true
+    }
+   }
+  },
+  {
+   "id": "2026-12-16_1644",
+   "timestamp": "2026-12-16T16:44:10.283798+00:00",
+   "president": "gpt",
+   "declencheur": null,
+   "steps": {
+    "decision_commune": {
+     "resume": "Le comité conserve TSLA sans renforcement et valide deux achats à taille réduite sur ALKS et FRVO, dont les catalyseurs sont soutenus par une dynamique intrajournalière favorable. L'exposition cible cumulée au scanner est limitée à 12 % afin de contenir le risque commun de retournement après de fortes hausses. CBRS est écarté, aucune rotation n'est nécessaire et les nouvelles positions respecteront l'horizon initial de 5 jours ainsi que le stop-loss de 7 %.",
+     "ordres": [
+      {
+       "action": "acheter",
+       "symbol": "ALKS",
+       "poids_pct": 7.0,
+       "raison": "Résultats positifs de phase 2 et progression de 6,65 % depuis l'ouverture, avec un cours proche du sommet de séance. La hausse journalière de 22,83 % et l'absence de détails cliniques justifient de retenir la taille la plus prudente proposée. Stop indicatif à 60,99 $ pour une entrée à 65,58 $.",
+       "categorie": "autre"
+      },
+      {
+       "action": "acheter",
+       "symbol": "FRVO",
+       "poids_pct": 5.0,
+       "raison": "Engagement conditionnel de 4,8 milliards de dollars du Département américain de l'Énergie et progression de 8,42 % depuis l'ouverture. Consensus sur une exposition limitée à 5 % compte tenu du financement non finalisé, de la hausse journalière de 19,05 % et d'une amplitude intrajournalière supérieure au seuil de stop. Stop indicatif à 14,97 $ pour une entrée à 16,09 $.",
+       "categorie": "autre"
+      }
+     ]
+    },
+    "gestion_positions": {
+     "par": "claude",
+     "revue": [
+      {
+       "symbol": "TSLA",
+       "avis": "garder",
+       "raison": "Position ouverte aujourd'hui (jour 1 sur 5), à -0,47 %, très loin du stop à 7 % ; le catalyseur (approbation européenne de la conduite assistée) n'est contredit par aucune nouvelle et aucune publication de résultats n'est signalée sous 48 h. Aucune rotation à envisager avec 1 position sur 6 et 89 % "
+      }
+     ],
+     "ventes": [],
+     "prolongations_demandees": []
+    },
+    "execution": [
+     {
+      "symbol": "ALKS",
+      "action": "acheter",
+      "notional": 653.85,
+      "qty": 10,
+      "stop_bourse": 60.81,
+      "statut": "exécuté",
+      "prix_execution": 65.42
+     },
+     {
+      "symbol": "FRVO",
+      "action": "acheter",
+      "notional": 485.4,
+      "qty": 30,
+      "stop_bourse": 15.05,
+      "statut": "exécuté",
+      "prix_execution": 16.17
+     }
+    ],
+    "analyse_claude": {
+     "propositions": [
+      {
+       "action": "garder",
+       "symbol": "TSLA",
+       "poids_pct": 11.0,
+       "confiance": 5
+      },
+      {
+       "action": "acheter",
+       "symbol": "ALKS",
+       "poids_pct": 8.0,
+       "confiance": 5
+      },
+      {
+       "action": "acheter",
+       "symbol": "FRVO",
+       "poids_pct": 5.0,
+       "confiance": 4
+      }
+     ]
+    },
+    "analyse_gpt": {
+     "propositions": [
+      {
+       "action": "garder",
+       "symbol": "TSLA",
+       "poids_pct": 10.9,
+       "confiance": 5
+      },
+      {
+       "action": "acheter",
+       "symbol": "ALKS",
+       "poids_pct": 7.9,
+       "confiance": 7
+      },
+      {
+       "action": "acheter",
+       "symbol": "FRVO",
+       "poids_pct": 8.1,
+       "confiance": 7
+      },
+      {
+       "action": "acheter",
+       "symbol": "CBRS",
+       "poids_pct": 7.3,
+       "confiance": 6
       }
      ]
     },
@@ -740,74 +1391,145 @@ window.TRADING_DATA = {
  ],
  "autopsies": [],
  "dernier_cycle": {
-  "id": "2026-12-16_1421",
-  "timestamp": "2026-12-16T14:21:21.863751+00:00",
-  "president": "claude",
+  "id": "2026-12-16_1644",
+  "timestamp": "2026-12-16T16:44:10.283798+00:00",
+  "president": "gpt",
   "risk_level": "equilibre",
   "style": "swing",
   "erreurs": [],
   "steps": {
    "recherche": {
-    "resume": "S&P 500 en baisse de 1.14 % aujourd'hui. Plus forte hausse de la watchlist : AMD (+8.85 %). Plus forte baisse : AAPL (-1.49 %). 35 actualité(s) collectée(s).",
+    "resume": "S&P 500 en hausse de 0.51 % aujourd'hui. Plus forte hausse de la watchlist : AMD (+5.54 %). Plus forte baisse : AMZN (-1.25 %). 41 actualité(s) collectée(s).",
     "snapshots": {
-     "AAPL": {
-      "prix": 327.62,
-      "variation_jour_pct": -1.49,
-      "volume": 1435211,
-      "plus_haut": 333.38,
-      "plus_bas": 327.65
-     },
-     "AMD": {
-      "prix": 444.78,
-      "variation_jour_pct": 8.85,
-      "volume": 527676,
-      "plus_haut": 426.16,
-      "plus_bas": 403.81
-     },
-     "META": {
-      "prix": 666.87,
-      "variation_jour_pct": 1.18,
-      "volume": 426394,
-      "plus_haut": 678.325,
-      "plus_bas": 657.85
-     },
-     "GOOGL": {
-      "prix": 263.85,
-      "variation_jour_pct": -1.03,
-      "volume": 826000,
-      "plus_haut": 270.175,
-      "plus_bas": 262.25
-     },
      "AMZN": {
-      "prix": 251.04,
-      "variation_jour_pct": -0.9,
-      "volume": 1251592,
-      "plus_haut": 259.49,
-      "plus_bas": 250.84
+      "prix": 247.78,
+      "variation_jour_pct": -1.25,
+      "variation_depuis_ouverture_pct": -0.81,
+      "volume": 923527,
+      "plus_haut": 249.81,
+      "plus_bas": 245.57
      },
      "TSLA": {
-      "prix": 370.38,
-      "variation_jour_pct": 2.2,
-      "volume": 696663,
-      "plus_haut": 379.01,
-      "plus_bas": 365.72
+      "prix": 362.97,
+      "variation_jour_pct": -0.88,
+      "variation_depuis_ouverture_pct": -2.28,
+      "volume": 374350,
+      "plus_haut": 371.44,
+      "plus_bas": 359.055
      },
      "NVDA": {
-      "prix": 121.95,
-      "variation_jour_pct": -1.29,
-      "volume": 6595563,
-      "plus_haut": 123.43,
-      "plus_bas": 119.15
+      "prix": 119.32,
+      "variation_jour_pct": 0.08,
+      "variation_depuis_ouverture_pct": -1.9,
+      "volume": 4289587,
+      "plus_haut": 123.8,
+      "plus_bas": 118.27
      },
      "MSFT": {
-      "prix": 424.48,
-      "variation_jour_pct": -0.88,
-      "volume": 842146,
-      "plus_haut": 436.16,
-      "plus_bas": 421.465
+      "prix": 423.92,
+      "variation_jour_pct": 0.37,
+      "variation_depuis_ouverture_pct": 0.19,
+      "volume": 682122,
+      "plus_haut": 425.595,
+      "plus_bas": 418.67
+     },
+     "AAPL": {
+      "prix": 325.32,
+      "variation_jour_pct": -0.72,
+      "variation_depuis_ouverture_pct": -0.38,
+      "volume": 1009899,
+      "plus_haut": 327.29,
+      "plus_bas": 323.25
+     },
+     "AMD": {
+      "prix": 438.83,
+      "variation_jour_pct": 5.54,
+      "variation_depuis_ouverture_pct": -1.46,
+      "volume": 466060,
+      "plus_haut": 445.66,
+      "plus_bas": 429.91
+     },
+     "META": {
+      "prix": 667.1,
+      "variation_jour_pct": 1.39,
+      "variation_depuis_ouverture_pct": 0.09,
+      "volume": 293429,
+      "plus_haut": 679.49,
+      "plus_bas": 662.255
+     },
+     "GOOGL": {
+      "prix": 262.79,
+      "variation_jour_pct": 0.11,
+      "variation_depuis_ouverture_pct": -0.1,
+      "volume": 462469,
+      "plus_haut": 263.33,
+      "plus_bas": 259.17
      }
     },
     "news": [
+     {
+      "symbol": "META",
+      "titre": "Meta Introduces Scroll Break Reminders and Algorithm Controls for Teens in the US",
+      "source": "fiscal.ai",
+      "date": "2026-12-16T16:02:13Z",
+      "url": "https://www.marketscreener.com/news/meta-introduces-scroll-break-reminders-algorithm-controls-in-us-for-teens-using-instagram-facebook-ce7850dcd88cf52d"
+     },
+     {
+      "symbol": "AMD",
+      "titre": "Deloitte and AMD Announce Strategic Relationship",
+      "source": "fiscal.ai",
+      "date": "2026-12-16T16:01:47Z",
+      "url": "https://www.marketscreener.com/news/deloitte-llp-announces-strategic-relationship-with-advanced-micro-devices-inc-to-accelerate-enterp-ce7850dcdb8cf323"
+     },
+     {
+      "symbol": "AMZN",
+      "titre": "Research Highlights Divergent AI Visibility Strategies for Amazon and Walmart",
+      "source": "fiscal.ai",
+      "date": "2026-12-16T16:01:40Z",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422630/0/en/brightedge-amazon-s-chatgpt-shopping-citations-fall-96-as-it-restricts-ai-shopping-agents.html"
+     },
+     {
+      "symbol": "MSFT",
+      "titre": "Microsoft Discloses Security Incidents Involving Azure AI Agents",
+      "source": "fiscal.ai",
+      "date": "2026-12-16T16:01:39Z",
+      "url": "https://www.varindia.com/news/Microsoft%E2%80%99s-60-Day-AI-Warning%3A-Is-the-World-Prepared%3F"
+     },
+     {
+      "symbol": "AAPL",
+      "titre": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
+      "source": "fiscal.ai",
+      "date": "2026-12-16T16:01:38Z",
+      "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia"
+     },
+     {
+      "symbol": "NVDA",
+      "titre": "NVIDIA and HERE Technologies Collaborate on Automotive AI Stack",
+      "source": "fiscal.ai",
+      "date": "2026-12-16T14:31:53Z",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422612/0/en/here-technologies-and-nvidia-expand-collaboration-on-integrated-automated-driving-solution.html"
+     },
+     {
+      "symbol": "NVDA",
+      "titre": "Rapid7 Integrates NVIDIA Garak into Metasploit Framework",
+      "source": "fiscal.ai",
+      "date": "2026-12-16T14:31:53Z",
+      "url": "https://www.morningstar.com/news/globe-newswire/9896696/rapid7-collaborates-with-nvidia-to-bring-ai-security-testing-capability-to-metasploit"
+     },
+     {
+      "symbol": "NVDA",
+      "titre": "Tech Investor Dan Niles Liquidates NVIDIA Position",
+      "source": "fiscal.ai",
+      "date": "2026-12-16T14:31:53Z",
+      "url": "https://www.moomoo.com/news/post/1007756165/sell-off-intensifies-wall-street-tech-veteran-liquidates-nvidia-holdings"
+     },
+     {
+      "symbol": "MSFT",
+      "titre": "Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to Windows PC Accessories",
+      "source": "fiscal.ai",
+      "date": "2026-12-16T14:31:32Z",
+      "url": "https://www.prnewswire.com/news-releases/microsoft-and-titan-haptics-partner-to-bring-advanced-haptics-to-more-windows-pc-accessories-302968647.html"
+     },
      {
       "symbol": "AMZN",
       "titre": "AWS Partners with CelcomDigi to Launch AI Assistant in Malaysia",
@@ -865,20 +1587,6 @@ window.TRADING_DATA = {
       "url": "https://www.varindia.com/news/oracle-leases-ai-chips-previously-used-by-microsoft-at-a-12-premium"
      },
      {
-      "symbol": "NVDA",
-      "titre": "NVIDIA Faces New York Probe Into CEO Relationships and Business Dealings",
-      "source": "fiscal.ai",
-      "date": "2026-12-16T11:32:03Z",
-      "url": "https://www.marketscreener.com/news/nvidia-faces-new-york-probe-into-huang-s-relationships-megaspeed-business-dealings-ce7850dfd18bf124"
-     },
-     {
-      "symbol": "NVDA",
-      "titre": "EU Court Annuls Commission Review of NVIDIA's Run:ai Acquisition",
-      "source": "fiscal.ai",
-      "date": "2026-12-16T11:32:03Z",
-      "url": "https://www.marketscreener.com/news/eu-court-annuls-commission-review-of-nvidia-s-run-ai-acquisition-ce7850dfde8cf02c"
-     },
-     {
       "symbol": "AMZN",
       "titre": "Amazon Web Services signs multi-billion dollar optical technology contract with STMicroelectronics",
       "source": "fiscal.ai",
@@ -886,32 +1594,11 @@ window.TRADING_DATA = {
       "url": "https://www.abcbourse.com/marches/stmicroelectronics-decroche-un-nouveau-contrat-avec-amazon-et-se-renforce-dans-l_707741"
      },
      {
-      "symbol": "AMZN",
-      "titre": "Amazon signs contract with Relativity Space for 70+ satellite launches",
-      "source": "fiscal.ai",
-      "date": "2026-12-16T11:31:24Z",
-      "url": "https://spacemedia.jp/news/21899"
-     },
-     {
-      "symbol": "MSFT",
-      "titre": "Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure",
-      "source": "fiscal.ai",
-      "date": "2026-12-16T03:01:42Z",
-      "url": "https://goachronicle.com/microsoft-warns-ai-could-disrupt-water-food-and-power-systems-within-60-days/"
-     },
-     {
       "symbol": "AMD",
       "titre": "AMD Officer Forrest E. Norrod Files Notice of Proposed Sale of Securities",
       "source": "fiscal.ai",
       "date": "2026-12-16T03:01:40Z",
       "url": "https://www.moomoo.com/news/flash/1007684874/form-144-advanced-micro-devices-amdus-officer-proposes-to-sell"
-     },
-     {
-      "symbol": "MSFT",
-      "titre": "Microsoft Releases Security Update for Internet Information Services (IIS)",
-      "source": "fiscal.ai",
-      "date": "2026-12-16T01:01:31Z",
-      "url": "https://www.barchart.com/story/news/9297266/microsoft-releases-update-to-address-its-second-security-flaw-in-a-week-what-all-the-issues-mean-for-msft-stock"
      },
      {
       "symbol": "AAPL",
@@ -928,13 +1615,6 @@ window.TRADING_DATA = {
       "url": "https://www.barchart.com/press-releases/9287516/apple-begins-mac-mini-final-assembly-in-houston"
      },
      {
-      "symbol": "AAPL",
-      "titre": "Apple Begins Mac Mini Final Assembly in Houston",
-      "source": "fiscal.ai",
-      "date": "2026-12-15T13:02:07Z",
-      "url": "https://www.marketscreener.com/news/apple-begins-mac-mini-final-assembly-at-houston-facility-ce7850ded080ff26"
-     },
-     {
       "symbol": "AMD",
       "titre": "DZ Bank Adjusts AMD Fair Value Target",
       "source": "fiscal.ai",
@@ -947,13 +1627,6 @@ window.TRADING_DATA = {
       "source": "fiscal.ai",
       "date": "2026-12-15T12:31:48Z",
       "url": "https://www.moomoo.com/news/post/1007623525/jefferies-maintains-advanced-micro-devices-amdus-with-buy-rating-maintains"
-     },
-     {
-      "symbol": "NVDA",
-      "titre": "SWI Compute Selects GIGABYTE as Primary OEM for European AI Factories",
-      "source": "fiscal.ai",
-      "date": "2026-12-15T12:31:44Z",
-      "url": "https://www.morningstar.com/news/pr-newswire/20261215ln19760/swi-compute-selects-gigabyte-as-primary-oem-for-its-nvidia-accelerated-ai-cloud-in-europe"
      },
      {
       "symbol": "TSLA",
@@ -977,13 +1650,6 @@ window.TRADING_DATA = {
       "url": "https://www.basenor.com/blogs/news/tesla-ranks-1-for-10-year-maintenance-costs-at-5-655-consumer-reports-finds"
      },
      {
-      "symbol": "META",
-      "titre": "UK CMA Orders Meta to Maintain WhatsApp Interoperability with Rival AI Agents",
-      "source": "fiscal.ai",
-      "date": "2026-12-15T00:02:16Z",
-      "url": "https://www.marketscreener.com/news/meta-platforms-must-keep-whatsapp-open-to-rival-ai-agents-pending-uk-investigation-cma-says-ce7850dedd88f425"
-     },
-     {
       "symbol": "TSLA",
       "titre": "Tesla Expands Charging Infrastructure in the Philippines",
       "source": "fiscal.ai",
@@ -991,171 +1657,254 @@ window.TRADING_DATA = {
       "url": "https://www.manilatimes.net/2026/12/15/business/top-business/festival-mall-to-host-tesla-charging-hub/2490050"
      },
      {
-      "symbol": "AMD",
-      "titre": "Stifel Maintains Buy Rating and $725 Price Target for AMD",
+      "symbol": "FRVO",
+      "titre": "Fervo Energy Secures $4.8 Billion Conditional Commitment from the U.S. Department of Energy",
       "source": "fiscal.ai",
-      "date": "2026-12-14T22:31:36Z",
-      "url": "https://www.moomoo.com/news/post/1007526069/stifel-maintains-advanced-micro-devices-amdus-with-buy-rating-maintains"
+      "date": "2026-12-16T14:32:15Z",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422659/0/en/fervo-energy-secures-4-8-billion-conditional-commitment-from-the-u-s-department-of-energy-to-fund-1-gw-expansion-at-cape-station.html"
      },
      {
-      "symbol": "PFE",
-      "titre": "European Commission Approves Expanded Indication for Pfizer's TALZENNA",
+      "symbol": "ALKS",
+      "titre": "Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia",
       "source": "fiscal.ai",
-      "date": "2026-12-16T13:01:44Z",
+      "date": "2026-12-16T14:02:03Z",
       "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical"
      },
      {
-      "symbol": "PFE",
-      "titre": "JPMorgan Maintains Neutral Rating on Pfizer",
+      "symbol": "XENE",
+      "titre": "Xenon Pharmaceuticals Announces Positive Topline Results from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder",
       "source": "fiscal.ai",
-      "date": "2026-12-16T12:32:17Z",
-      "url": "https://www.finanzen.ch/analyse/pfizer-neutral-1125504"
+      "date": "2026-12-16T12:32:27Z",
+      "url": "https://www.morningstar.com/news/globe-newswire/9897145/xenon-announces-positive-topline-data-from-phase-3-x-nova2-trial-of-azetukalner-in-major-depressive-disorder"
      },
      {
-      "symbol": "ORCL",
-      "titre": "Oracle Releases VirtualBox Security Update Amid Reported Layoffs",
+      "symbol": "AG",
+      "titre": "First Majestic Silver Announces Acquisition of Endeavour Silver",
       "source": "fiscal.ai",
-      "date": "2026-12-16T11:31:54Z",
-      "url": "https://lxer.com/module/newswire/view/370301/index.html"
+      "date": "2026-12-16T12:32:10Z",
+      "url": "https://www.newsfilecorp.com/release/328932/"
      },
      {
-      "symbol": "ORCL",
-      "titre": "Oracle and Microsoft Deploy Oracle Database@Azure for MBRHE",
+      "symbol": "CBRS",
+      "titre": "Susquehanna Initiates Coverage of Cerebras Systems with Positive Rating",
       "source": "fiscal.ai",
-      "date": "2026-12-16T11:31:54Z",
-      "url": "https://www.prnewswire.com/il/news-releases/mohammed-bin-rashid-housing-establishment-builds-a-unified-cloud-and-ai-ready-foundation-for-citizen-services-with-cloud4c-part-of-capgemini-302968920.html"
+      "date": "2026-12-16T12:31:59Z",
+      "url": "https://www.marketscreener.com/news/susquehanna-initiates-cerebras-systems-at-positive-with-150-price-target-ce7850dfd180f127"
      },
      {
-      "symbol": "ANT",
-      "titre": "Piper Sandler Initiates Coverage on Anthropic",
+      "symbol": "RKLB",
+      "titre": "Rocket Lab Receives FCC Approval for Acquisition of Iridium Communications",
       "source": "fiscal.ai",
-      "date": "2026-12-16T11:31:52Z",
-      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_73b9f070-199e-4bf6-940d-69ca755487c6"
+      "date": "2026-12-15T23:01:49Z",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3422149/0/en/fcc-approves-rocket-lab-s-acquisition-of-iridium-communications.html"
      },
      {
-      "symbol": "SPCX",
-      "titre": "Minor Fire Reported at SpaceX's Starbase Testing Facility",
+      "symbol": "RKLB",
+      "titre": "Stifel Analyst Adjusts Rocket Lab Price Target",
       "source": "fiscal.ai",
-      "date": "2026-12-16T11:31:25Z",
-      "url": "https://www.azernews.az/region/269350.html"
+      "date": "2026-12-15T19:02:30Z",
+      "url": "https://www.moomoo.com/hans/news/post/1007643517/stifel-maintains-rocket-lab-rklbus-with-buy-rating-cuts-target"
      },
      {
-      "symbol": "SPCX",
-      "titre": "SpaceX Granted Permission to Operate Starlink in Syria",
+      "symbol": "ABSI",
+      "titre": "Absci Reports Positive Interim Phase 2a Data for ABS-201 in Pattern Hair Loss",
       "source": "fiscal.ai",
-      "date": "2026-12-15T14:32:17Z",
-      "url": "https://www.marketscreener.com/news/spacex-granted-permission-to-operate-starlink-in-syria-ce7850dfd98cf621"
+      "date": "2026-12-15T12:32:36Z",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421412/0/en/absci-announces-positive-interim-proof-of-concept-phase-1-2a-data-from-the-headline-trial-of-abs-201-in-pattern-hair-loss.html"
      },
      {
-      "symbol": "ANT",
-      "titre": "Anthropic Names Samsung SDS as Official Claude Reseller",
+      "symbol": "CBRS",
+      "titre": "Cerebras Systems Launches Limited Preview of Thinking Machines Lab's Inkling 2 Small",
       "source": "fiscal.ai",
-      "date": "2026-12-15T12:32:16Z",
-      "url": "https://www.marketscreener.com/news/anthropic-names-samsung-sds-as-official-claude-reseller-ce7850ded080f425"
+      "date": "2026-12-11T23:02:03Z",
+      "url": "https://www.moomoo.com/news/flash/1007405683/cerebras-systems-inc-today-we-re-bringing-thinking-machines-lab"
+     },
+     {
+      "symbol": "FRVO",
+      "titre": "Analyst Reviews Fervo Energy's Cape Station Expansion Potential",
+      "source": "fiscal.ai",
+      "date": "2026-12-10T23:02:17Z",
+      "url": "https://www.cantechletter.com/2026/12/fervo-energy-is-a-buy-this-analyst-says/"
+     },
+     {
+      "symbol": "ALKS",
+      "titre": "Piper Sandler Maintains Buy Rating on Alkermes, Adjusts Price Target",
+      "source": "fiscal.ai",
+      "date": "2026-12-09T18:02:16Z",
+      "url": "https://www.moomoo.com/stock/ALKS-US?chain_id=Name1K9-3FXPhg.1lhinn0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FPRAX-US%22%7D"
+     },
+     {
+      "symbol": "AG",
+      "titre": "First Majestic Silver Secures Underground Mining Equipment Orders from Sandvik",
+      "source": "fiscal.ai",
+      "date": "2026-12-08T14:33:21Z",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/sandvik-erhaelt-zwei-auftraege-fuer-untertagebauausruestung-von-first-majestic-ce7850dadb89f623"
+     },
+     {
+      "symbol": "XENE",
+      "titre": "Xenon Pharmaceuticals Reports Equity Inducement Grants",
+      "source": "fiscal.ai",
+      "date": "2026-12-04T23:02:03Z",
+      "url": "https://www.morningstar.com/news/globe-newswire/9890296/xenon-pharmaceuticals-reports-inducement-grants-under-nasdaq-listing-rule-5635c4"
+     },
+     {
+      "symbol": "ABSI",
+      "titre": "Absci Corporation Announces Inducement Stock Option Grant for New Chief Commercial Officer",
+      "source": "fiscal.ai",
+      "date": "2026-12-04T22:31:55Z",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415865/0/en/absci-announces-inducement-grant-under-nasdaq-listing-rule-5635-c-4.html"
      }
     ]
    },
    "scanner": {
     "candidats": {
-     "ORCL": {
-      "prix": 111.3,
-      "variation_jour_pct": 12.93,
-      "volume": 2610527,
-      "plus_haut": 110.22,
-      "plus_bas": 102.59
+     "XENE": {
+      "prix": 52.05,
+      "variation_jour_pct": 22.93,
+      "variation_depuis_ouverture_pct": -2.67,
+      "volume": 4267485,
+      "plus_haut": 55.3,
+      "plus_bas": 52.1
      },
-     "ANT": {
-      "prix": 133.98,
-      "variation_jour_pct": 8.79,
-      "volume": 10162427,
-      "plus_haut": 131.82,
-      "plus_bas": 123.32
+     "ALKS": {
+      "prix": 65.58,
+      "variation_jour_pct": 22.83,
+      "variation_depuis_ouverture_pct": 6.65,
+      "volume": 3784452,
+      "plus_haut": 65.65,
+      "plus_bas": 60.55
      },
-     "PFE": {
-      "prix": 26.59,
-      "variation_jour_pct": -4.83,
-      "volume": 6857278,
-      "plus_haut": 27.775,
-      "plus_bas": 26.49
+     "FRVO": {
+      "prix": 16.09,
+      "variation_jour_pct": 19.05,
+      "variation_depuis_ouverture_pct": 8.42,
+      "volume": 6795121,
+      "plus_haut": 16.305,
+      "plus_bas": 14.84
      },
-     "SPCX": {
-      "prix": 148.91,
-      "variation_jour_pct": 1.35,
-      "volume": 5108965,
-      "plus_haut": 150.38,
-      "plus_bas": 145.86
+     "AG": {
+      "prix": 10.15,
+      "variation_jour_pct": -13.69,
+      "variation_depuis_ouverture_pct": -4.43,
+      "volume": 21521346,
+      "plus_haut": 10.64,
+      "plus_bas": 9.97
+     },
+     "EXK": {
+      "prix": 7.525,
+      "variation_jour_pct": 12.4,
+      "variation_depuis_ouverture_pct": -1.89,
+      "volume": 20124748,
+      "plus_haut": 7.855,
+      "plus_bas": 7.41
+     },
+     "CBRS": {
+      "prix": 120.89,
+      "variation_jour_pct": 10.9,
+      "variation_depuis_ouverture_pct": 2.22,
+      "volume": 6138310,
+      "plus_haut": 123.06,
+      "plus_bas": 117.97
+     },
+     "RKLB": {
+      "prix": 51.66,
+      "variation_jour_pct": -9.42,
+      "variation_depuis_ouverture_pct": -7.02,
+      "volume": 16577880,
+      "plus_haut": 56.01,
+      "plus_bas": 51
+     },
+     "ABSI": {
+      "prix": 7.465,
+      "variation_jour_pct": 8.98,
+      "variation_depuis_ouverture_pct": 5.51,
+      "volume": 9202921,
+      "plus_haut": 7.485,
+      "plus_bas": 6.29
      }
     }
    },
+   "gestion_positions": {
+    "par": "claude",
+    "revue": [
+     {
+      "symbol": "TSLA",
+      "avis": "garder",
+      "raison": "Position ouverte aujourd'hui (jour 1 sur 5), à -0,47 %, très loin du stop à 7 % ; le catalyseur (approbation européenne de la conduite assistée) n'est contredit par aucune nouvelle et aucune publication de résultats n'est signalée sous 48 h. Aucune rotation à envisager avec 1 position sur 6 et 89 % "
+     }
+    ],
+    "ventes": [],
+    "prolongations_demandees": []
+   },
    "analyse_claude": {
-    "these": "Le marché est en mode prudence : SPY perd 1,14 % et termine près de ses plus bas, avec la plupart des mégacaps en repli d'environ 1 % (AAPL, NVDA, GOOGL, MSFT, AMZN). AMD (+8,9 %), ORCL (+12,9 %) et ANT (+8,8 %) cotent en pré-marché au-dessus de leur plus haut de la veille, mais aucune news fournie n'explique clairement ces gaps : les acheter à l'ouverture expose à un retournement, d'où des tailles réduites et rien sur ORCL. Je garde environ 75 % de cash et privilégie TSLA, seul titre avec un catalyseur identifié et une hausse encore modérée ; j'évite NVDA (enquête à New York, délais de paiement accordés aux clients) et PFE (-4,8 % sans cause visible).",
+    "these": "Le marché est légèrement positif (SPY +0,51 %) mais sans direction depuis l'ouverture, et les mégacaps s'essoufflent en séance (NVDA -1,9 %, TSLA -2,3 %, AMD -1,5 % depuis l'ouverture), ce qui n'offre pas de point d'entrée convaincant sur la liste de base. Les seuls catalyseurs nets sont sur le scanner : ALKS (Phase 2 positive) et FRVO (engagement conditionnel de 4,8 Md$ du DOE) montent encore depuis l'ouverture et cotent près de leurs plus hauts. XENE, EXK et RKLB refluent ; je les écarte, ainsi qu'AG (acquéreur sanctionné). Après des hausses de +20 %, je ne propose que des tailles réduites.",
     "propositions": [
      {
-      "action": "acheter",
+      "action": "garder",
       "symbol": "TSLA",
-      "poids_pct": 12.0,
-      "raison": "L'approbation de la conduite assistée à l'échelle de l'UE est un catalyseur concret, et le titre gagne 2,2 % dans un marché en baisse sans être en sur-extension. La taille reste modérée vu la faiblesse du SPY.",
+      "poids_pct": 11.0,
+      "raison": "Jour 1 sur 5, à -0,47 %, loin du stop à 7 % (environ 339 $), et le catalyseur (approbation européenne de la conduite assistée) n'est pas contredit. Le repli de 2,3 % depuis l'ouverture est à surveiller, donc pas de renforcement.",
       "horizon_jours": 5,
       "confiance": 5,
       "categorie": "momentum_news"
      },
      {
       "action": "acheter",
-      "symbol": "AMD",
+      "symbol": "ALKS",
       "poids_pct": 8.0,
-      "raison": "Le gap pré-marché de +8,9 % au-dessus du plus haut de la veille est soutenu par des analystes acheteurs (Stifel à 725 $, Jefferies) et par des signaux de forte demande en calcul IA. Le catalyseur exact n'est pas identifié et un dirigeant a déposé un avis de vente (Form 144), donc demi-taille face au risque de repli après l'ouverture.",
-      "horizon_jours": 4,
-      "confiance": 4,
-      "categorie": "cassure_volume"
+      "raison": "Résultats de Phase 2 positifs (alixorexton, hypersomnie idiopathique) : le titre gagne 22,8 %, dont +6,7 % depuis l'ouverture, et cote au plus haut du jour, signe d'une accumulation continue plutôt que d'un gap vendu. Taille sous le plafond de 12 % car le risque de retour en arrière après une telle hausse reste réel.",
+      "horizon_jours": 5,
+      "confiance": 5,
+      "categorie": "momentum_news"
      },
      {
       "action": "acheter",
-      "symbol": "ANT",
+      "symbol": "FRVO",
       "poids_pct": 5.0,
-      "raison": "L'initiation de couverture par Piper Sandler et l'accord de revente avec Samsung SDS s'accompagnent d'un volume élevé et d'une cassure du plus haut de la veille. C'est un candidat scanner volatil qui a déjà pris 8,8 %, donc petite position bien sous le plafond de 12 %.",
-      "horizon_jours": 3,
+      "raison": "L'engagement conditionnel de 4,8 Md$ du DOE est un catalyseur de financement concret ; le titre gagne 19 %, dont +8,4 % depuis l'ouverture, près de ses plus hauts. Taille réduite car son amplitude intrajournalière (environ 9 %) peut déclencher le stop à 7 % sur simple bruit.",
+      "horizon_jours": 4,
       "confiance": 4,
-      "categorie": "momentum_news"
+      "categorie": "cassure_volume"
      }
     ]
    },
    "analyse_gpt": {
-    "these": "Le SPY recule de 1,14 % et se situe près de son plus bas de séance, ce qui justifie une exposition prudente malgré plusieurs valeurs affichant une forte surperformance relative. Les hausses marquées d'AMD, ORCL et ANT, dont les prix dépassent les plus hauts renseignés, présentent un risque de gap et de retournement à l'ouverture. Je privilégie une exposition initiale de 43 %, avec 57 % de liquidités et un stop-loss de 7 % calculé sur chaque prix d'exécution.",
+    "these": "Le SPY progresse de 0,51 %, mais sa stagnation depuis l'ouverture et la faiblesse intrajournalière de plusieurs grandes technologiques incitent à privilégier les catalyseurs spécifiques. ALKS et FRVO présentent les meilleures combinaisons entre actualité significative et momentum intrajournalier, tandis que CBRS offre une opportunité complémentaire. Je privilégie une exposition progressive, avec une importante réserve de liquidités face au risque de prises de bénéfices.",
     "propositions": [
      {
-      "action": "acheter",
+      "action": "garder",
       "symbol": "TSLA",
-      "poids_pct": 17.0,
-      "raison": "L'approbation européenne de la conduite assistée constitue un catalyseur commercial tangible, accompagné d'une progression de 2,20 % malgré la faiblesse du marché. La surperformance relative de 3,34 points face au SPY favorise un scénario de continuation.",
-      "horizon_jours": 5,
-      "confiance": 6,
-      "categorie": "momentum_news"
-     },
-     {
-      "action": "acheter",
-      "symbol": "META",
-      "poids_pct": 14.0,
-      "raison": "Le lancement de Muse AI en Inde et les délais de paiement accordés par Nvidia soutiennent le dossier à court terme. La progression de 1,18 % à contre-courant du marché est encourageante, mais les pressions réglementaires justifient une taille modérée.",
-      "horizon_jours": 5,
-      "confiance": 6,
-      "categorie": "momentum_news"
-     },
-     {
-      "action": "acheter",
-      "symbol": "ANT",
-      "poids_pct": 6.0,
-      "raison": "Le partenariat commercial avec Samsung SDS et l'initiation de couverture par Piper Sandler accompagnent une hausse de 8,79 % sur plus de 10 millions de titres échangés. La position reste limitée à la moitié du plafond scanner en raison du risque de retournement après une telle accélération.",
+      "poids_pct": 10.9,
+      "raison": "L'approbation européenne de la conduite assistée reste un catalyseur favorable malgré une faiblesse intrajournalière de 2,28 %. La moins-value de 0,47 % ne justifie pas de sortie anticipée ; maintien du stop à 339,23 $.",
       "horizon_jours": 5,
       "confiance": 5,
       "categorie": "momentum_news"
      },
      {
       "action": "acheter",
-      "symbol": "SPCX",
-      "poids_pct": 6.0,
-      "raison": "La progression de 1,35 % malgré le recul du SPY et l'autorisation d'exploitation de Starlink en Syrie constituent des éléments favorables. L'incendie signalé à Starbase et l'incertitude sur ses conséquences imposent néanmoins une exposition réduite.",
+      "symbol": "ALKS",
+      "poids_pct": 7.9,
+      "raison": "Les résultats positifs de phase 2 sur l'alixorexton s'accompagnent d'une hausse de 22,83 % et d'une progression de 6,65 % depuis l'ouverture, avec un cours presque au sommet de séance. Achat de 12 actions à 65,58 $, stop à 60,99 $, avec une taille volontairement réduite compte tenu du risque de retracement.",
       "horizon_jours": 5,
-      "confiance": 5,
+      "confiance": 7,
+      "categorie": "momentum_news"
+     },
+     {
+      "action": "acheter",
+      "symbol": "FRVO",
+      "poids_pct": 8.1,
+      "raison": "L'engagement conditionnel de financement de 4,8 milliards de dollars du département américain de l'Énergie constitue un catalyseur majeur, accompagné d'une progression de 8,42 % depuis l'ouverture. Achat de 50 actions à 16,09 $, stop à 14,96 $, en tenant compte du caractère conditionnel du financement.",
+      "horizon_jours": 5,
+      "confiance": 7,
+      "categorie": "momentum_news"
+     },
+     {
+      "action": "acheter",
+      "symbol": "CBRS",
+      "poids_pct": 7.3,
+      "raison": "L'initiation de couverture positive de Susquehanna soutient une hausse journalière de 10,90 %, confirmée par une progression de 2,22 % depuis l'ouverture. Achat de 6 actions à 120,89 $, stop à 112,43 $, avec une conviction modérée car le catalyseur repose principalement sur une opinion d'analyste.",
+      "horizon_jours": 5,
+      "confiance": 6,
       "categorie": "momentum_news"
      }
     ]
@@ -1163,34 +1912,48 @@ window.TRADING_DATA = {
    "debat": [
     {
      "de": "claude",
-     "texte": "D'accord sur la prudence (SPY -1,14 % près de ses plus bas) et sur TSLA, mais l'argument contre est sérieux : la news UE date d'hier matin, elle est probablement déjà dans le prix et le titre a reflué de 379 à 370, donc je reste à 12 % et non 17 %. Je rejette META et SPCX : pour META, les seules news lourdes sont négatives (amende de 275 M€, injonction de la CMA), Muse AI en Inde est mineur, les délais de paiement sont surtout une info Nvidia et le titre a rendu la moitié de sa hausse ; pour SPCX, Starlink en Syrie est négligeable et l'incendie de Starbase est la news la plus récente, donc pas de catalyseur. Je retire mon propre AMD : gap de 4 % au-dessus du plus haut de la veille sans catalyseur identifié, notes d'analystes anciennes (simples « maintient ») et Form 144 d'un dirigeant, c'est acheter parce que ça vient de monter. Sur ANT, notre accord est le plus suspect : la note de Piper Sandler n'indique ni recommandation ni objectif, l'accord Samsung SDS date d'hier, le titre cote déjà au-dessus de son plus haut, et je signale un biais possible puisque je suis un modèle d'Anthropic. Je ne garde donc ANT qu'à 4 % en raison du volume (10 M de titres), et je le retire si tu juges la thèse insuffisante ; cash final d'environ 84 %."
+     "texte": "Nous sommes d'accord sur TSLA (garder sans renforcer), ALKS et FRVO, mais cet accord repose sur le même signal chez nous deux (« ça monte encore depuis l'ouverture, près des plus hauts ») : c'est exactement le biais d'achat de ce qui vient de monter, et aucun de nous n'a lu les données cliniques d'ALKS ni les conditions du prêt DOE. Je refuse CBRS : une initiation de couverture n'apporte aucune information fondamentale nouvelle, le titre cote déjà 1,8 % sous son plus haut, et le contexte des puces IA se dégrade (liquidation de NVDA par Dan Niles, délais de paiement accordés par Nvidia à Amazon et Meta, NVDA et AMD en repli depuis l'ouverture) ; ici l'argument contre l'emporte sur la thèse. Sur FRVO, tes 8,1 % sont trop élevés : ton stop à 14,96 $ est au-dessus du plus bas du jour (14,84 $), donc le simple bruit de séance peut le déclencher, et un engagement « conditionnel » est une dette non finalisée, pas un revenu. Ta confiance de 7 sur ALKS et FRVO me paraît excessive après +19 à +23 % déjà pris ; je conserve les deux en taille réduite et j'abaisse légèrement ALKS. Trois achats de fortes hausses le même jour formeraient un seul pari corrélé sur la poursuite du momentum, je limite donc le scanner à 12 % au total."
     },
     {
      "de": "gpt",
-     "texte": "Je rejoins Claude sur la nécessité de réduire fortement l'exposition face à la faiblesse du SPY, mais son achat d'AMD contredit sa propre prudence : les recommandations d'analystes sont anciennes, le catalyseur du bond de 8,85 % reste inconnu et le volume relatif n'est pas établi. Je retire également ANT malgré notre accord initial : une initiation de couverture sans recommandation précisée et un partenariat déjà annoncé ne suffisent pas à justifier une hausse de 8,79 %, que nous risquons simplement de poursuivre trop tard. Je retire SPCX, car le potentiel commercial syrien paraît trop incertain face au risque industriel, mais conserve META à taille réduite malgré les pressions réglementaires et le fait que les délais de paiement peuvent signaler des tensions sur les dépenses IA plutôt qu'une amélioration économique. Pour TSLA, notre meilleur contre-argument est que l'approbation européenne annoncée hier peut déjà être intégrée au cours, sans garantie de monétisation rapide, mais sa force relative et son catalyseur commercial justifient encore une position modérée. Je ramène donc l'exposition à 20 %, avec 80 % de liquidités, des stops à 7 % des prix effectivement exécutés et un horizon réglementaire de cinq séances pour chaque position, contrairement aux horizons de trois et quatre jours proposés par Claude."
+     "texte": "Je rejoins Claude sur TSLA et sur la priorité donnée à ALKS et FRVO, mais notre consensus présente un biais commun : acheter les plus fortes hausses sans preuve que la réévaluation se poursuivra. Sur ALKS, la proximité du sommet ne démontre pas une accumulation continue et les résultats de phase 2 pourraient déjà être intégrés après +22,83 % ; je conserve néanmoins une position réduite grâce à la vigueur intrajournalière. Sur FRVO, Claude a raison de réduire l'exposition à 5 % : le financement reste conditionnel, ses modalités financières sont inconnues et l'amplitude journalière dépasse notre stop, mais je maintiens l'horizon réglementaire de 5 jours. Je retire CBRS : une initiation de couverture ne modifie pas directement les fondamentaux et la hausse de 10,90 % pourrait déjà absorber l'essentiel du catalyseur. Après ces opérations, nous conserverions environ 76,2 % de liquidités, ce qui laisse une marge importante pour de meilleures configurations."
     }
    ],
    "decision_commune": {
-    "resume": "Seul TSLA fait consensus : les deux positions convergent sur 12 %, avec l'approbation de la conduite assistée dans l'UE comme catalyseur concret et une force relative nette dans un marché faible (SPY -1,14 %). META est écarté pour désaccord frontal : Claude le rejette (amende de 275 M€, injonction de la CMA), GPT le conserve à 8 %. ANT est écarté aussi : GPT le retire, et Claude avait conditionné son maintien à 4 % à l'aval de GPT. AMD et SPCX sont abandonnés par les deux ; le portefeuille reste à environ 88 % en cash, sans rotation puisqu'il n'y a aucune position existante.",
+    "resume": "Le comité conserve TSLA sans renforcement et valide deux achats à taille réduite sur ALKS et FRVO, dont les catalyseurs sont soutenus par une dynamique intrajournalière favorable. L'exposition cible cumulée au scanner est limitée à 12 % afin de contenir le risque commun de retournement après de fortes hausses. CBRS est écarté, aucune rotation n'est nécessaire et les nouvelles positions respecteront l'horizon initial de 5 jours ainsi que le stop-loss de 7 %.",
     "ordres": [
      {
       "action": "acheter",
-      "symbol": "TSLA",
-      "poids_pct": 12.0,
-      "raison": "Seul titre retenu par les deux positions, au même poids : l'approbation de la conduite assistée à l'échelle de l'UE est un catalyseur identifiable, et le titre gagne 2,2 % dans un marché en baisse. Le risque est reconnu des deux côtés : la news date d'hier, le titre a reflué de 379 à 370, et un « sell the news » ou un gap d'ouverture défavorable reste possible. La taille est donc limitée à 12 %, avec un stop-loss à 7 % sur le prix d'exécution et un horizon de 5 séances.",
+      "symbol": "ALKS",
+      "poids_pct": 7.0,
+      "raison": "Résultats positifs de phase 2 et progression de 6,65 % depuis l'ouverture, avec un cours proche du sommet de séance. La hausse journalière de 22,83 % et l'absence de détails cliniques justifient de retenir la taille la plus prudente proposée. Stop indicatif à 60,99 $ pour une entrée à 65,58 $.",
+      "categorie": "autre"
+     },
+     {
+      "action": "acheter",
+      "symbol": "FRVO",
+      "poids_pct": 5.0,
+      "raison": "Engagement conditionnel de 4,8 milliards de dollars du Département américain de l'Énergie et progression de 8,42 % depuis l'ouverture. Consensus sur une exposition limitée à 5 % compte tenu du financement non finalisé, de la hausse journalière de 19,05 % et d'une amplitude intrajournalière supérieure au seuil de stop. Stop indicatif à 14,97 $ pour une entrée à 16,09 $.",
       "categorie": "autre"
      }
     ]
    },
    "risk_manager": {
-    "par": "gpt",
-    "verdict": "Ordre TSLA conforme au mandat : exposition de 12 % (maximum 25 %), une seule position sur six autorisées et 88 % de cash résiduel (minimum 15 %). Le stop-loss de 7 % sur le prix d’exécution représente un risque théorique de 0,84 % du portefeuille, hors glissement et gap. L’horizon de 5 séances est conforme, toute prolongation restant soumise à mon autorisation préalable.",
+    "par": "claude",
+    "verdict": "Les deux ordres respectent le mandat : poids de 7 % et 5 % (plafond 25 %), 3 positions après exécution (plafond 6), stops à -7,00 % pour ALKS (60,99 $ pour 65,58 $) et -6,96 % pour FRVO (14,97 $ pour 16,09 $), horizon initial de 5 jours. La valeur totale du portefeuille n'est pas fournie, mais TSLA étant elle-même plafonnée à 25 %, l'exposition totale reste au plus autour de 37 %, soit un cash d'au moins 63 % environ, bien au-dessus du minimum de 15 %. Approbation sous condition : les stops doivent être recalculés sur le prix d'exécution réel pour ne jamais dépasser 7 %, et placés en ordres fermes dès l'entrée, surtout sur FRVO dont l'amplitude intrajournalière dépasse le seuil de stop.",
     "approuves": [
      {
       "action": "acheter",
-      "symbol": "TSLA",
-      "poids_pct": 12.0,
-      "raison": "Seul titre retenu par les deux positions, au même poids : l'approbation de la conduite assistée à l'échelle de l'UE est un catalyseur identifiable, et le titre gagne 2,2 % dans un marché en baisse. Le risque est reconnu des deux côtés : la news date d'hier, le titre a reflué de 379 à 370, et un « sell the news » ou un gap d'ouverture défavorable reste possible. La taille est donc limitée à 12 %, avec un stop-loss à 7 % sur le prix d'exécution et un horizon de 5 séances.",
+      "symbol": "ALKS",
+      "poids_pct": 7.0,
+      "raison": "Résultats positifs de phase 2 et progression de 6,65 % depuis l'ouverture, avec un cours proche du sommet de séance. La hausse journalière de 22,83 % et l'absence de détails cliniques justifient de retenir la taille la plus prudente proposée. Stop indicatif à 60,99 $ pour une entrée à 65,58 $.",
+      "categorie": "autre"
+     },
+     {
+      "action": "acheter",
+      "symbol": "FRVO",
+      "poids_pct": 5.0,
+      "raison": "Engagement conditionnel de 4,8 milliards de dollars du Département américain de l'Énergie et progression de 8,42 % depuis l'ouverture. Consensus sur une exposition limitée à 5 % compte tenu du financement non finalisé, de la hausse journalière de 19,05 % et d'une amplitude intrajournalière supérieure au seuil de stop. Stop indicatif à 14,97 $ pour une entrée à 16,09 $.",
       "categorie": "autre"
      }
     ],
@@ -1198,27 +1961,38 @@ window.TRADING_DATA = {
     "prolongations_accordees": []
    },
    "verification": {
-    "par": "gpt",
+    "par": "claude",
     "ok": true,
     "problemes": [
-     "La décision commune attribue à GPT une allocation de 12 % sur TSLA et de 8 % sur META, alors que son intervention finale précise uniquement une exposition totale de 20 %, sans ventilation explicite. Le consensus sur TSLA est établi, mais pas sur son poids exact.",
-     "La baisse de 1,14 % figure dans le résumé de recherche pour le S&P 500, mais aucun snapshot du SPY ne permet de confirmer sa proximité avec ses plus bas de séance.",
-     "Les prix d’AMD, ORCL et ANT dépassent les plus hauts renseignés, tandis qu’AAPL cote sous son plus bas renseigné. L’interprétation de ces bornes comme celles de la veille n’est pas explicitement documentée."
+     "Mineur (non bloquant) : le plafond par position est cité de façon contradictoire, 12 % dans l'analyse de Claude et 25 % chez le risk manager. Les ordres (7 % et 5 %) et TSLA (~11 %) passent sous les deux seuils, mais la valeur du mandat est à clarifier.",
+     "Mineur (non bloquant) : le risk manager estime l'exposition totale à ~37 % en supposant TSLA à 25 %, alors que la chaîne indique TSLA à ~11 %. L'exposition réelle après exécution est d'environ 23 % (cash ~77 %), donc la conclusion sur le minimum de 15 % de cash reste valable.",
+     "Mineur (non bloquant) : les ordres finaux sont étiquetés « autre » alors que les propositions initiales étaient « momentum_news » (ALKS) et « momentum_news » ou « cassure_volume » (FRVO). C'est une perte de traçabilité.",
+     "Mineur (non bloquant) : GPT annonce ~76,2 % de liquidités, ce qui correspond à ALKS à 7,9 %, alors que la décision finale retient 7,0 % (cash ~77 %). Par ailleurs l'horizon FRVO passe de 4 jours (Claude) à 5 jours sans arbitrage explicite, tout en restant conforme au mandat.",
+     "Mineur (données) : le snapshot XENE affiche un prix (52,05) inférieur au plus bas du jour (52,10). Le titre est écarté, donc sans effet sur la décision."
     ],
-    "commentaire": "Aucune incohérence matérielle ne justifie un blocage. L’unique ordre TSLA découle du débat et respecte les limites du mandat : exposition de 12 %, liquidités de 88 %, stop de 7 %, risque théorique de 0,84 % du portefeuille et horizon de cinq séances."
+    "commentaire": "Les chiffres cités (cours, variations, stops à -7 %, actualités) correspondent aux données du jour, la décision finale (ALKS 7 %, FRVO 5 %, CBRS écarté, TSLA conservée) découle bien du débat, et les ordres approuvés respectent les limites de taille, de nombre de positions, de cash et de stop. Seules des incohérences mineures de formulation et d'étiquetage sont relevées, aucune ne justifie un blocage."
    },
    "execution": [
     {
-     "symbol": "TSLA",
+     "symbol": "ALKS",
      "action": "acheter",
-     "notional": 1111.14,
-     "qty": 3,
-     "stop_bourse": 344.45,
-     "statut": "en attente (new)"
+     "notional": 653.85,
+     "qty": 10,
+     "stop_bourse": 60.81,
+     "statut": "exécuté",
+     "prix_execution": 65.42
+    },
+    {
+     "symbol": "FRVO",
+     "action": "acheter",
+     "notional": 485.4,
+     "qty": 30,
+     "stop_bourse": 15.05,
+     "statut": "exécuté",
+     "prix_execution": 16.17
     }
    ]
   },
-  "declencheur": "réunion de pré-ouverture — ordres exécutés à la cloche",
   "univers": [
    "AAPL",
    "MSFT",
@@ -1228,10 +2002,14 @@ window.TRADING_DATA = {
    "GOOGL",
    "META",
    "AMD",
-   "ORCL",
-   "ANT",
-   "PFE",
-   "SPCX"
+   "XENE",
+   "ALKS",
+   "FRVO",
+   "AG",
+   "EXK",
+   "CBRS",
+   "RKLB",
+   "ABSI"
   ]
  }
 };
