@@ -78,7 +78,7 @@ window.Courbe = (function () {
         this.tip.style.display = "none";
         return;
       }
-      const m = { t: 14, r: 84, b: 26, l: 4 }, iw = W - m.l - m.r, ih = H - m.t - m.b;
+      const m = { t: 14, r: 94, b: 26, l: 4 }, iw = W - m.l - m.r, ih = H - m.t - m.b;
       let vals = o.series.flatMap((s) => s.pts.map((p) => p.v));
       if (!o.direct) vals = vals.concat((o.reperes || []).map((r) => r.v));
       let lo = vals.reduce((a, b) => Math.min(a, b)), hi = vals.reduce((a, b) => Math.max(a, b));

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <title>Salle des Marchés IA</title>
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body class="viz-root">
   <div class="wrap">
@@ -21,7 +21,14 @@
       <div class="muted">Valeur du portefeuille</div>
       <div><span class="total" id="total"></span></div>
       <div class="gain"><span id="gain"></span> <span class="muted">depuis le départ à <span id="depart"></span></span></div>
-      <p class="resume" id="resume"></p>
+      <div class="recap">
+        <div><span class="r-label">Face au marché</span><b id="r-marche"></b><span class="muted" id="r-marche-n"></span></div>
+        <div><span class="r-label">Actions détenues</span><b id="r-actions"></b><span class="muted" id="r-actions-n"></span></div>
+        <div><span class="r-label">En cash</span><b id="r-cash"></b><span class="muted" id="r-cash-n"></span></div>
+        <div><span class="r-label">Dernier ordre</span><b id="r-decision"></b><span class="muted" id="r-decision-t"></span></div>
+        <div><span class="r-label">En tête</span><b id="r-tete"></b><span class="muted" id="r-tete-n"></span></div>
+        <div><span class="r-label">Prochaine réunion</span><b id="r-reunion"></b><span class="muted">des deux IA</span></div>
+      </div>
       <div class="barre">
         <div id="vues-total"></div>
         <div class="legend" id="legend">
@@ -30,12 +37,6 @@
         </div>
       </div>
       <div id="courbe-total"></div>
-      <dl class="faits">
-        <div><dt>Placé en actions</dt><dd id="f-investi"></dd></div>
-        <div><dt>En cash</dt><dd id="f-cash"></dd></div>
-        <div><dt>Le marché sur la même période</dt><dd id="f-marche"></dd></div>
-        <div><dt>Prochaine réunion des IA</dt><dd id="f-reunion"></dd></div>
-      </dl>
     </section>
 
     <section class="card section">
@@ -44,15 +45,15 @@
     </section>
 
     <section class="card section">
-      <h2>Qui gagne ?</h2>
-      <table class="classement"><tbody id="classement"></tbody></table>
-      <details class="detail"><summary>Le score détaillé de Claude et de GPT</summary><div id="match"></div></details>
+      <h2>Toutes les décisions <span class="hint">· la plus récente en premier, clique pour ouvrir</span></h2>
+      <div id="decision"></div>
+      <details class="detail"><summary>Lire le débat complet de la dernière réunion <span class="hint" id="cycle-meta"></span></summary><div class="agents" id="cycle"></div></details>
     </section>
 
     <section class="card section">
-      <h2>La dernière décision <span class="hint" id="cycle-meta"></span></h2>
-      <div id="decision"></div>
-      <details class="detail"><summary>Lire tout le débat entre les IA</summary><div class="agents" id="cycle"></div></details>
+      <h2>Qui gagne ?</h2>
+      <table class="classement"><tbody id="classement"></tbody></table>
+      <details class="detail"><summary>Le score détaillé de Claude et de GPT</summary><div id="match"></div></details>
     </section>
 
     <h2 class="groupe">Pour aller plus loin</h2>
@@ -75,8 +76,8 @@
 
   <script src="data.js"></script>
   <script src="live.js"></script>
-  <script src="graph.js?v=2"></script>
-  <script src="flux.js?v=2"></script>
-  <script src="app.js?v=2"></script>
+  <script src="graph.js?v=3"></script>
+  <script src="flux.js?v=3"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>

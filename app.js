@@ -109,15 +109,13 @@
     ecrire("total", c.total, fmtEUR(c.total), false, true);
     ecrire("gain", gain, `${signe(gain)}${fmtEUR(gain)} (${fmtPct(pct)})`, true);
     const n = c.positions.length;
-    $("resume").textContent =
-      (n ? `Les IA détiennent ${n} action${n > 1 ? "s" : ""} en ce moment (${c.positions.map((p) => p.symbol).join(", ")}). `
-         : "Les IA n'ont aucune action en ce moment, tout est en cash. ") +
-      (Math.abs(ecart) < 1 ? "Elles font jeu égal avec le marché."
-        : ecart > 0 ? `Elles font mieux que le marché, de ${fmtEUR(ecart)}.`
-                    : `Elles font moins bien que le marché, de ${fmtEUR(-ecart)}.`);
-    ecrire("f-investi", c.total - D.cash, fmtEUR(c.total - D.cash));
-    ecrire("f-cash", D.cash, fmtEUR(D.cash));
-    ecrire("f-marche", pctM, fmtPct(pctM), true);
+    ecrire("r-marche", ecart, `${signe(ecart)}${fmtEUR(ecart)}`, true);
+    $("r-marche-n").textContent = (Math.abs(ecart) < 1 ? "à égalité" : ecart > 0 ? "les IA font mieux" : "les IA font moins bien") +
+      ` (marché : ${fmtPct(pctM)})`;
+    ecrire("r-actions", n, n ? c.positions.map((p) => p.symbol).join(", ") : "Aucune");
+    ecrire("r-actions-n", c.total - D.cash, fmtEUR(c.total - D.cash) + " placés");
+    ecrire("r-cash", D.cash, fmtEUR(D.cash));
+    ecrire("r-cash-n", D.cash, `${nb((D.cash / c.total) * 100, 0)} % du portefeuille`);
 
     c.positions.forEach((p) => {
       const s = p.symbol, f = Flux.prix[s];
@@ -138,6 +136,8 @@
       ["GPT tout seul", "simulation", c.gpt, "var(--series-3)"],
       ["Le marché", "10 000 $ placés sur le S&P 500".replace("10 000", nb(c.cap, 0)), c.marche, GRIS],
     ].filter((l) => l[2] != null).sort((a, b) => b[2] - a[2]);
+    $("r-tete").textContent = lignes[0][0];
+    $("r-tete-n").textContent = fmtPct((lignes[0][2] / c.cap - 1) * 100);
     $("classement").innerHTML = lignes.map(([nom, note, v, coul], i) => {
       const p = (v / c.cap - 1) * 100;
       return `<tr><td class="rang">${i + 1}</td>
@@ -267,15 +267,75 @@
     D.positions.forEach((p) => { courbes[p.symbol] = new Courbe($("courbe-" + p.symbol), 240); });
   }
 
-  function afficherDecision() {
-    const c = D.dernier_cycle, el = $("decision");
-    if (!c) { el.innerHTML = "<p class='empty'>Aucune réunion pour l'instant.</p>"; return; }
-    const s = c.steps || {}, dec = s.decision_commune;
-    const ordres = (s.execution || []).map((e) =>
-      `<div class="prop"><span class="tag ${e.action === "vendre" ? "sell" : "buy"}">${e.action === "vendre" ? "VENTE" : "ACHAT"}</span>
-       <span><b>${esc(e.symbol)}</b>${e.notional ? " · " + fmtEUR(e.notional) : ""} · ${esc(String(e.statut).replace(/^en attente.*/, "ordre envoyé"))}</span></div>`).join("");
-    el.innerHTML = `<p>${esc(dec ? dec.resume : "Pas de décision commune à cette réunion.")}</p>
-      <div class="props">${ordres || "<p class='muted'>Aucun ordre passé.</p>"}</div>`;
+  // ================= Journal des décisions =================
+  const etiquette = (action) => action === "vendre" ? '<span class="tag sell">VENTE</span>'
+    : action === "acheter" ? '<span class="tag buy">ACHAT</span>' : '<span class="tag hold">GARDER</span>';
+
+  // Une ligne par action discutée : avis de chaque IA, décision finale, raison.
+  function lignesDe(c) {
+    const s = c.steps || {}, lignes = {};
+    const ligne = (sym) => (lignes[sym] = lignes[sym] || { symbol: sym, rang: 3 });
+    ["claude", "gpt"].forEach((ia) => ((s["analyse_" + ia] || {}).propositions || []).forEach((p) => { ligne(p.symbol)[ia] = p; }));
+    ((s.gestion_positions || {}).revue || []).forEach((r) => Object.assign(ligne(r.symbol), {
+      rang: 2, raison: r.raison,
+      tag: r.avis === "prolonger" ? '<span class="tag ext">PROLONGER ?</span>' : etiquette(r.avis) }));
+    ((s.decision_commune || {}).ordres || []).forEach((o) => Object.assign(ligne(o.symbol), {
+      rang: 1, raison: o.raison, tag: etiquette(o.action) }));
+    if (s.verification && s.verification.ok === false) {
+      Object.values(lignes).filter((l) => l.rang === 1).forEach((l) => {
+        l.tag = '<span class="tag sell">BLOQUÉ</span>'; l.raison = "Le vérificateur a trouvé une incohérence : rien n'a été exécuté."; });
+    }
+    ((s.risk_manager || {}).rejetes || []).forEach((r) => {
+      if (r.ordre && r.ordre.symbol) Object.assign(ligne(r.ordre.symbol), {
+        rang: 1, raison: r.raison, tag: '<span class="tag sell">BLOQUÉ</span>' });
+    });
+    (s.fermetures_forcees || []).forEach((f) => Object.assign(ligne(f.symbol), {
+      rang: 0, fait: "vendre", raison: f.raison, tag: etiquette("vendre"), detail: "automatique" }));
+    (s.execution || []).filter(Boolean).forEach((e) => {
+      const l = ligne(e.symbol), ok = /^(exécuté|en attente)/.test(e.statut || "");
+      l.rang = 0; l.tag = etiquette(e.action);
+      if (ok) l.fait = e.action;
+      l.detail = (e.qty ? `${e.qty} action${e.qty > 1 ? "s" : ""}` : "") +
+        (e.notional ? ` · ${fmtEUR(e.notional)}` : "") + (ok ? "" : " " + e.statut);
+    });
+    return Object.values(lignes).sort((a, b) => a.rang - b.rang);
+  }
+
+  const avisIA = (p) => !p ? '<span class="muted">rien</span>'
+    : `${p.action === "vendre" ? "vendre" : p.action === "acheter" ? "acheter" : "garder"}` +
+      (p.poids_pct ? `, ${nb(p.poids_pct, 0)} %` : "") +
+      (p.confiance ? `<br><span class="muted">confiance ${esc(p.confiance)}/10</span>` : "");
+
+  function afficherDecisions() {
+    const cycles = (D.decisions && D.decisions.length ? D.decisions : [D.dernier_cycle]).filter(Boolean);
+    const entrees = cycles.map((c) => {
+      const lignes = lignesDe(c), dec = (c.steps || {}).decision_commune;
+      const faits = lignes.filter((l) => l.fait).map((l) => `${etiquette(l.fait)} <b>${esc(l.symbol)}</b>`).join(" ");
+      return { t: c.timestamp, reunion: true, faits,
+        titre: faits || '<span class="tag hold">RIEN</span> Aucun ordre passé',
+        note: `réunion présidée par ${esc(NOMS[c.president] || c.president)}`,
+        corps: `${dec ? `<p>${esc(dec.resume)}</p>` : ""}
+          ${lignes.length ? `<div class="defile"><table class="decisions"><thead><tr><th>Action</th><th>Claude proposait</th><th>GPT proposait</th><th>Décision finale</th><th>Pourquoi</th></tr></thead>
+          <tbody>${lignes.map((l) => `<tr><td><b>${esc(l.symbol)}</b></td><td>${avisIA(l.claude)}</td><td>${avisIA(l.gpt)}</td>
+            <td>${l.tag || '<span class="tag hold">ÉCARTÉE</span>'}${l.detail ? `<br><span class="muted">${esc(l.detail)}</span>` : ""}</td>
+            <td class="pourquoi">${esc(l.raison || "Pas retenue par le comité.")}</td></tr>`).join("")}</tbody></table></div>` : ""}` };
+    });
+    // les positions fermées, avec leur résultat (y compris les ventes automatiques entre deux réunions)
+    ((D.score || {}).derniers_trades || []).filter((t) => t.t_sortie).forEach((t) => entrees.push({
+      t: t.t_sortie, faits: `${etiquette("vendre")} <b>${esc(t.symbol)}</b>`,
+      titre: `${etiquette("vendre")} <b>${esc(t.symbol)}</b> <span class="${cls(t.pl_usd)}">${signe(t.pl_usd)}${fmtEUR(t.pl_usd)}</span>`,
+      note: "position fermée",
+      corps: `<p>Achetée à ${fmtEUR(t.prix_entree)}, vendue à ${fmtEUR(t.prix_sortie)} (${fmtPct(t.pl_pct)}). ${esc(t.raison_sortie)}</p>` }));
+    entrees.sort((a, b) => new Date(b.t) - new Date(a.t));
+
+    const derniere = entrees.find((e) => e.faits);
+    $("r-decision").innerHTML = derniere ? derniere.faits : "Aucun ordre";
+    $("r-decision-t").textContent = derniere ? fmtDate(derniere.t) : "";
+    const ouverteParDefaut = entrees.find((e) => e.reunion);
+    $("decision").innerHTML = entrees.map((e) =>
+      `<details class="entree" ${e === ouverteParDefaut ? "open" : ""}><summary><span class="quand">${fmtDate(e.t)}</span>
+        <span>${e.titre}</span> <span class="muted">${e.note}</span></summary>${e.corps}</details>`).join("")
+      || "<p class='empty'>Aucune décision pour l'instant.</p>";
   }
 
   function afficherScores() {
@@ -339,7 +399,7 @@
   document.querySelectorAll(".dyn-card").forEach((e) => e.remove());
   $("mode").textContent = D.mode === "demo" ? "Mode démo : données simulées" : "Argent virtuel";
   $("depart").textContent = nb(D.config.capital_initial, 0) + " $";
-  $("f-reunion").textContent = prochaineReunion();
+  $("r-reunion").textContent = prochaineReunion();
   $("maj").textContent = `Dernier passage du robot : ${fmtDate(D.genere_le)}. ` +
     "Il revérifie les positions toutes les 15 minutes environ pendant la séance ; un achat ou une vente apparaît ici à son passage suivant. Le S&P 500 est mis à jour environ une fois par minute.";
 
@@ -365,7 +425,7 @@
 
 
   afficherPositions();
-  afficherDecision();
+  afficherDecisions();
   afficherScores();
   renderCycle(D.dernier_cycle);
 
