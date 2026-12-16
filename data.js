@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-16T15:32:14.087531+00:00",
+ "genere_le": "2026-12-16T15:45:21.335524+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -85,17 +85,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 9999.34,
+ "equity": 9995.62,
  "cash": 8905.72,
  "positions": [
   {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 364.54,
-   "valeur": 1093.62,
-   "pl_usd": -0.66,
-   "pl_pct": -0.06,
+   "prix_actuel": 363.3,
+   "valeur": 1089.9,
+   "pl_usd": -4.38,
+   "pl_pct": -0.4,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 5
@@ -117,6 +117,12 @@ window.TRADING_DATA = {
    "t": "2026-12-16T15:32:14.086759+00:00",
    "portefeuille": 9999.34,
    "benchmark": 10022.34,
+   "note": "garde"
+  },
+  {
+   "t": "2026-12-16T15:45:21.334782+00:00",
+   "portefeuille": 9995.62,
+   "benchmark": 10004.5,
    "note": "garde"
   }
  ],
@@ -179,7 +185,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 9970.68,
+   "equity": 9961.22,
    "cash": 8042.14,
    "n_positions": 3,
    "positions": [
@@ -213,11 +219,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T15:32:07.560361+00:00",
      "equity": 9970.68
+    },
+    {
+     "t": "2026-12-16T15:45:10.950813+00:00",
+     "equity": 9961.22
     }
    ]
   },
   "gpt": {
-   "equity": 9976.65,
+   "equity": 9951.84,
    "cash": 6053.18,
    "n_positions": 4,
    "positions": [
@@ -258,6 +268,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-16T15:32:07.560411+00:00",
      "equity": 9976.65
+    },
+    {
+     "t": "2026-12-16T15:45:10.950890+00:00",
+     "equity": 9951.84
     }
    ]
   }
@@ -265,10 +279,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "TSLA": {
    "points": [
-    {
-     "t": "2026-12-14T15:45:00Z",
-     "c": 364.965
-    },
     {
      "t": "2026-12-14T16:00:00Z",
      "c": 365.41
@@ -495,12 +505,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-16T15:30:00Z",
-     "c": 364.245
+     "c": 363.065
     }
    ],
    "entree": 364.76,
    "stop": 344.45,
-   "pl_pct": -0.06
+   "pl_pct": -0.4
   }
  },
  "decisions": [
