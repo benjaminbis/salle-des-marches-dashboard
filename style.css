@@ -1,0 +1,143 @@
+/* Salle des Marchés IA — palette validée (dataviz), light + dark */
+.viz-root {
+  color-scheme: light;
+  --surface-1: #ffffff;
+  --page: #f9f9f9;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --grid: #e7e7e7;
+  --axis: #c2c2c2;
+  --border: rgba(11, 11, 11, 0.10);
+  --series-1: #257de0;   /* portefeuille */
+  --series-2: #f47230;   /* S&P 500 */
+  --good: #0aac23;
+  --good-text: #006c10;
+  --critical: #dc3c3d;
+  --warning: #fbb315;
+  --chip: #f1f1f1;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --surface-1: #191919;
+    --page: #0b0b0b;
+    --text-primary: #efefef;
+    --text-secondary: #9c9c9c;
+    --grid: #303030;
+    --axis: #474747;
+    --border: rgba(255, 255, 255, 0.10);
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --good: #0aac23;
+    --good-text: #53c556;
+    --critical: #dc3c3d;
+    --chip: #242424;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; }
+body.viz-root {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--page);
+  color: var(--text-primary);
+  padding: 24px;
+  line-height: 1.45;
+}
+.wrap { max-width: 1100px; margin: 0 auto; }
+
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px; margin-bottom: 4px; }
+header h1 { font-size: 22px; font-weight: 700; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.badge {
+  font-size: 12px; padding: 3px 10px; border-radius: 999px;
+  background: var(--chip); color: var(--text-secondary); border: 1px solid var(--border);
+}
+.badge.demo { background: var(--warning); color: #0b0b0b; font-weight: 600; border: none; }
+.badge.live { background: var(--good); color: #ffffff; font-weight: 600; border: none; }
+.subtitle { color: var(--text-secondary); font-size: 13px; margin-bottom: 20px; }
+
+.banner {
+  display: none; border-radius: 10px; padding: 10px 14px; margin-bottom: 14px;
+  font-size: 13px; border: 1px solid var(--border);
+}
+.banner.warn { display: block; background: color-mix(in srgb, var(--warning) 16%, var(--surface-1)); }
+.banner.crit { display: block; background: color-mix(in srgb, var(--critical) 12%, var(--surface-1)); }
+.banner b { font-weight: 700; }
+.banner ul { margin: 4px 0 0 18px; }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.card {
+  background: var(--surface-1); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px;
+}
+.tile .label { font-size: 12px; color: var(--text-secondary); margin-bottom: 4px; }
+.tile .value { font-size: 26px; font-weight: 700; }
+.tile .delta { font-size: 13px; margin-top: 2px; }
+.up { color: var(--good-text); }
+.down { color: var(--critical); }
+
+.grid-2 { display: grid; grid-template-columns: 2fr 1fr; gap: 12px; margin-bottom: 16px; }
+@media (max-width: 800px) { .grid-2 { grid-template-columns: 1fr; } }
+
+h2 { font-size: 14px; font-weight: 600; margin-bottom: 12px; }
+h2 .hint { font-weight: 400; color: var(--text-secondary); font-size: 12px; }
+
+/* Graphique */
+.chart-box { position: relative; }
+.legend { display: flex; gap: 16px; font-size: 12px; color: var(--text-secondary); margin-bottom: 8px; }
+.legend .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+#equity-chart { width: 100%; height: auto; display: block; }
+.tooltip {
+  position: absolute; pointer-events: none; display: none;
+  background: var(--surface-1); border: 1px solid var(--border); border-radius: 8px;
+  padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  white-space: nowrap; z-index: 10;
+}
+.tooltip .t-date { color: var(--text-secondary); margin-bottom: 3px; }
+.tooltip .row { display: flex; align-items: center; gap: 6px; }
+.tooltip .num { font-variant-numeric: tabular-nums; font-weight: 600; margin-left: auto; padding-left: 10px; }
+
+/* Panneau de risque */
+.risk-list { list-style: none; font-size: 13px; }
+.risk-list li {
+  display: flex; justify-content: space-between; gap: 8px;
+  padding: 7px 0; border-bottom: 1px solid var(--grid);
+}
+.risk-list li:last-child { border-bottom: none; }
+.risk-list .k { color: var(--text-secondary); }
+.risk-list .v { font-weight: 600; font-variant-numeric: tabular-nums; }
+.style-note { font-size: 12px; color: var(--text-secondary); margin-top: 10px; }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { text-align: left; color: var(--text-secondary); font-weight: 500; font-size: 12px;
+     padding: 6px 8px; border-bottom: 1px solid var(--axis); }
+td { padding: 8px; border-bottom: 1px solid var(--grid); font-variant-numeric: tabular-nums; }
+tr:last-child td { border-bottom: none; }
+td.sym, th.sym { font-weight: 600; font-variant-numeric: normal; }
+.num-col { text-align: right; }
+.empty { color: var(--text-secondary); font-size: 13px; padding: 12px 0; }
+
+/* Cycle / débat */
+.section { margin-bottom: 16px; }
+.agents { display: flex; flex-direction: column; gap: 10px; }
+.agent-card { border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; background: var(--surface-1); }
+.agent-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; font-size: 13px; font-weight: 600; }
+.agent-head .who { color: var(--text-secondary); font-weight: 400; font-size: 12px; }
+.dot { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.dot.claude { background: var(--series-2); }
+.dot.gpt { background: var(--series-1); }
+.dot.neutral { background: var(--axis); }
+.agent-card p { font-size: 13px; color: var(--text-primary); }
+.agent-card .muted { color: var(--text-secondary); font-size: 12px; margin-top: 4px; }
+.props { margin-top: 8px; display: flex; flex-direction: column; gap: 4px; }
+.prop { font-size: 12.5px; display: flex; gap: 8px; align-items: baseline; }
+.tag { font-size: 11px; font-weight: 700; padding: 1px 8px; border-radius: 999px; flex: none; }
+.tag.buy { background: color-mix(in srgb, var(--good) 15%, transparent); color: var(--good-text); }
+.tag.sell { background: color-mix(in srgb, var(--critical) 14%, transparent); color: var(--critical); }
+.tag.hold { background: var(--chip); color: var(--text-secondary); }
+.tag.ext { background: color-mix(in srgb, var(--warning) 25%, transparent); color: var(--text-primary); }
+.verdict-ok { color: var(--good-text); font-weight: 600; }
+.verdict-ko { color: var(--critical); font-weight: 600; }
+
+footer { margin-top: 24px; font-size: 12px; color: var(--text-secondary); text-align: center; }
