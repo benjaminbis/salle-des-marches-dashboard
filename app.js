@@ -4,6 +4,14 @@
    - tictac()     : les chiffres et les courbes, en continu, sans reconstruire la page. */
 (function () {
   const NOMS = { claude: "Claude Fable 5.2", gpt: "GPT-6.3 Astra" };
+  // Le modèle change selon la réunion (Opus et Sol à midi) : on affiche celui qui y était vraiment.
+  const MODELES = { "claude-fable-5-2": "Claude Fable 5.2", "claude-opus-5-5": "Claude Opus 5.5",
+    "claude-sonnet-5-5": "Claude Sonnet 5.5", "gpt-6.3-astra": "GPT-6.3 Astra", "gpt-6.2-sol": "GPT-6.2 Sol",
+    "gpt-6.1-terra": "GPT-6.1 Terra" };
+  const nomsDe = (c) => {
+    const m = (c && c.modeles) || {};
+    return { claude: MODELES[m.claude] || m.claude || NOMS.claude, gpt: MODELES[m.gpt] || m.gpt || NOMS.gpt };
+  };
   const BLEU = "var(--series-1)", GRIS = "var(--marche)";
   const DUREE_DIRECT = 5 * 60 * 1000; // la vue « Direct » montre les 5 dernières minutes
   const $ = (id) => document.getElementById(id);
@@ -338,7 +346,7 @@
         titre: faits || '<span class="tag hold">RIEN</span> Aucun ordre passé',
         note: (/comité lui-même/.test(c.declencheur || "") ? "🔔 réunion d'urgence : un cours de réveil fixé par le comité a été atteint, "
           : /urgence/.test(c.declencheur || "") ? "🔔 réunion d'urgence demandée par Sonnet, " : "réunion ") +
-          `présidée par ${esc(NOMS[c.president] || c.president)}`,
+          `présidée par ${esc(nomsDe(c)[c.president] || c.president)}`,
         corps: `${dec ? `<p>${esc(dec.resume)}</p>` : ""}
           ${lignes.length ? `<div class="defile"><table class="decisions"><thead><tr><th>Action</th><th>Claude proposait</th><th>GPT proposait</th><th>Décision finale</th><th>Pourquoi</th></tr></thead>
           <tbody>${lignes.map((l) => `<tr><td><b>${esc(l.symbol)}</b>${(D.societes || {})[l.symbol] ? `<p class="societe">${esc(D.societes[l.symbol])}</p>` : ""}</td><td>${avisIA(l.claude)}</td><td>${avisIA(l.gpt)}</td>
@@ -670,8 +678,9 @@
   function renderCycle(c) {
     const el = document.getElementById("cycle");
     if (!c) { el.innerHTML = "<p class='empty'>Aucune réunion pour l'instant.</p>"; return; }
+    const noms = nomsDe(c);
     document.getElementById("cycle-meta").textContent =
-      `· ${fmtDate(c.timestamp)} · présidé par ${NOMS[c.president] || c.president}` +
+      `· ${fmtDate(c.timestamp)} · présidé par ${noms[c.president] || c.president}` +
       (c.modeles ? ` · modèles : ${c.modeles.claude} + ${c.modeles.gpt}` : "") +
       (c.declencheur ? ` · 🔔 ${c.declencheur}` : "");
     const s = c.steps || {};
@@ -715,14 +724,14 @@
           <span><b>${esc(r.symbol)}</b> — ${esc(r.raison)}</span></div>`;
       }).join("") || "<p class='muted'>Aucune position à passer en revue.</p>";
       cards.push(card(g.par || "neutral", "Gestionnaire de positions",
-        `tenu par ${NOMS[g.par] || "—"} · garder, vendre ou prolonger ?`,
+        `tenu par ${noms[g.par] || "—"} · garder, vendre ou prolonger ?`,
         `<div class="props">${rows}</div>`));
     }
-    if (s.analyse_claude) cards.push(analyseCard("claude", s.analyse_claude));
-    if (s.analyse_gpt) cards.push(analyseCard("gpt", s.analyse_gpt));
+    if (s.analyse_claude) cards.push(analyseCard("claude", s.analyse_claude, noms));
+    if (s.analyse_gpt) cards.push(analyseCard("gpt", s.analyse_gpt, noms));
     if (s.debat) {
       cards.push(...s.debat.map((d) =>
-        card(d.de, NOMS[d.de] || d.de, "débat", `<p>${esc(d.texte)}</p>`)));
+        card(d.de, noms[d.de] || d.de, "débat", `<p>${esc(d.texte)}</p>`)));
     }
     if (s.decision_commune) {
       const ordres = (s.decision_commune.ordres || []).map(propHTML).join("");
@@ -733,7 +742,7 @@
       const rm = s.risk_manager;
       const rejets = (rm.rejetes || []).map((x) =>
         `<div class="prop"><span class="tag sell">VETO</span><span>${esc(x.ordre && x.ordre.symbol)} — ${esc(x.raison)}</span></div>`).join("");
-      cards.push(card(rm.par || "neutral", "Risk Manager", `tenu par ${NOMS[rm.par] || "—"}`,
+      cards.push(card(rm.par || "neutral", "Risk Manager", `tenu par ${noms[rm.par] || "—"}`,
         `<p>${esc(rm.verdict)}</p><div class="props">${rejets}</div>` +
         `<p class="muted">${(rm.approuves || []).length} ordre(s) approuvé(s), ${(rm.rejetes || []).length} rejeté(s)</p>`));
     }
@@ -749,7 +758,7 @@
     if (s.verification) {
       const v = s.verification;
       const probs = (v.problemes || []).map((p) => `<li>${esc(p)}</li>`).join("");
-      cards.push(card(v.par || "neutral", "Agent Vérificateur", `tenu par ${NOMS[v.par] || "—"}`,
+      cards.push(card(v.par || "neutral", "Agent Vérificateur", `tenu par ${noms[v.par] || "—"}`,
         `<p><span class="${v.ok ? "verdict-ok" : "verdict-ko"}">${v.ok ? "✓ Chaîne de décision validée" : "✗ Problèmes détectés — exécution bloquée"}</span></p>` +
         (probs ? `<ul>${probs}</ul>` : "") + `<p class="muted">${esc(v.commentaire || "")}</p>`));
     }
@@ -757,7 +766,7 @@
       const cc = s.conseil_de_crise;
       const avis = (cc.avis || []).map((a) =>
         `<div class="prop" style="flex-direction:column;align-items:flex-start;gap:4px">
-           <span><span class="dot ${a.par}" style="display:inline-block;margin-right:6px"></span><b>${esc(NOMS[a.par] || a.par)}</b> — ${esc(a.diagnostic)}</span>
+           <span><span class="dot ${a.par}" style="display:inline-block;margin-right:6px"></span><b>${esc(noms[a.par] || a.par)}</b> — ${esc(a.diagnostic)}</span>
            ${(a.lecons || []).map((l) => `<span>📌 <i>${esc(l)}</i></span>`).join("")}
          </div>`).join("");
       cards.push(card("neutral", "🚨 Conseil de crise", `déclencheur : ${esc(cc.declencheur)}`,
@@ -781,10 +790,10 @@
         ${sous ? `<span class="who">· ${esc(sous)}</span>` : ""}</div>${corps}</div>`;
   }
 
-  function analyseCard(qui, a) {
+  function analyseCard(qui, a, noms) {
     const props = (a.propositions || []).map(propHTML).join("") ||
       "<p class='muted'>Aucune proposition — préfère attendre.</p>";
-    return card(qui, "Analyste " + (NOMS[qui] || qui), "analyse indépendante",
+    return card(qui, "Analyste " + (noms[qui] || qui), "analyse indépendante",
       `<p>${esc(a.these)}</p><div class="props">${props}</div>`);
   }
 
