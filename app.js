@@ -672,6 +672,7 @@
     if (!c) { el.innerHTML = "<p class='empty'>Aucune réunion pour l'instant.</p>"; return; }
     document.getElementById("cycle-meta").textContent =
       `· ${fmtDate(c.timestamp)} · présidé par ${NOMS[c.president] || c.president}` +
+      (c.modeles ? ` · modèles : ${c.modeles.claude} + ${c.modeles.gpt}` : "") +
       (c.declencheur ? ` · 🔔 ${c.declencheur}` : "");
     const s = c.steps || {};
     const cards = [];
