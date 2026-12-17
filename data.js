@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-17T20:22:38.764939+00:00",
+ "genere_le": "2026-12-17T20:25:57.832060+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10201.76,
+ "equity": 10204.64,
  "cash": 1562.1,
  "positions": [
   {
    "symbol": "ALKS",
    "qty": 10.0,
    "prix_entree": 65.42,
-   "prix_actuel": 69.13,
-   "valeur": 691.3,
-   "pl_usd": 37.1,
-   "pl_pct": 5.67,
+   "prix_actuel": 69.08,
+   "valeur": 690.8,
+   "pl_usd": 36.6,
+   "pl_pct": 5.59,
    "ouverte_le": "2026-12-16T16:46:39.027235+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "CTAS",
    "qty": 5.0,
    "prix_entree": 226.05,
-   "prix_actuel": 223.895,
-   "valeur": 1119.475,
-   "pl_usd": -10.775,
-   "pl_pct": -0.95,
+   "prix_actuel": 223.93,
+   "valeur": 1119.65,
+   "pl_usd": -10.6,
+   "pl_pct": -0.94,
    "ouverte_le": "2026-12-17T18:39:17.334160+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -124,10 +124,10 @@ window.TRADING_DATA = {
    "symbol": "CTRI",
    "qty": 42.0,
    "prix_entree": 23.92,
-   "prix_actuel": 24.7,
-   "valeur": 1037.4,
-   "pl_usd": 32.76,
-   "pl_pct": 3.26,
+   "prix_actuel": 24.76,
+   "valeur": 1039.92,
+   "pl_usd": 35.28,
+   "pl_pct": 3.51,
    "ouverte_le": "2026-12-16T19:01:37.306722+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -136,10 +136,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 1.0,
    "prix_entree": 331.99,
-   "prix_actuel": 339.37,
-   "valeur": 339.37,
-   "pl_usd": 7.38,
-   "pl_pct": 2.22,
+   "prix_actuel": 339.655,
+   "valeur": 339.655,
+   "pl_usd": 7.665,
+   "pl_pct": 2.31,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -147,10 +147,10 @@ window.TRADING_DATA = {
    "symbol": "HAE",
    "qty": 8.0,
    "prix_entree": 131.98,
-   "prix_actuel": 133.74,
-   "valeur": 1069.92,
-   "pl_usd": 14.08,
-   "pl_pct": 1.33,
+   "prix_actuel": 133.745,
+   "valeur": 1069.96,
+   "pl_usd": 14.12,
+   "pl_pct": 1.34,
    "ouverte_le": "2026-12-16T19:01:34.948789+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -159,10 +159,10 @@ window.TRADING_DATA = {
    "symbol": "MRK",
    "qty": 8.0,
    "prix_entree": 138.755,
-   "prix_actuel": 137.25,
-   "valeur": 1098.0,
-   "pl_usd": -12.04,
-   "pl_pct": -1.08,
+   "prix_actuel": 137.32,
+   "valeur": 1098.56,
+   "pl_usd": -11.48,
+   "pl_pct": -1.03,
    "ouverte_le": "2026-12-17T14:17:21.917455+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -182,10 +182,10 @@ window.TRADING_DATA = {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 376.54,
-   "valeur": 1129.62,
-   "pl_usd": 35.34,
-   "pl_pct": 3.23,
+   "prix_actuel": 376.475,
+   "valeur": 1129.425,
+   "pl_usd": 35.145,
+   "pl_pct": 3.21,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -674,6 +674,12 @@ window.TRADING_DATA = {
    "t": "2026-12-17T20:16:25.211385+00:00",
    "portefeuille": 10201.76,
    "benchmark": 10418.18
+  },
+  {
+   "t": "2026-12-17T20:25:57.824750+00:00",
+   "portefeuille": 10204.64,
+   "benchmark": 10417.31,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -1355,7 +1361,7 @@ window.TRADING_DATA = {
      "claude",
      "gpt"
     ],
-    "stop_price": 127.72,
+    "stop_price": 127.7408,
     "cycle_entree": "2026-12-16_1855",
     "t_entree": "2026-12-16T19:01:37.307273+00:00",
     "categorie": "cassure_volume",
@@ -1376,7 +1382,7 @@ window.TRADING_DATA = {
      "claude",
      "gpt"
     ],
-    "stop_price": 23.84,
+    "stop_price": 23.917525,
     "cycle_entree": "2026-12-16_1855",
     "t_entree": "2026-12-16T19:01:37.307281+00:00",
     "categorie": "cassure_volume",
@@ -1555,7 +1561,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10182.25,
+   "equity": 10181.09,
    "cash": 5397.74,
    "n_positions": 6,
    "positions": [
@@ -1922,11 +1928,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-17T20:22:34.579161+00:00",
      "equity": 10182.25
+    },
+    {
+     "t": "2026-12-17T20:25:37.542156+00:00",
+     "equity": 10181.09
     }
    ]
   },
   "gpt": {
-   "equity": 10179.98,
+   "equity": 10180.56,
    "cash": 4248.59,
    "n_positions": 6,
    "positions": [
@@ -2293,11 +2303,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-17T20:22:34.579221+00:00",
      "equity": 10179.98
+    },
+    {
+     "t": "2026-12-17T20:25:37.542206+00:00",
+     "equity": 10180.56
     }
    ]
   },
   "temoin": {
-   "equity": 10182.25,
+   "equity": 10181.09,
    "cash": 5397.74,
    "n_positions": 6,
    "positions": [
@@ -2664,6 +2678,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-17T20:22:34.579250+00:00",
      "equity": 10182.25
+    },
+    {
+     "t": "2026-12-17T20:25:37.542230+00:00",
+     "equity": 10181.09
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -2882,12 +2900,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-17T20:15:00Z",
-     "c": 69.12
+     "c": 69.145
     }
    ],
    "entree": 65.42,
    "stop": 67.2016,
-   "pl_pct": 5.67
+   "pl_pct": 5.59
   },
   "CTAS": {
    "points": [
@@ -3097,12 +3115,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-17T20:15:00Z",
-     "c": 223.97
+     "c": 223.82
     }
    ],
    "entree": 226.05,
    "stop": 210.4032,
-   "pl_pct": -0.95
+   "pl_pct": -0.94
   },
   "CTRI": {
    "points": [
@@ -3312,12 +3330,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-17T20:15:00Z",
-     "c": 24.67
+     "c": 24.705
     }
    ],
    "entree": 23.92,
-   "stop": 23.84,
-   "pl_pct": 3.26
+   "stop": 23.917525,
+   "pl_pct": 3.51
   },
   "GLD": {
    "points": [
@@ -3531,12 +3549,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-17T20:15:00Z",
-     "c": 339.4
+     "c": 339.53
     }
    ],
    "entree": 331.99,
    "stop": 308.72,
-   "pl_pct": 2.22
+   "pl_pct": 2.31
   },
   "HAE": {
    "points": [
@@ -3746,12 +3764,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-17T20:15:00Z",
-     "c": 133.66
+     "c": 133.72
     }
    ],
    "entree": 131.98,
-   "stop": 127.72,
-   "pl_pct": 1.33
+   "stop": 127.7408,
+   "pl_pct": 1.34
   },
   "MRK": {
    "points": [
@@ -3969,12 +3987,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-17T20:15:00Z",
-     "c": 137.28
+     "c": 137.335
     }
    ],
    "entree": 138.755,
    "stop": 128.9724,
-   "pl_pct": -1.08
+   "pl_pct": -1.03
   },
   "SPY": {
    "points": [
@@ -4192,7 +4210,7 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-17T20:15:00Z",
-     "c": 718.42
+     "c": 718.385
     }
    ],
    "entree": 692.843333,
@@ -4439,12 +4457,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-17T20:15:00Z",
-     "c": 376.71
+     "c": 376.63
     }
    ],
    "entree": 364.76,
    "stop": 364.3488,
-   "pl_pct": 3.23
+   "pl_pct": 3.21
   }
  },
  "decisions": [
@@ -7067,6 +7085,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "Aucune consigne du comité n'est remplie : TSLA 376,86 (seuil 390), ALKS 69,12 (seuil 72), CTRI 24,61, HAE 133,5 et MRK 137 restent tous au-dessus de leurs seuils bas, sans enquête ni news négative. Les +3,68 % de TSLA et +3,17 % de SPY sont des variations depuis la clôture de la veille, avec seulement +1,03 % et +1,88 % depuis l'ouverture, et rien ne montre un mouvement de 3 % depuis la réunion d'il y a 98 minutes. Les résultats de CTAS sont déjà publiés (hausse des prévisions, titre stable) et MU, publié après la clôture, n'est pas en portefeuille. SKIL, MEI et WOLF ont fait leur mouvement pe"
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-17T20:25:56.713215+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "Positions SPY (+3,17 %), TSLA (+3,58 %) et CTRI (+3,6 %) en hausse de 3 % ou plus sur la journée. Opportunités du scanner au-delà de 8 % avec raison identifiée dans les news : SKIL, MEI, WOLF, MLKN, BMNR, CRDO. CTAS relève ses prévisions annuelles (surprise positive)."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "La réunion date de 9 minutes et avait déjà ces positions et ces résultats CTAS sous les yeux. Les +3 % sont des variations du jour ou depuis l'entrée, pas depuis la réunion. Aucune consigne du comité n'est remplie : TSLA et CTRI sont loin de +8 % de gain latent, ALKS est sous 73,5 $, et aucun plancher n'est touché. Parmi les candidats du scanner, MEI a une vraie news mais l'essentiel du gain s'est fait avant l'ouverture (+8 % depuis l'ouverture seulement). Les autres n'ont pas de catalyseur clair et frais, ou sont seulement « intéressants »."
    },
    "note": ""
   }
