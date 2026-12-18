@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-18T15:55:57.833518+00:00",
+ "genere_le": "2026-12-18T16:11:09.872803+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10304.47,
+ "equity": 10328.67,
  "cash": 1535.21,
  "positions": [
   {
    "symbol": "ALKS",
    "qty": 10.0,
    "prix_entree": 65.42,
-   "prix_actuel": 68.83,
-   "valeur": 688.3,
-   "pl_usd": 34.1,
-   "pl_pct": 5.21,
+   "prix_actuel": 68.61,
+   "valeur": 686.1,
+   "pl_usd": 31.9,
+   "pl_pct": 4.88,
    "ouverte_le": "2026-12-16T16:46:39.027235+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "CTAS",
    "qty": 5.0,
    "prix_entree": 226.05,
-   "prix_actuel": 226.52,
-   "valeur": 1132.6,
-   "pl_usd": 2.35,
-   "pl_pct": 0.21,
+   "prix_actuel": 228.125,
+   "valeur": 1140.625,
+   "pl_usd": 10.375,
+   "pl_pct": 0.92,
    "ouverte_le": "2026-12-17T18:39:17.334160+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -136,10 +136,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 1.0,
    "prix_entree": 331.99,
-   "prix_actuel": 332.94,
-   "valeur": 332.94,
-   "pl_usd": 0.95,
-   "pl_pct": 0.29,
+   "prix_actuel": 333.48,
+   "valeur": 333.48,
+   "pl_usd": 1.49,
+   "pl_pct": 0.45,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -147,10 +147,10 @@ window.TRADING_DATA = {
    "symbol": "HAE",
    "qty": 8.0,
    "prix_entree": 131.98,
-   "prix_actuel": 134.265,
-   "valeur": 1074.12,
-   "pl_usd": 18.28,
-   "pl_pct": 1.73,
+   "prix_actuel": 134.01,
+   "valeur": 1072.08,
+   "pl_usd": 16.24,
+   "pl_pct": 1.54,
    "ouverte_le": "2026-12-16T19:01:34.948789+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -159,10 +159,10 @@ window.TRADING_DATA = {
    "symbol": "KMX",
    "qty": 19.0,
    "prix_entree": 59.18,
-   "prix_actuel": 60.87,
-   "valeur": 1156.53,
-   "pl_usd": 32.11,
-   "pl_pct": 2.86,
+   "prix_actuel": 61.08,
+   "valeur": 1160.52,
+   "pl_usd": 36.1,
+   "pl_pct": 3.21,
    "ouverte_le": "2026-12-18T14:18:08.991766+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -171,10 +171,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 3.0,
    "prix_entree": 692.843333,
-   "prix_actuel": 723.9,
-   "valeur": 2171.7,
-   "pl_usd": 93.170001,
-   "pl_pct": 4.48,
+   "prix_actuel": 725.6725,
+   "valeur": 2177.0175,
+   "pl_usd": 98.487501,
+   "pl_pct": 4.74,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   },
@@ -182,10 +182,10 @@ window.TRADING_DATA = {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 388.115,
-   "valeur": 1164.345,
-   "pl_usd": 70.065,
-   "pl_pct": 6.4,
+   "prix_actuel": 391.57,
+   "valeur": 1174.71,
+   "pl_usd": 80.43,
+   "pl_pct": 7.35,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -738,6 +738,12 @@ window.TRADING_DATA = {
    "t": "2026-12-18T15:55:57.774520+00:00",
    "portefeuille": 10304.47,
    "benchmark": 10500.13,
+   "note": "garde"
+  },
+  {
+   "t": "2026-12-18T16:11:09.798166+00:00",
+   "portefeuille": 10328.67,
+   "benchmark": 10525.66,
    "note": "garde"
   }
  ],
@@ -1704,7 +1710,7 @@ window.TRADING_DATA = {
      "claude",
      "gpt"
     ],
-    "stop_price": 211.682508,
+    "stop_price": 212.3283,
     "cycle_entree": "2026-12-17_1832",
     "t_entree": "2026-12-17T18:39:17.334649+00:00",
     "categorie": "momentum_news",
@@ -1890,7 +1896,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10319.48,
+   "equity": 10334.94,
    "cash": 5488.53,
    "n_positions": 6,
    "positions": [
@@ -2297,11 +2303,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-18T15:55:31.098426+00:00",
      "equity": 10319.48
+    },
+    {
+     "t": "2026-12-18T16:10:39.301011+00:00",
+     "equity": 10334.94
     }
    ]
   },
   "gpt": {
-   "equity": 10353.08,
+   "equity": 10367.4,
    "cash": 4283.11,
    "n_positions": 6,
    "positions": [
@@ -2708,11 +2718,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-18T15:55:31.098468+00:00",
      "equity": 10353.08
+    },
+    {
+     "t": "2026-12-18T16:10:39.301058+00:00",
+     "equity": 10367.4
     }
    ]
   },
   "temoin": {
-   "equity": 10324.11,
+   "equity": 10339.76,
    "cash": 5432.27,
    "n_positions": 6,
    "positions": [
@@ -3119,6 +3133,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-18T15:55:31.098490+00:00",
      "equity": 10324.11
+    },
+    {
+     "t": "2026-12-18T16:10:39.301077+00:00",
+     "equity": 10339.76
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -3127,10 +3145,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "ALKS": {
    "points": [
-    {
-     "t": "2026-12-16T16:00:00Z",
-     "c": 64.14
-    },
     {
      "t": "2026-12-16T16:15:00Z",
      "c": 64.27
@@ -3333,19 +3347,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T15:45:00Z",
-     "c": 68.75
+     "c": 68.77
+    },
+    {
+     "t": "2026-12-18T16:00:00Z",
+     "c": 68.69
     }
    ],
    "entree": 65.42,
    "stop": 67.70115,
-   "pl_pct": 5.21
+   "pl_pct": 4.88
   },
   "CTAS": {
    "points": [
-    {
-     "t": "2026-12-16T16:00:00Z",
-     "c": 215.66
-    },
     {
      "t": "2026-12-16T16:15:00Z",
      "c": 216.14
@@ -3548,19 +3562,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T15:45:00Z",
-     "c": 226.62
+     "c": 226.7
+    },
+    {
+     "t": "2026-12-18T16:00:00Z",
+     "c": 228.22
     }
    ],
    "entree": 226.05,
-   "stop": 211.682508,
-   "pl_pct": 0.21
+   "stop": 212.3283,
+   "pl_pct": 0.92
   },
   "CTRI": {
    "points": [
-    {
-     "t": "2026-12-16T16:00:00Z",
-     "c": 22.62
-    },
     {
      "t": "2026-12-16T16:15:00Z",
      "c": 22.74
@@ -3763,7 +3777,11 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T15:45:00Z",
-     "c": 25.02
+     "c": 24.99
+    },
+    {
+     "t": "2026-12-18T16:00:00Z",
+     "c": 25
     }
    ],
    "entree": 23.92,
@@ -3772,10 +3790,6 @@ window.TRADING_DATA = {
   },
   "GLD": {
    "points": [
-    {
-     "t": "2026-12-16T16:00:00Z",
-     "c": 332.31
-    },
     {
      "t": "2026-12-16T16:15:00Z",
      "c": 331.26
@@ -3978,19 +3992,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T15:45:00Z",
-     "c": 332.78
+     "c": 333.19
+    },
+    {
+     "t": "2026-12-18T16:00:00Z",
+     "c": 333.45
     }
    ],
    "entree": 331.99,
    "stop": 308.72,
-   "pl_pct": 0.29
+   "pl_pct": 0.45
   },
   "HAE": {
    "points": [
-    {
-     "t": "2026-12-16T16:00:00Z",
-     "c": 128.605
-    },
     {
      "t": "2026-12-16T16:15:00Z",
      "c": 128.32
@@ -4190,18 +4204,22 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-18T15:30:00Z",
      "c": 134.28
+    },
+    {
+     "t": "2026-12-18T15:45:00Z",
+     "c": 134.26
+    },
+    {
+     "t": "2026-12-18T16:00:00Z",
+     "c": 134.195
     }
    ],
    "entree": 131.98,
    "stop": 128.719675,
-   "pl_pct": 1.73
+   "pl_pct": 1.54
   },
   "KMX": {
    "points": [
-    {
-     "t": "2026-12-16T16:00:00Z",
-     "c": 48.7
-    },
     {
      "t": "2026-12-16T16:15:00Z",
      "c": 49.295
@@ -4404,19 +4422,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T15:45:00Z",
-     "c": 60.895
+     "c": 61.045
+    },
+    {
+     "t": "2026-12-18T16:00:00Z",
+     "c": 61.08
     }
    ],
    "entree": 59.18,
    "stop": 57.102,
-   "pl_pct": 2.86
+   "pl_pct": 3.21
   },
   "SPY": {
    "points": [
-    {
-     "t": "2026-12-16T16:00:00Z",
-     "c": 689.21
-    },
     {
      "t": "2026-12-16T16:15:00Z",
      "c": 688.72
@@ -4623,19 +4641,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T15:45:00Z",
-     "c": 723.935
+     "c": 724.62
+    },
+    {
+     "t": "2026-12-18T16:00:00Z",
+     "c": 725.68
     }
    ],
    "entree": 692.843333,
    "stop": 644.37,
-   "pl_pct": 4.48
+   "pl_pct": 4.74
   },
   "TSLA": {
    "points": [
-    {
-     "t": "2026-12-16T16:00:00Z",
-     "c": 359.765
-    },
     {
      "t": "2026-12-16T16:15:00Z",
      "c": 360.41
@@ -4862,12 +4880,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T15:45:00Z",
-     "c": 388.19
+     "c": 388.15
+    },
+    {
+     "t": "2026-12-18T16:00:00Z",
+     "c": 391.64
     }
    ],
    "entree": 364.76,
    "stop": 376.6752,
-   "pl_pct": 6.4
+   "pl_pct": 7.35
   }
  },
  "decisions": [
@@ -7835,6 +7857,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "KMX n'a pris que +2,96 % depuis l'entrée de ce matin (le gap de +8 % précède l'achat) et TSLA gagne +3,3 % sans aucune consigne du comité remplie : l'incident Cybercab n'a pas de suite réglementaire dans le dossier, et ALKS (68,8 $ pour 72 $) comme CTAS sont loin de leurs seuils. MU est une chute de nuit (-2,5 % depuis l'ouverture) sur un titre non porté, et le rallye cyber/quantique (FTNT, CRWD, BB, RGTI) n'a pas de catalyseur clair, seulement des relèvements d'objectifs d'analystes."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-18T16:11:08.524292+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "KMX (position) +8,56 % sur la journée, au-dessus du seuil de ±3 % ; TSLA (position) +4,14 %, avec une news d'incident Cybercab. Candidat scanner MU -9,66 % avec news de résultats records, à voir."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "KMX (+8,56 % sur le jour, +4,18 % depuis l'ouverture) a été acheté à 14h18 UTC, après la réunion, sur l'upgrade JPM/UBS déjà connu. TSLA monte avec une collision Cybercab, sans volet réglementaire (NHTSA, permis), donc la consigne du comité n'est pas remplie. MU a fait son mouvement pendant la nuit (-2,3 % depuis l'ouverture). BB, RGTI et FTNT n'ont aucun catalyseur clair, seulement des relèvements d'objectif. Aucun seuil de consigne n'est franchi (ALKS à 68,7 $ pour 72 $, CTAS bien au-dessus de 218,3 $, HAE au-dessus de 131 $)."
    },
    "note": ""
   }
