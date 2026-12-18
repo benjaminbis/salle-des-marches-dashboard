@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-18T17:47:18.409979+00:00",
+ "genere_le": "2026-12-18T17:55:53.601824+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -40,8 +40,8 @@ window.TRADING_DATA = {
   ],
   "capital_initial": 10000,
   "models": {
-   "claude": "claude-opus-5-5",
-   "gpt": "gpt-6.2-sol"
+   "claude": "claude-fable-5-2",
+   "gpt": "gpt-6.3-astra"
   },
   "profils_disponibles": {
    "prudent": {
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10307.1,
+ "equity": 10289.71,
  "cash": 1777.95,
  "positions": [
   {
    "symbol": "CORZ",
    "qty": 86.0,
    "prix_entree": 11.91,
-   "prix_actuel": 11.9,
-   "valeur": 1023.4,
-   "pl_usd": -0.86,
-   "pl_pct": -0.08,
+   "prix_actuel": 11.885,
+   "valeur": 1022.11,
+   "pl_usd": -2.15,
+   "pl_pct": -0.21,
    "ouverte_le": "2026-12-18T17:46:15.002303+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "CTRI",
    "qty": 42.0,
    "prix_entree": 23.92,
-   "prix_actuel": 24.93,
-   "valeur": 1047.06,
-   "pl_usd": 42.42,
-   "pl_pct": 4.22,
+   "prix_actuel": 24.94,
+   "valeur": 1047.48,
+   "pl_usd": 42.84,
+   "pl_pct": 4.26,
    "ouverte_le": "2026-12-16T19:01:37.306722+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -124,10 +124,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 1.0,
    "prix_entree": 331.99,
-   "prix_actuel": 334.815,
-   "valeur": 334.815,
-   "pl_usd": 2.825,
-   "pl_pct": 0.85,
+   "prix_actuel": 334.586,
+   "valeur": 334.586,
+   "pl_usd": 2.596,
+   "pl_pct": 0.78,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -135,10 +135,10 @@ window.TRADING_DATA = {
    "symbol": "KMX",
    "qty": 19.0,
    "prix_entree": 59.18,
-   "prix_actuel": 60.55,
-   "valeur": 1150.45,
-   "pl_usd": 26.03,
-   "pl_pct": 2.31,
+   "prix_actuel": 60.14,
+   "valeur": 1142.66,
+   "pl_usd": 18.24,
+   "pl_pct": 1.62,
    "ouverte_le": "2026-12-18T14:18:08.991766+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -147,10 +147,10 @@ window.TRADING_DATA = {
    "symbol": "PEP",
    "qty": 8.0,
    "prix_entree": 140.54,
-   "prix_actuel": 140.19,
-   "valeur": 1121.52,
-   "pl_usd": -2.8,
-   "pl_pct": -0.25,
+   "prix_actuel": 139.8,
+   "valeur": 1118.4,
+   "pl_usd": -5.92,
+   "pl_pct": -0.53,
    "ouverte_le": "2026-12-18T16:32:12.262562+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -159,9 +159,9 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 5.0,
    "prix_entree": 100.3,
-   "prix_actuel": 100.2968,
-   "valeur": 501.484,
-   "pl_usd": -0.016,
+   "prix_actuel": 100.2969,
+   "valeur": 501.4845,
+   "pl_usd": -0.0155,
    "pl_pct": -0.0,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
@@ -170,10 +170,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 3.0,
    "prix_entree": 692.843333,
-   "prix_actuel": 726.21,
-   "valeur": 2178.63,
-   "pl_usd": 100.100001,
-   "pl_pct": 4.82,
+   "prix_actuel": 725.15,
+   "valeur": 2175.45,
+   "pl_usd": 96.920001,
+   "pl_pct": 4.66,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   },
@@ -181,10 +181,10 @@ window.TRADING_DATA = {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 390.61,
-   "valeur": 1171.83,
-   "pl_usd": 77.55,
-   "pl_pct": 7.09,
+   "prix_actuel": 389.83,
+   "valeur": 1169.49,
+   "pl_usd": 75.21,
+   "pl_pct": 6.87,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -784,6 +784,12 @@ window.TRADING_DATA = {
    "t": "2026-12-18T17:40:34.124849+00:00",
    "portefeuille": 10307.1,
    "benchmark": 10533.78
+  },
+  {
+   "t": "2026-12-18T17:55:53.597068+00:00",
+   "portefeuille": 10289.71,
+   "benchmark": 10517.75,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -1767,7 +1773,7 @@ window.TRADING_DATA = {
      "claude",
      "gpt"
     ],
-    "stop_price": 11.07,
+    "stop_price": 11.0856,
     "cycle_entree": "2026-12-18_1740",
     "t_entree": "2026-12-18T17:46:18.309636+00:00",
     "categorie": "momentum_news",
@@ -2025,7 +2031,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10331.87,
+   "equity": 10316.55,
    "cash": 5185.79,
    "n_positions": 6,
    "positions": [
@@ -2464,11 +2470,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-18T17:47:16.806753+00:00",
      "equity": 10331.87
+    },
+    {
+     "t": "2026-12-18T17:55:29.538972+00:00",
+     "equity": 10316.55
     }
    ]
   },
   "gpt": {
-   "equity": 10362.97,
+   "equity": 10345.2,
    "cash": 4283.11,
    "n_positions": 6,
    "positions": [
@@ -2907,11 +2917,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-18T17:47:16.806805+00:00",
      "equity": 10362.97
+    },
+    {
+     "t": "2026-12-18T17:55:29.539011+00:00",
+     "equity": 10345.2
     }
    ]
   },
   "temoin": {
-   "equity": 10343.26,
+   "equity": 10329.13,
    "cash": 5432.27,
    "n_positions": 6,
    "positions": [
@@ -3350,6 +3364,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-18T17:47:16.806833+00:00",
      "equity": 10343.26
+    },
+    {
+     "t": "2026-12-18T17:55:29.539053+00:00",
+     "equity": 10329.13
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -3568,12 +3586,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T17:45:00Z",
-     "c": 11.9
+     "c": 11.895
     }
    ],
    "entree": 11.91,
-   "stop": 11.07,
-   "pl_pct": -0.08
+   "stop": 11.0856,
+   "pl_pct": -0.21
   },
   "CTRI": {
    "points": [
@@ -3783,12 +3801,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T17:45:00Z",
-     "c": 24.94
+     "c": 24.925
     }
    ],
    "entree": 23.92,
    "stop": 24.2987,
-   "pl_pct": 4.22
+   "pl_pct": 4.26
   },
   "GLD": {
    "points": [
@@ -3998,12 +4016,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T17:45:00Z",
-     "c": 334.84
+     "c": 334.7
     }
    ],
    "entree": 331.99,
    "stop": 308.72,
-   "pl_pct": 0.85
+   "pl_pct": 0.78
   },
   "KMX": {
    "points": [
@@ -4213,12 +4231,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T17:45:00Z",
-     "c": 60.55
+     "c": 60.18
     }
    ],
    "entree": 59.18,
    "stop": 58.482,
-   "pl_pct": 2.31
+   "pl_pct": 1.62
   },
   "PEP": {
    "points": [
@@ -4428,12 +4446,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T17:45:00Z",
-     "c": 140.21
+     "c": 139.8
     }
    ],
    "entree": 140.54,
    "stop": 131.6694,
-   "pl_pct": -0.25
+   "pl_pct": -0.53
   },
   "SGOV": {
    "points": [
@@ -4579,6 +4597,10 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T17:30:00Z",
+     "c": 100.29
+    },
+    {
+     "t": "2026-12-18T17:45:00Z",
      "c": 100.29
     }
    ],
@@ -4798,12 +4820,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T17:45:00Z",
-     "c": 726.48
+     "c": 725.48
     }
    ],
    "entree": 692.843333,
    "stop": 644.37,
-   "pl_pct": 4.82
+   "pl_pct": 4.66
   },
   "TSLA": {
    "points": [
@@ -5037,12 +5059,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-18T17:45:00Z",
-     "c": 390.68
+     "c": 390.02
     }
    ],
    "entree": 364.76,
    "stop": 377.8368,
-   "pl_pct": 7.09
+   "pl_pct": 6.87
   }
  },
  "decisions": [
@@ -8611,6 +8633,15 @@ window.TRADING_DATA = {
     "raison": "Aucune consigne du comité n'est remplie : pas d'annonce officielle de suspension ou d'enquête sur le Cybercab (TSLA à 392,8 $, sous le seuil de 410 $), et KMX à 60,6 $ reste sous 65 $. Les mouvements de TSLA, KMX et PEP viennent surtout du gap d'ouverture et de news d'analystes déjà connues à la dernière réunion d'il y a 60 min. Aucun candidat du scanner (LEGN, BB, QNT, RGTI) n'a de catalyseur clair, et aucun résultat n'est imminent."
    },
    "note": ""
+  },
+  {
+   "t": "2026-12-18T17:55:52.346276+00:00",
+   "haiku": null,
+   "sonnet": {
+    "reveil": false,
+    "raison": "Le comité s'est réuni il y a 15 minutes et avait déjà ces mouvements sous les yeux (TSLA +3,7 %, KMX +6,9 %, CORZ +7,6 % sur le jour). Aucune consigne n'est remplie : pas d'enquête NHTSA sur TSLA, KMX au-dessus de son ouverture, PEP et CTRI sans news négative ni prix extrême. Parmi les candidats du scanner, RGTI et QBTS bougent fort sans catalyseur clair, et MU (-8 %) n'est pas une position du portefeuille."
+   },
+   "note": "ronde horaire"
   }
  ],
  "autopsies": [
