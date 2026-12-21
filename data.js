@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-21T18:10:50.052214+00:00",
+ "genere_le": "2026-12-21T18:25:31.112875+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10325.49,
+ "equity": 10330.67,
  "cash": 2009.13,
  "positions": [
   {
    "symbol": "ALM",
    "qty": 126.0,
    "prix_entree": 8.19,
-   "prix_actuel": 8.21,
-   "valeur": 1034.46,
-   "pl_usd": 2.52,
-   "pl_pct": 0.24,
+   "prix_actuel": 8.26,
+   "valeur": 1040.76,
+   "pl_usd": 8.82,
+   "pl_pct": 0.85,
    "ouverte_le": "2026-12-21T15:02:23.213934+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "CTRI",
    "qty": 42.0,
    "prix_entree": 23.92,
-   "prix_actuel": 25.645,
-   "valeur": 1077.09,
-   "pl_usd": 72.45,
-   "pl_pct": 7.21,
+   "prix_actuel": 25.71,
+   "valeur": 1079.82,
+   "pl_usd": 75.18,
+   "pl_pct": 7.48,
    "ouverte_le": "2026-12-16T19:01:37.306722+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -124,10 +124,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 1.0,
    "prix_entree": 331.99,
-   "prix_actuel": 331.13,
-   "valeur": 331.13,
-   "pl_usd": -0.86,
-   "pl_pct": -0.26,
+   "prix_actuel": 331.365,
+   "valeur": 331.365,
+   "pl_usd": -0.625,
+   "pl_pct": -0.19,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -135,10 +135,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 3.0,
    "prix_entree": 90.72,
-   "prix_actuel": 90.7148,
-   "valeur": 272.1444,
-   "pl_usd": -0.0156,
-   "pl_pct": -0.01,
+   "prix_actuel": 90.73,
+   "valeur": 272.19,
+   "pl_usd": 0.03,
+   "pl_pct": 0.01,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -146,10 +146,10 @@ window.TRADING_DATA = {
    "symbol": "KMX",
    "qty": 19.0,
    "prix_entree": 59.18,
-   "prix_actuel": 59.18,
-   "valeur": 1124.42,
-   "pl_usd": 0.0,
-   "pl_pct": 0.0,
+   "prix_actuel": 58.935,
+   "valeur": 1119.765,
+   "pl_usd": -4.655,
+   "pl_pct": -0.41,
    "ouverte_le": "2026-12-18T14:18:08.991766+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -158,10 +158,10 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 11.0,
    "prix_entree": 100.3,
-   "prix_actuel": 100.295,
-   "valeur": 1103.245,
-   "pl_usd": -0.055,
-   "pl_pct": -0.01,
+   "prix_actuel": 100.2974,
+   "valeur": 1103.2714,
+   "pl_usd": -0.0286,
+   "pl_pct": -0.0,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
   },
@@ -169,10 +169,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 3.0,
    "prix_entree": 692.843333,
-   "prix_actuel": 730.4,
-   "valeur": 2191.2,
-   "pl_usd": 112.670001,
-   "pl_pct": 5.42,
+   "prix_actuel": 730.65,
+   "valeur": 2191.95,
+   "pl_usd": 113.420001,
+   "pl_pct": 5.46,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   },
@@ -180,10 +180,10 @@ window.TRADING_DATA = {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 394.23,
-   "valeur": 1182.69,
-   "pl_usd": 88.41,
-   "pl_pct": 8.08,
+   "prix_actuel": 394.14,
+   "valeur": 1182.42,
+   "pl_usd": 88.14,
+   "pl_pct": 8.05,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -1008,6 +1008,12 @@ window.TRADING_DATA = {
    "t": "2026-12-21T18:10:50.041690+00:00",
    "portefeuille": 10325.49,
    "benchmark": 10594.34,
+   "note": "garde"
+  },
+  {
+   "t": "2026-12-21T18:25:31.102094+00:00",
+   "portefeuille": 10330.67,
+   "benchmark": 10597.31,
    "note": "garde"
   }
  ],
@@ -2089,7 +2095,7 @@ window.TRADING_DATA = {
      "claude",
      "gpt"
     ],
-    "stop_price": 24.824625,
+    "stop_price": 24.82945,
     "cycle_entree": "2026-12-16_1855",
     "t_entree": "2026-12-16T19:01:37.307281+00:00",
     "categorie": "cassure_volume",
@@ -2163,7 +2169,8 @@ window.TRADING_DATA = {
     "cycle_entree": "placement-20261221",
     "t_entree": "2026-12-21T18:10:49.342317+00:00",
     "categorie": "refuge",
-    "confiance": null
+    "confiance": null,
+    "consigne_garde": null
    }
   ],
   "derniers_trades": [
@@ -2478,7 +2485,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10316.77,
+   "equity": 10323.34,
    "cash": 5038.77,
    "n_positions": 6,
    "positions": [
@@ -3057,11 +3064,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-21T18:10:36.641829+00:00",
      "equity": 10316.77
+    },
+    {
+     "t": "2026-12-21T18:25:30.741514+00:00",
+     "equity": 10323.34
     }
    ]
   },
   "gpt": {
-   "equity": 10368.1,
+   "equity": 10362.34,
    "cash": 4283.11,
    "n_positions": 6,
    "positions": [
@@ -3640,11 +3651,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-21T18:10:36.641890+00:00",
      "equity": 10368.1
+    },
+    {
+     "t": "2026-12-21T18:25:30.741588+00:00",
+     "equity": 10362.34
     }
    ]
   },
   "temoin": {
-   "equity": 10269.63,
+   "equity": 10281.29,
    "cash": 5374.7,
    "n_positions": 6,
    "positions": [
@@ -4223,6 +4238,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-21T18:10:36.641928+00:00",
      "equity": 10269.63
+    },
+    {
+     "t": "2026-12-21T18:25:30.741626+00:00",
+     "equity": 10281.29
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -4289,12 +4308,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T18:00:00Z",
-     "c": 8.21
+     "c": 8.235
+    },
+    {
+     "t": "2026-12-21T18:15:00Z",
+     "c": 8.255
     }
    ],
    "entree": 8.19,
    "stop": 7.719,
-   "pl_pct": 0.24
+   "pl_pct": 0.85
   },
   "CTRI": {
    "points": [
@@ -4356,12 +4379,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T18:00:00Z",
-     "c": 25.65
+     "c": 25.66
+    },
+    {
+     "t": "2026-12-21T18:15:00Z",
+     "c": 25.7
     }
    ],
    "entree": 23.92,
-   "stop": 24.824625,
-   "pl_pct": 7.21
+   "stop": 24.82945,
+   "pl_pct": 7.48
   },
   "GLD": {
    "points": [
@@ -4427,12 +4454,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T18:00:00Z",
-     "c": 331.19
+     "c": 331.12
+    },
+    {
+     "t": "2026-12-21T18:15:00Z",
+     "c": 331.15
     }
    ],
    "entree": 331.99,
    "stop": 308.72,
-   "pl_pct": -0.26
+   "pl_pct": -0.19
   },
   "IEF": {
    "points": [
@@ -4495,11 +4526,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-21T18:00:00Z",
      "c": 90.72
+    },
+    {
+     "t": "2026-12-21T18:15:00Z",
+     "c": 90.73
     }
    ],
    "entree": 90.72,
    "stop": 84.37,
-   "pl_pct": -0.01
+   "pl_pct": 0.01
   },
   "KMX": {
    "points": [
@@ -4561,12 +4596,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T18:00:00Z",
-     "c": 59.165
+     "c": 59.19
+    },
+    {
+     "t": "2026-12-21T18:15:00Z",
+     "c": 58.93
     }
    ],
    "entree": 59.18,
    "stop": 58.482,
-   "pl_pct": 0.0
+   "pl_pct": -0.41
   },
   "SGOV": {
    "points": [
@@ -4605,7 +4644,7 @@ window.TRADING_DATA = {
    ],
    "entree": 100.3,
    "stop": 93.27,
-   "pl_pct": -0.01
+   "pl_pct": -0.0
   },
   "SPY": {
    "points": [
@@ -4667,12 +4706,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T18:00:00Z",
-     "c": 730.35
+     "c": 730.675
+    },
+    {
+     "t": "2026-12-21T18:15:00Z",
+     "c": 730.69
     }
    ],
    "entree": 692.843333,
    "stop": 644.37,
-   "pl_pct": 5.42
+   "pl_pct": 5.46
   },
   "TSLA": {
    "points": [
@@ -4734,12 +4777,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T18:00:00Z",
-     "c": 394.26
+     "c": 394.3
+    },
+    {
+     "t": "2026-12-21T18:15:00Z",
+     "c": 394.15
     }
    ],
    "entree": 364.76,
    "stop": 389.952,
-   "pl_pct": 8.08
+   "pl_pct": 8.05
   }
  },
  "decisions": [
@@ -9817,6 +9864,12 @@ window.TRADING_DATA = {
     ],
     "raison": "Le portefeuille est déjà très exposé aux actions (environ 64 % avec SPY et les titres individuels) et le marché n'est que légèrement haussier. Je mets donc l'essentiel sur SGOV, qui reste la réserve que le comité vendra en premier, avec un peu d'IEF, un petit renfort de SPY et une touche d'or pour diversifier."
    }
+  },
+  {
+   "t": "2026-12-21T18:25:30.874207+00:00",
+   "haiku": null,
+   "sonnet": null,
+   "note": "plafond de réunions d'urgence atteint pour aujourd'hui"
   }
  ],
  "autopsies": [
