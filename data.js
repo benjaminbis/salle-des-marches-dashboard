@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-20T19:47:38.827674+00:00",
+ "genere_le": "2026-12-21T06:01:50.211581+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10318.32,
+ "equity": 10415.17,
  "cash": 1818.25,
  "positions": [
   {
    "symbol": "CORZ",
    "qty": 86.0,
    "prix_entree": 11.91,
-   "prix_actuel": 11.96,
-   "valeur": 1028.56,
-   "pl_usd": 4.3,
-   "pl_pct": 0.42,
+   "prix_actuel": 12.23,
+   "valeur": 1051.78,
+   "pl_usd": 27.52,
+   "pl_pct": 2.69,
    "ouverte_le": "2026-12-18T17:46:15.002303+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -124,10 +124,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 1.0,
    "prix_entree": 331.99,
-   "prix_actuel": 333.99,
-   "valeur": 333.99,
-   "pl_usd": 2.0,
-   "pl_pct": 0.6,
+   "prix_actuel": 335.21,
+   "valeur": 335.21,
+   "pl_usd": 3.22,
+   "pl_pct": 0.97,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -135,10 +135,10 @@ window.TRADING_DATA = {
    "symbol": "KMX",
    "qty": 19.0,
    "prix_entree": 59.18,
-   "prix_actuel": 60.25,
-   "valeur": 1144.75,
-   "pl_usd": 20.33,
-   "pl_pct": 1.81,
+   "prix_actuel": 60.4134,
+   "valeur": 1147.8546,
+   "pl_usd": 23.4346,
+   "pl_pct": 2.08,
    "ouverte_le": "2026-12-18T14:18:08.991766+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -147,10 +147,10 @@ window.TRADING_DATA = {
    "symbol": "RKLB",
    "qty": 18.0,
    "prix_entree": 59.474444,
-   "prix_actuel": 59.93,
-   "valeur": 1078.74,
-   "pl_usd": 8.200008,
-   "pl_pct": 0.77,
+   "prix_actuel": 61.73,
+   "valeur": 1111.14,
+   "pl_usd": 40.600008,
+   "pl_pct": 3.79,
    "ouverte_le": "2026-12-18T20:23:11.647795+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -170,10 +170,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 3.0,
    "prix_entree": 692.843333,
-   "prix_actuel": 727.39,
-   "valeur": 2182.17,
-   "pl_usd": 103.640001,
-   "pl_pct": 4.99,
+   "prix_actuel": 729.23,
+   "valeur": 2187.69,
+   "pl_usd": 109.160001,
+   "pl_pct": 5.25,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   },
@@ -181,10 +181,10 @@ window.TRADING_DATA = {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 393.33,
-   "valeur": 1179.99,
-   "pl_usd": 85.71,
-   "pl_pct": 7.83,
+   "prix_actuel": 403.7912,
+   "valeur": 1211.3736,
+   "pl_usd": 117.0936,
+   "pl_pct": 10.7,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -895,6 +895,11 @@ window.TRADING_DATA = {
    "t": "2026-12-20T19:46:54.003839+00:00",
    "portefeuille": 10318.32,
    "benchmark": 10538.28
+  },
+  {
+   "t": "2026-12-21T06:00:53.354790+00:00",
+   "portefeuille": 10415.17,
+   "benchmark": 10538.28
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -1033,6 +1038,15 @@ window.TRADING_DATA = {
    "n_rejetes": 0,
    "n_erreurs": 0,
    "equity": 10318.32
+  },
+  {
+   "id": "2026-12-21_0600",
+   "t": "2026-12-21T06:00:53.354790+00:00",
+   "president": "claude",
+   "n_executes": 0,
+   "n_rejetes": 0,
+   "n_erreurs": 0,
+   "equity": 10415.17
   }
  ],
  "incidents": [],
@@ -1383,11 +1397,11 @@ window.TRADING_DATA = {
  "carnet_crypto": {
   "depuis": "2026-12-16",
   "tout_le_marche": {
-   "cas": 33,
+   "cas": 37,
    "mesures": 0
   },
   "hors_alpaca": {
-   "cas": 32,
+   "cas": 36,
    "mesures": 0
   },
   "chez_alpaca": {
@@ -1395,6 +1409,50 @@ window.TRADING_DATA = {
    "mesures": 0
   },
   "dernieres": [
+   {
+    "id": "frax-share",
+    "symbol": "FRAX",
+    "nom": "Frax (prev. FXS)",
+    "prix": 0.367113,
+    "variation_24h_pct": 23.8,
+    "rang": 412,
+    "chez_alpaca": false,
+    "jour": "2026-12-21",
+    "t": "2026-12-21T06:00:53.354790+00:00"
+   },
+   {
+    "id": "meta-2-2",
+    "symbol": "META",
+    "nom": "MetaDAO",
+    "prix": 2.3,
+    "variation_24h_pct": 29.1,
+    "rang": 357,
+    "chez_alpaca": false,
+    "jour": "2026-12-21",
+    "t": "2026-12-21T06:00:53.354790+00:00"
+   },
+   {
+    "id": "aelf",
+    "symbol": "ELF",
+    "nom": "aelf",
+    "prix": 0.04658056,
+    "variation_24h_pct": 30.1,
+    "rang": 440,
+    "chez_alpaca": false,
+    "jour": "2026-12-21",
+    "t": "2026-12-21T06:00:53.354790+00:00"
+   },
+   {
+    "id": "skyai",
+    "symbol": "SKYAI",
+    "nom": "SkyAI",
+    "prix": 0.094421,
+    "variation_24h_pct": 32.0,
+    "rang": 235,
+    "chez_alpaca": false,
+    "jour": "2026-12-21",
+    "t": "2026-12-21T06:00:53.354790+00:00"
+   },
    {
     "id": "useless-3",
     "symbol": "USELESS",
@@ -1570,50 +1628,6 @@ window.TRADING_DATA = {
     "chez_alpaca": false,
     "jour": "2026-12-18",
     "t": "2026-12-18T14:10:37.289517+00:00"
-   },
-   {
-    "id": "eigenlayer",
-    "symbol": "EIGEN",
-    "nom": "EigenCloud (prev. EigenLayer)",
-    "prix": 0.074525,
-    "variation_24h_pct": 20.1,
-    "rang": 270,
-    "chez_alpaca": false,
-    "jour": "2026-12-17",
-    "t": "2026-12-17T18:32:22.003388+00:00"
-   },
-   {
-    "id": "useless-3",
-    "symbol": "USELESS",
-    "nom": "Useless Coin",
-    "prix": 0.094174,
-    "variation_24h_pct": 23.5,
-    "rang": 239,
-    "chez_alpaca": false,
-    "jour": "2026-12-17",
-    "t": "2026-12-17T18:32:22.003388+00:00"
-   },
-   {
-    "id": "numeraire",
-    "symbol": "NMR",
-    "nom": "Numeraire",
-    "prix": 8.92,
-    "variation_24h_pct": 22.4,
-    "rang": 316,
-    "chez_alpaca": false,
-    "jour": "2026-12-17",
-    "t": "2026-12-17T17:33:45.324953+00:00"
-   },
-   {
-    "id": "ethena",
-    "symbol": "ENA",
-    "nom": "Ethena",
-    "prix": 0.118602,
-    "variation_24h_pct": 23.3,
-    "rang": 48,
-    "chez_alpaca": false,
-    "jour": "2026-12-17",
-    "t": "2026-12-17T17:33:45.324953+00:00"
    }
   ]
  },
@@ -1827,7 +1841,7 @@ window.TRADING_DATA = {
     "trades_gagnes": 5,
     "pl_usd_attribue": 58.06,
     "vetos_poses": 1,
-    "cycles_presides": 9,
+    "cycles_presides": 10,
     "taux_reussite_pct": 71.4
    },
    "gpt": {
@@ -3765,200 +3779,52 @@ window.TRADING_DATA = {
  },
  "graphes_positions": {
   "CORZ": {
-   "points": [
-    {
-     "t": "2026-12-18T20:00:00Z",
-     "c": 11.91
-    },
-    {
-     "t": "2026-12-18T20:15:00Z",
-     "c": 11.88
-    },
-    {
-     "t": "2026-12-18T20:30:00Z",
-     "c": 11.85
-    },
-    {
-     "t": "2026-12-18T20:45:00Z",
-     "c": 11.97
-    },
-    {
-     "t": "2026-12-18T21:00:00Z",
-     "c": 11.96
-    }
-   ],
+   "points": [],
    "entree": 11.91,
    "stop": 11.19255,
-   "pl_pct": 0.42
+   "pl_pct": 2.69
   },
   "CTRI": {
-   "points": [
-    {
-     "t": "2026-12-18T20:00:00Z",
-     "c": 25.105
-    },
-    {
-     "t": "2026-12-18T20:15:00Z",
-     "c": 25.34
-    },
-    {
-     "t": "2026-12-18T20:30:00Z",
-     "c": 25.22
-    },
-    {
-     "t": "2026-12-18T20:45:00Z",
-     "c": 25.04
-    }
-   ],
+   "points": [],
    "entree": 23.92,
    "stop": 24.4917,
    "pl_pct": 4.56
   },
   "GLD": {
-   "points": [
-    {
-     "t": "2026-12-18T20:00:00Z",
-     "c": 334.74
-    },
-    {
-     "t": "2026-12-18T20:15:00Z",
-     "c": 334.82
-    },
-    {
-     "t": "2026-12-18T20:30:00Z",
-     "c": 334.71
-    },
-    {
-     "t": "2026-12-18T20:45:00Z",
-     "c": 334.01
-    },
-    {
-     "t": "2026-12-18T21:45:00Z",
-     "c": 334.99
-    }
-   ],
+   "points": [],
    "entree": 331.99,
    "stop": 308.72,
-   "pl_pct": 0.6
+   "pl_pct": 0.97
   },
   "KMX": {
-   "points": [
-    {
-     "t": "2026-12-18T20:00:00Z",
-     "c": 60.45
-    },
-    {
-     "t": "2026-12-18T20:15:00Z",
-     "c": 60.93
-    },
-    {
-     "t": "2026-12-18T20:30:00Z",
-     "c": 60.87
-    },
-    {
-     "t": "2026-12-18T20:45:00Z",
-     "c": 60.26
-    }
-   ],
+   "points": [],
    "entree": 59.18,
    "stop": 58.482,
-   "pl_pct": 1.81
+   "pl_pct": 2.08
   },
   "RKLB": {
-   "points": [
-    {
-     "t": "2026-12-18T20:00:00Z",
-     "c": 59.69
-    },
-    {
-     "t": "2026-12-18T20:15:00Z",
-     "c": 59.73
-    },
-    {
-     "t": "2026-12-18T20:30:00Z",
-     "c": 59.87
-    },
-    {
-     "t": "2026-12-18T20:45:00Z",
-     "c": 59.94
-    }
-   ],
+   "points": [],
    "entree": 59.474444,
    "stop": 55.9674,
-   "pl_pct": 0.77
+   "pl_pct": 3.79
   },
   "SGOV": {
-   "points": [
-    {
-     "t": "2026-12-18T20:00:00Z",
-     "c": 100.285
-    },
-    {
-     "t": "2026-12-18T20:45:00Z",
-     "c": 100.29
-    },
-    {
-     "t": "2026-12-18T21:00:00Z",
-     "c": 100.29
-    }
-   ],
+   "points": [],
    "entree": 100.3,
    "stop": 93.27,
    "pl_pct": -0.01
   },
   "SPY": {
-   "points": [
-    {
-     "t": "2026-12-18T20:00:00Z",
-     "c": 726.855
-    },
-    {
-     "t": "2026-12-18T20:15:00Z",
-     "c": 726.55
-    },
-    {
-     "t": "2026-12-18T20:30:00Z",
-     "c": 726.81
-    },
-    {
-     "t": "2026-12-18T20:45:00Z",
-     "c": 727.31
-    },
-    {
-     "t": "2026-12-18T21:15:00Z",
-     "c": 727.13
-    },
-    {
-     "t": "2026-12-18T21:30:00Z",
-     "c": 727.18
-    }
-   ],
+   "points": [],
    "entree": 692.843333,
    "stop": 644.37,
-   "pl_pct": 4.99
+   "pl_pct": 5.25
   },
   "TSLA": {
-   "points": [
-    {
-     "t": "2026-12-18T20:00:00Z",
-     "c": 389.02
-    },
-    {
-     "t": "2026-12-18T20:15:00Z",
-     "c": 389.39
-    },
-    {
-     "t": "2026-12-18T20:30:00Z",
-     "c": 388.38
-    },
-    {
-     "t": "2026-12-18T20:45:00Z",
-     "c": 393.46
-    }
-   ],
+   "points": [],
    "entree": 364.76,
    "stop": 378.0672,
-   "pl_pct": 7.83
+   "pl_pct": 10.7
   }
  },
  "decisions": [
@@ -6737,6 +6603,31 @@ window.TRADING_DATA = {
      "ok": null
     }
    }
+  },
+  {
+   "id": "2026-12-21_0600",
+   "timestamp": "2026-12-21T06:00:53.354790+00:00",
+   "president": "claude",
+   "declencheur": "réunion d'urgence : ONDO/USD -15.0 % en 24 h (seuil crypto : 10 %), Bourse fermée",
+   "modeles": null,
+   "steps": {
+    "decision_commune": {
+     "resume": "Marché crypto sans direction : BTC s'effrite (-1,5% en 24 h, -3,6% en 7 j) sur fond de titres « risque quantique », sans catalyseur de prix. Les deux seuls signaux sont HYPE (tendance, +10% en 7 j, aucune cause identifiée) et ONDO (-15% en 24 h, chute propre au titre, inexpliquée, encore au plus bas). Aucune thèse ne résiste à l'avocat du diable : je ne prends aucune crypto ce cycle.",
+     "ordres": []
+    },
+    "analyse_claude": {
+     "propositions": []
+    },
+    "analyse_gpt": {
+     "propositions": []
+    },
+    "risk_manager": {
+     "rejetes": []
+    },
+    "verification": {
+     "ok": null
+    }
+   }
   }
  ],
  "societes": {
@@ -8015,6 +7906,12 @@ window.TRADING_DATA = {
    "haiku": null,
    "sonnet": null,
    "note": "réveil crypto : ONDO/USD -10.6 % en 24 h"
+  },
+  {
+   "t": "2026-12-21T06:00:52.932662+00:00",
+   "haiku": null,
+   "sonnet": null,
+   "note": "réveil crypto : ONDO/USD -15.0 % en 24 h"
   }
  ],
  "autopsies": [
@@ -9994,8 +9891,8 @@ window.TRADING_DATA = {
   }
  },
  "dernier_cycle": {
-  "id": "2026-12-20_1946",
-  "timestamp": "2026-12-20T19:46:54.003839+00:00",
+  "id": "2026-12-21_0600",
+  "timestamp": "2026-12-21T06:00:53.354790+00:00",
   "president": "claude",
   "risk_level": "equilibre",
   "style": "swing",
@@ -10005,103 +9902,133 @@ window.TRADING_DATA = {
     "fiches": {
      "HYPE/USD": {
       "nom": "Hype",
-      "prix": 66.94030000000001,
-      "ecart_cotation_pct": 0.45,
-      "variation_24h_pct": 1.54,
-      "variation_7j_pct": 8.88,
-      "depuis_le_plus_haut_24h_pct": -0.19,
+      "prix": 67.13194999999999,
+      "ecart_cotation_pct": 0.5,
+      "variation_24h_pct": 1.85,
+      "variation_7j_pct": 10.01,
+      "depuis_le_plus_haut_24h_pct": -0.42,
       "pourquoi_ici": [
        "tendance"
       ],
-      "rang_tendance": 7,
+      "rang_tendance": 5,
       "avis_sonnet": {
        "note": 3,
        "type": "hype",
-       "resume": "En tendance (rang 7), en hausse sur 24 h (+1,54 %) et 7 j (+8,88 %), à 0,19 % de son plus haut 24 h."
+       "resume": "Tendance rang 5, +1,85% en 24h et +10% en 7j, proche de son plus haut 24h (-0,42%). Aucun titre de presse ne la cite."
       }
      },
-     "ETH/USD": {
-      "nom": "Ethereum",
-      "prix": 1551.93,
-      "ecart_cotation_pct": 0.03,
-      "variation_24h_pct": 0.52,
-      "variation_7j_pct": 5.11,
-      "depuis_le_plus_haut_24h_pct": -0.72,
+     "ONDO/USD": {
+      "nom": "Ondo",
+      "prix": 0.18562499999999998,
+      "ecart_cotation_pct": 0.5,
+      "variation_24h_pct": -15.01,
+      "variation_7j_pct": -14.21,
+      "depuis_le_plus_haut_24h_pct": -16.58,
+      "pourquoi_ici": [
+       "forte_baisse",
+       "tendance"
+      ],
+      "rang_tendance": 15,
+      "avis_sonnet": {
+       "note": 1,
+       "type": "rebond",
+       "resume": "-15% en 24h et -14% en 7j alors que BTC ne perd que 1,5%. Aucun titre ne la cite : cause inconnue. Elle chute encore (-16,6% sous son plus haut 24h)."
+      }
+     },
+     "BTC/USD": {
+      "nom": "Bitcoin",
+      "prix": 45724.129,
+      "ecart_cotation_pct": 0.02,
+      "variation_24h_pct": -1.54,
+      "variation_7j_pct": -3.6,
+      "depuis_le_plus_haut_24h_pct": -2.8,
       "pourquoi_ici": [
        "tendance"
       ],
-      "rang_tendance": 11,
+      "rang_tendance": 3,
       "titres_qui_la_citent": [
-       "Ethereum wallets should be quantum-safe without moving funds in 2027",
-       "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-       "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-       "Crypto firms make case for flexibility in Ethereum’s quantum upgrade"
-      ],
-      "avis_sonnet": {
-       "note": 2,
-       "type": "hausse",
-       "resume": "Tendance rang 11, +5,11 % sur 7 j ; la presse évoque un rallye qui liquide des positions short et la mise à niveau quantique."
-      }
-     },
-     "ARB/USD": {
-      "nom": "Arbitrum",
-      "prix": 0.11149999999999999,
-      "ecart_cotation_pct": 0.36,
-      "variation_24h_pct": 3.49,
-      "variation_7j_pct": 13.05,
-      "depuis_le_plus_haut_24h_pct": -4.46,
-      "pourquoi_ici": [
-       "hausse"
+       "Bitcoin's quantum-exposed supply falls by 1.56 million BTC in a month",
+       "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+       "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+       "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything"
       ],
       "avis_sonnet": {
        "note": 1,
-       "type": "hausse",
-       "resume": "+3,49 % sur 24 h et +13,05 % sur 7 j, mouvement propre, mais cause inconnue."
+       "type": "rien",
+       "resume": "Tendance rang 3 mais mouvement faible (-1,5% en 24h, -3,6% en 7j). Les titres portent sur le risque quantique, sans cause de prix précise."
       }
      },
-     "PEPE/USD": {
-      "nom": "Pepe",
-      "prix": 4.075e-06,
-      "ecart_cotation_pct": 0.25,
-      "variation_24h_pct": -1.57,
-      "variation_7j_pct": 11.8,
-      "depuis_le_plus_haut_24h_pct": -2.28,
-      "pourquoi_ici": [
-       "tendance"
-      ],
-      "rang_tendance": 13,
-      "avis_sonnet": {
-       "note": 1,
-       "type": "hausse",
-       "resume": "+11,8 % sur 7 j, léger repli de 1,57 % sur 24 h, tendance rang 13 ; cause inconnue."
-      }
-     },
-     "DOGE/USD": {
-      "nom": "Dogecoin",
-      "prix": 0.0496723,
-      "ecart_cotation_pct": 0.33,
-      "variation_24h_pct": 0.15,
-      "variation_7j_pct": 3.4,
-      "depuis_le_plus_haut_24h_pct": -2.12,
+     "AAVE/USD": {
+      "nom": "Aave",
+      "prix": 94.1734,
+      "ecart_cotation_pct": 0.2,
+      "variation_24h_pct": -1.18,
+      "variation_7j_pct": 3.86,
+      "depuis_le_plus_haut_24h_pct": -2.81,
       "pourquoi_ici": [
        "tendance"
       ],
       "rang_tendance": 4,
+      "titres_qui_la_citent": [
+       "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum"
+      ],
       "avis_sonnet": {
        "note": 1,
-       "type": "hausse",
-       "resume": "Tendance rang 4, +3,4 % sur 7 j, 24 h quasi stable ; cause inconnue."
+       "type": "rien",
+       "resume": "Prix quasi stable (-1,2% en 24h, +3,9% en 7j). Le titre parle d'une contribution de 53 M$ de la trésorerie pour éponger la dette Kelp, à l'étude."
+      }
+     },
+     "SOL/USD": {
+      "nom": "Solana",
+      "prix": 59.2083,
+      "ecart_cotation_pct": 0.07,
+      "variation_24h_pct": -0.13,
+      "variation_7j_pct": 2.27,
+      "depuis_le_plus_haut_24h_pct": -3.37,
+      "pourquoi_ici": [
+       "tendance"
+      ],
+      "rang_tendance": 11,
+      "avis_sonnet": {
+       "note": 1,
+       "type": "rien",
+       "resume": "Tendance rang 11 mais prix quasi inchangé (-0,13% en 24h, +2,3% en 7j). Aucun titre ne la cite : cause inconnue."
       }
      }
     },
     "achetables": [
      "HYPE/USD",
-     "ETH/USD",
-     "ARB/USD",
-     "PEPE/USD",
-     "DOGE/USD"
+     "ONDO/USD",
+     "BTC/USD",
+     "AAVE/USD",
+     "SOL/USD"
     ],
     "news": [
+     {
+      "titre": "Bitcoin's quantum-exposed supply falls by 1.56 million BTC in a month",
+      "source": "CoinDesk",
+      "date": "2026-12-21T05:16:41+00:00"
+     },
+     {
+      "titre": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "source": "Cointelegraph",
+      "date": "2026-12-21T03:52:03+00:00"
+     },
+     {
+      "titre": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "source": "Cointelegraph",
+      "date": "2026-12-21T01:32:03+00:00"
+     },
+     {
+      "titre": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "source": "CoinDesk",
+      "date": "2026-12-21T00:22:02+00:00"
+     },
+     {
+      "titre": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "source": "CoinDesk",
+      "date": "2026-12-20T22:21:27+00:00"
+     },
      {
       "titre": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
       "source": "Cointelegraph",
@@ -10136,31 +10063,6 @@ window.TRADING_DATA = {
       "titre": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
       "source": "CoinDesk",
       "date": "2026-12-19T15:00:00+00:00"
-     },
-     {
-      "titre": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "source": "CoinDesk",
-      "date": "2026-12-19T13:00:00+00:00"
-     },
-     {
-      "titre": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "source": "CoinDesk",
-      "date": "2026-12-19T12:39:00+00:00"
-     },
-     {
-      "titre": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-      "source": "CoinDesk",
-      "date": "2026-12-18T23:42:28+00:00"
-     },
-     {
-      "titre": "Binance restricts KuCoin transactions following EU sanctions",
-      "source": "Cointelegraph",
-      "date": "2026-12-18T22:05:48+00:00"
-     },
-     {
-      "titre": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "source": "Cointelegraph",
-      "date": "2026-12-18T21:31:21+00:00"
      }
     ],
     "presélection": {
@@ -10168,75 +10070,59 @@ window.TRADING_DATA = {
       "forte_baisse",
       "tendance"
      ],
-     "ARB/USD": [
-      "hausse"
-     ],
-     "PEPE/USD": [
-      "tendance"
-     ],
      "HYPE/USD": [
       "tendance"
      ],
-     "ETH/USD": [
-      "tendance"
-     ],
-     "DOGE/USD": [
-      "tendance"
-     ],
      "BTC/USD": [
+      "tendance"
+     ],
+     "AAVE/USD": [
+      "tendance"
+     ],
+     "SOL/USD": [
       "tendance"
      ]
     },
     "tri_sonnet": {
      "ONDO/USD": {
-      "note": 0,
-      "type": "rien",
-      "resume": "Baisse de 10,56 % propre à ONDO (le reste du marché est stable), en tendance seulement parce qu'elle chute ; cause inconnue."
-     },
-     "ARB/USD": {
       "note": 1,
-      "type": "hausse",
-      "resume": "+3,49 % sur 24 h et +13,05 % sur 7 j, mouvement propre, mais cause inconnue."
-     },
-     "PEPE/USD": {
-      "note": 1,
-      "type": "hausse",
-      "resume": "+11,8 % sur 7 j, léger repli de 1,57 % sur 24 h, tendance rang 13 ; cause inconnue."
+      "type": "rebond",
+      "resume": "-15% en 24h et -14% en 7j alors que BTC ne perd que 1,5%. Aucun titre ne la cite : cause inconnue. Elle chute encore (-16,6% sous son plus haut 24h)."
      },
      "HYPE/USD": {
       "note": 3,
       "type": "hype",
-      "resume": "En tendance (rang 7), en hausse sur 24 h (+1,54 %) et 7 j (+8,88 %), à 0,19 % de son plus haut 24 h."
-     },
-     "ETH/USD": {
-      "note": 2,
-      "type": "hausse",
-      "resume": "Tendance rang 11, +5,11 % sur 7 j ; la presse évoque un rallye qui liquide des positions short et la mise à niveau quantique."
-     },
-     "DOGE/USD": {
-      "note": 1,
-      "type": "hausse",
-      "resume": "Tendance rang 4, +3,4 % sur 7 j, 24 h quasi stable ; cause inconnue."
+      "resume": "Tendance rang 5, +1,85% en 24h et +10% en 7j, proche de son plus haut 24h (-0,42%). Aucun titre de presse ne la cite."
      },
      "BTC/USD": {
       "note": 1,
       "type": "rien",
-      "resume": "Rang 1 en tendance, mais +0,05 % sur 24 h et -2,28 % sur 7 j ; titres contradictoires, pas de nouvelle propre."
+      "resume": "Tendance rang 3 mais mouvement faible (-1,5% en 24h, -3,6% en 7j). Les titres portent sur le risque quantique, sans cause de prix précise."
+     },
+     "AAVE/USD": {
+      "note": 1,
+      "type": "rien",
+      "resume": "Prix quasi stable (-1,2% en 24h, +3,9% en 7j). Le titre parle d'une contribution de 53 M$ de la trésorerie pour éponger la dette Kelp, à l'étude."
+     },
+     "SOL/USD": {
+      "note": 1,
+      "type": "rien",
+      "resume": "Tendance rang 11 mais prix quasi inchangé (-0,13% en 24h, +2,3% en 7j). Aucun titre ne la cite : cause inconnue."
      }
     }
    },
    "recherche": {
-    "resume": "Réunion crypto hors séance. Achetables : HYPE/USD, ETH/USD, ARB/USD, PEPE/USD, DOGE/USD.",
+    "resume": "Réunion crypto hors séance. Achetables : HYPE/USD, ONDO/USD, BTC/USD, AAVE/USD, SOL/USD.",
     "snapshots": {},
     "news": []
    },
    "analyse_claude": {
-    "these": "Le marché crypto digère le rallye du 19/12 (short squeeze, BTC +6 %) : les cinq candidates sont en hausse de 3 à 13 % sur 7 jours mais quasi plates sur 24 h. Aucune n'a perdu 10 % en un jour (pas de rebond statistique) et aucune n'a de catalyseur propre identifié dans les news (pas de hype vérifiable). Acheter maintenant reviendrait à poursuivre un squeeze déjà consommé, à porter sans surveillance hors séance : je ne fais rien.",
+    "these": "Marché crypto sans direction : BTC s'effrite (-1,5% en 24 h, -3,6% en 7 j) sur fond de titres « risque quantique », sans catalyseur de prix. Les deux seuls signaux sont HYPE (tendance, +10% en 7 j, aucune cause identifiée) et ONDO (-15% en 24 h, chute propre au titre, inexpliquée, encore au plus bas). Aucune thèse ne résiste à l'avocat du diable : je ne prends aucune crypto ce cycle.",
     "propositions": [],
     "previsions": {}
    },
    "decision_commune": {
-    "resume": "Le marché crypto digère le rallye du 19/12 (short squeeze, BTC +6 %) : les cinq candidates sont en hausse de 3 à 13 % sur 7 jours mais quasi plates sur 24 h. Aucune n'a perdu 10 % en un jour (pas de rebond statistique) et aucune n'a de catalyseur propre identifié dans les news (pas de hype vérifiable). Acheter maintenant reviendrait à poursuivre un squeeze déjà consommé, à porter sans surveillance hors séance : je ne fais rien.",
+    "resume": "Marché crypto sans direction : BTC s'effrite (-1,5% en 24 h, -3,6% en 7 j) sur fond de titres « risque quantique », sans catalyseur de prix. Les deux seuls signaux sont HYPE (tendance, +10% en 7 j, aucune cause identifiée) et ONDO (-15% en 24 h, chute propre au titre, inexpliquée, encore au plus bas). Aucune thèse ne résiste à l'avocat du diable : je ne prends aucune crypto ce cycle.",
     "ordres": []
    },
    "risk_manager": {
@@ -10247,18 +10133,18 @@ window.TRADING_DATA = {
    },
    "execution": []
   },
-  "declencheur": "réunion d'urgence : ONDO/USD -10.6 % en 24 h (seuil crypto : 10 %), Bourse fermée",
+  "declencheur": "réunion d'urgence : ONDO/USD -15.0 % en 24 h (seuil crypto : 10 %), Bourse fermée",
   "hors_seance": true,
   "univers": [
    "HYPE/USD",
-   "ETH/USD",
-   "ARB/USD",
-   "PEPE/USD",
-   "DOGE/USD"
+   "ONDO/USD",
+   "BTC/USD",
+   "AAVE/USD",
+   "SOL/USD"
   ],
   "compte": {
    "cash": 1818.25,
-   "equity": 10318.32
+   "equity": 10414.53
   },
   "decideur": "Fable seul (hors séance) : pas de débat ni de risk manager IA, garde-fous du code"
  }
