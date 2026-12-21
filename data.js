@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-21T14:18:10.380797+00:00",
+ "genere_le": "2026-12-21T14:40:46.425558+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10390.63,
+ "equity": 10413.84,
  "cash": 1818.25,
  "positions": [
   {
    "symbol": "CORZ",
    "qty": 86.0,
    "prix_entree": 11.91,
-   "prix_actuel": 12.0,
-   "valeur": 1032.0,
-   "pl_usd": 7.74,
-   "pl_pct": 0.76,
+   "prix_actuel": 11.94,
+   "valeur": 1026.84,
+   "pl_usd": 2.58,
+   "pl_pct": 0.25,
    "ouverte_le": "2026-12-18T17:46:15.002303+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "CTRI",
    "qty": 42.0,
    "prix_entree": 23.92,
-   "prix_actuel": 25.01,
-   "valeur": 1050.42,
-   "pl_usd": 45.78,
-   "pl_pct": 4.56,
+   "prix_actuel": 25.2768,
+   "valeur": 1061.6256,
+   "pl_usd": 56.9856,
+   "pl_pct": 5.67,
    "ouverte_le": "2026-12-16T19:01:37.306722+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -124,10 +124,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 1.0,
    "prix_entree": 331.99,
-   "prix_actuel": 331.7,
-   "valeur": 331.7,
-   "pl_usd": -0.29,
-   "pl_pct": -0.09,
+   "prix_actuel": 332.46,
+   "valeur": 332.46,
+   "pl_usd": 0.47,
+   "pl_pct": 0.14,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -135,10 +135,10 @@ window.TRADING_DATA = {
    "symbol": "KMX",
    "qty": 19.0,
    "prix_entree": 59.18,
-   "prix_actuel": 60.19,
-   "valeur": 1143.61,
-   "pl_usd": 19.19,
-   "pl_pct": 1.71,
+   "prix_actuel": 60.73,
+   "valeur": 1153.87,
+   "pl_usd": 29.45,
+   "pl_pct": 2.62,
    "ouverte_le": "2026-12-18T14:18:08.991766+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -147,10 +147,10 @@ window.TRADING_DATA = {
    "symbol": "RKLB",
    "qty": 18.0,
    "prix_entree": 59.474444,
-   "prix_actuel": 62.2912,
-   "valeur": 1121.2416,
-   "pl_usd": 50.701608,
-   "pl_pct": 4.74,
+   "prix_actuel": 62.525,
+   "valeur": 1125.45,
+   "pl_usd": 54.910008,
+   "pl_pct": 5.13,
    "ouverte_le": "2026-12-18T20:23:11.647795+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -159,10 +159,10 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 5.0,
    "prix_entree": 100.3,
-   "prix_actuel": 100.2978,
-   "valeur": 501.489,
-   "pl_usd": -0.011,
-   "pl_pct": -0.0,
+   "prix_actuel": 100.29,
+   "valeur": 501.45,
+   "pl_usd": -0.05,
+   "pl_pct": -0.01,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
   },
@@ -170,10 +170,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 3.0,
    "prix_entree": 692.843333,
-   "prix_actuel": 731.2,
-   "valeur": 2193.6,
-   "pl_usd": 115.070001,
-   "pl_pct": 5.54,
+   "prix_actuel": 731.07,
+   "valeur": 2193.21,
+   "pl_usd": 114.680001,
+   "pl_pct": 5.52,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   },
@@ -181,10 +181,10 @@ window.TRADING_DATA = {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 399.4388,
-   "valeur": 1198.3164,
-   "pl_usd": 104.0364,
-   "pl_pct": 9.51,
+   "prix_actuel": 400.365,
+   "valeur": 1201.095,
+   "pl_usd": 106.815,
+   "pl_pct": 9.76,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -905,6 +905,12 @@ window.TRADING_DATA = {
    "t": "2026-12-21T14:10:34.144630+00:00",
    "portefeuille": 10390.63,
    "benchmark": 10547.71
+  },
+  {
+   "t": "2026-12-21T14:40:46.415535+00:00",
+   "portefeuille": 10413.84,
+   "benchmark": 10604.13,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -1877,7 +1883,7 @@ window.TRADING_DATA = {
      "claude",
      "gpt"
     ],
-    "stop_price": 378.0672,
+    "stop_price": 389.952,
     "cycle_entree": "2026-12-16_1421",
     "t_entree": "2026-12-16T14:23:22.164975+00:00",
     "categorie": "momentum_news",
@@ -1964,7 +1970,7 @@ window.TRADING_DATA = {
      "claude",
      "gpt"
     ],
-    "stop_price": 11.19255,
+    "stop_price": 11.2344,
     "cycle_entree": "2026-12-18_1740",
     "t_entree": "2026-12-18T17:46:18.309636+00:00",
     "categorie": "momentum_news",
@@ -2000,7 +2006,7 @@ window.TRADING_DATA = {
      "claude",
      "gpt"
     ],
-    "stop_price": 55.9674,
+    "stop_price": 60.608007,
     "cycle_entree": "2026-12-18_2017",
     "t_entree": "2026-12-18T20:23:11.648279+00:00",
     "categorie": "momentum_news",
@@ -2269,7 +2275,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10367.1,
+   "equity": 10408.84,
    "cash": 5162.1,
    "n_positions": 6,
    "positions": [
@@ -2776,11 +2782,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-21T14:18:09.995939+00:00",
      "equity": 10367.1
+    },
+    {
+     "t": "2026-12-21T14:40:35.847195+00:00",
+     "equity": 10408.84
     }
    ]
   },
   "gpt": {
-   "equity": 10446.55,
+   "equity": 10446.31,
    "cash": 4283.11,
    "n_positions": 6,
    "positions": [
@@ -3287,11 +3297,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-21T14:18:09.996001+00:00",
      "equity": 10446.55
+    },
+    {
+     "t": "2026-12-21T14:40:35.847257+00:00",
+     "equity": 10446.31
     }
    ]
   },
   "temoin": {
-   "equity": 10371.78,
+   "equity": 10383.62,
    "cash": 5432.27,
    "n_positions": 6,
    "positions": [
@@ -3798,6 +3812,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-21T14:18:09.996034+00:00",
      "equity": 10371.78
+    },
+    {
+     "t": "2026-12-21T14:40:35.847294+00:00",
+     "equity": 10383.62
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -3805,33 +3823,52 @@ window.TRADING_DATA = {
  },
  "graphes_positions": {
   "CORZ": {
-   "points": [],
+   "points": [
+    {
+     "t": "2026-12-21T14:30:00Z",
+     "c": 11.85
+    }
+   ],
    "entree": 11.91,
-   "stop": 11.19255,
-   "pl_pct": 0.76
+   "stop": 11.2344,
+   "pl_pct": 0.25
   },
   "CTRI": {
-   "points": [],
+   "points": [
+    {
+     "t": "2026-12-21T14:30:00Z",
+     "c": 25.145
+    }
+   ],
    "entree": 23.92,
    "stop": 24.4917,
-   "pl_pct": 4.56
+   "pl_pct": 5.67
   },
   "GLD": {
    "points": [
     {
      "t": "2026-12-21T13:45:00Z",
      "c": 332.26
+    },
+    {
+     "t": "2026-12-21T14:30:00Z",
+     "c": 332.47
     }
    ],
    "entree": 331.99,
    "stop": 308.72,
-   "pl_pct": -0.09
+   "pl_pct": 0.14
   },
   "KMX": {
-   "points": [],
+   "points": [
+    {
+     "t": "2026-12-21T14:30:00Z",
+     "c": 60.73
+    }
+   ],
    "entree": 59.18,
    "stop": 58.482,
-   "pl_pct": 1.71
+   "pl_pct": 2.62
   },
   "RKLB": {
    "points": [
@@ -3842,34 +3879,52 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-21T14:00:00Z",
      "c": 62.31
+    },
+    {
+     "t": "2026-12-21T14:30:00Z",
+     "c": 62.5
     }
    ],
    "entree": 59.474444,
-   "stop": 55.9674,
-   "pl_pct": 4.74
+   "stop": 60.608007,
+   "pl_pct": 5.13
   },
   "SGOV": {
    "points": [
     {
      "t": "2026-12-21T14:15:00Z",
      "c": 100.3
+    },
+    {
+     "t": "2026-12-21T14:30:00Z",
+     "c": 100.295
     }
    ],
    "entree": 100.3,
    "stop": 93.27,
-   "pl_pct": -0.0
+   "pl_pct": -0.01
   },
   "SPY": {
-   "points": [],
+   "points": [
+    {
+     "t": "2026-12-21T14:30:00Z",
+     "c": 730.5
+    }
+   ],
    "entree": 692.843333,
    "stop": 644.37,
-   "pl_pct": 5.54
+   "pl_pct": 5.52
   },
   "TSLA": {
-   "points": [],
+   "points": [
+    {
+     "t": "2026-12-21T14:30:00Z",
+     "c": 399.76
+    }
+   ],
    "entree": 364.76,
-   "stop": 378.0672,
-   "pl_pct": 9.51
+   "stop": 389.952,
+   "pl_pct": 9.76
   }
  },
  "decisions": [
@@ -8197,6 +8252,15 @@ window.TRADING_DATA = {
    "haiku": null,
    "sonnet": null,
    "note": "réveil crypto : ONDO/USD -15.0 % en 24 h"
+  },
+  {
+   "t": "2026-12-21T14:40:45.877866+00:00",
+   "haiku": null,
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position n'a atteint un seuil de réveil. TSLA est à +9,72 % depuis l'entrée, sous le seuil de 10 % fixé par le comité, et aucune enquête sur le Cybercab n'apparaît dans les news. Le comité a siégé il y a 30 minutes. Les gros mouvements du scanner (CARS +33 % sur le rachat, XE +13 %, ASTS +21 %) se sont faits avant l'ouverture : depuis l'ouverture ils font +0,4 %, +1,7 % et +5,3 %, sous le seuil de 8 %, donc le gain n'est plus accessible."
+   },
+   "note": "ronde horaire"
   }
  ],
  "autopsies": [
