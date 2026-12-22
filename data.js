@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-21T20:55:31.530293+00:00",
+ "genere_le": "2026-12-22T05:09:41.653390+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10322.3,
+ "equity": 10309.38,
  "cash": 2009.13,
  "positions": [
   {
    "symbol": "ALM",
    "qty": 126.0,
    "prix_entree": 8.19,
-   "prix_actuel": 8.29,
-   "valeur": 1044.54,
-   "pl_usd": 12.6,
-   "pl_pct": 1.22,
+   "prix_actuel": 8.3,
+   "valeur": 1045.8,
+   "pl_usd": 13.86,
+   "pl_pct": 1.34,
    "ouverte_le": "2026-12-21T15:02:23.213934+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "CTRI",
    "qty": 42.0,
    "prix_entree": 23.92,
-   "prix_actuel": 25.42,
-   "valeur": 1067.64,
-   "pl_usd": 63.0,
-   "pl_pct": 6.27,
+   "prix_actuel": 25.4,
+   "valeur": 1066.8,
+   "pl_usd": 62.16,
+   "pl_pct": 6.19,
    "ouverte_le": "2026-12-16T19:01:37.306722+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -124,10 +124,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 1.0,
    "prix_entree": 331.99,
-   "prix_actuel": 331.295,
-   "valeur": 331.295,
-   "pl_usd": -0.695,
-   "pl_pct": -0.21,
+   "prix_actuel": 329.4,
+   "valeur": 329.4,
+   "pl_usd": -2.59,
+   "pl_pct": -0.78,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -135,10 +135,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 3.0,
    "prix_entree": 90.72,
-   "prix_actuel": 90.705,
-   "valeur": 272.115,
-   "pl_usd": -0.045,
-   "pl_pct": -0.02,
+   "prix_actuel": 90.77,
+   "valeur": 272.31,
+   "pl_usd": 0.15,
+   "pl_pct": 0.06,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -146,10 +146,10 @@ window.TRADING_DATA = {
    "symbol": "KMX",
    "qty": 19.0,
    "prix_entree": 59.18,
-   "prix_actuel": 59.055,
-   "valeur": 1122.045,
-   "pl_usd": -2.375,
-   "pl_pct": -0.21,
+   "prix_actuel": 59.0,
+   "valeur": 1121.0,
+   "pl_usd": -3.42,
+   "pl_pct": -0.3,
    "ouverte_le": "2026-12-18T14:18:08.991766+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -158,10 +158,10 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 11.0,
    "prix_entree": 100.3,
-   "prix_actuel": 100.2966,
-   "valeur": 1103.2626,
-   "pl_usd": -0.0374,
-   "pl_pct": -0.0,
+   "prix_actuel": 100.31,
+   "valeur": 1103.41,
+   "pl_usd": 0.11,
+   "pl_pct": 0.01,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
   },
@@ -169,10 +169,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 3.0,
    "prix_entree": 692.843333,
-   "prix_actuel": 731.9,
-   "valeur": 2195.7,
-   "pl_usd": 117.170001,
-   "pl_pct": 5.64,
+   "prix_actuel": 731.08,
+   "valeur": 2193.24,
+   "pl_usd": 114.710001,
+   "pl_pct": 5.52,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   },
@@ -180,10 +180,10 @@ window.TRADING_DATA = {
    "symbol": "TSLA",
    "qty": 3.0,
    "prix_entree": 364.76,
-   "prix_actuel": 392.16,
-   "valeur": 1176.48,
-   "pl_usd": 82.2,
-   "pl_pct": 7.51,
+   "prix_actuel": 389.43,
+   "valeur": 1168.29,
+   "pl_usd": 74.01,
+   "pl_pct": 6.76,
    "ouverte_le": "2026-12-16T14:23:22.164975+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -1080,6 +1080,11 @@ window.TRADING_DATA = {
    "portefeuille": 10322.3,
    "benchmark": 10616.17,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-22T05:09:07.863832+00:00",
+   "portefeuille": 10309.38,
+   "benchmark": 10616.17
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -1272,6 +1277,15 @@ window.TRADING_DATA = {
    "n_rejetes": 2,
    "n_erreurs": 4,
    "equity": 10330.81
+  },
+  {
+   "id": "2026-12-22_0509",
+   "t": "2026-12-22T05:09:07.863832+00:00",
+   "president": "claude",
+   "n_executes": 0,
+   "n_rejetes": 0,
+   "n_erreurs": 0,
+   "equity": 10309.38
   }
  ],
  "incidents": [
@@ -1508,163 +1522,163 @@ window.TRADING_DATA = {
  ],
  "statistiques": {
   "vu, jamais proposé": {
-   "cas": 88,
-   "jours": 2,
+   "cas": 136,
+   "jours": 3,
    "niveau_de_preuve": "exploratoire",
-   "gain_moyen_moins_marche_J+1_pct": -0.31,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": -0.35,
+   "gain_moyen_moins_marche_J+3_pct": -0.03,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "déjà monté de 8 % ou plus quand on l'a vu": {
-   "cas": 19,
-   "jours": 2,
+   "cas": 27,
+   "jours": 3,
    "niveau_de_preuve": "exploratoire",
-   "gain_moyen_moins_marche_J+1_pct": -0.91,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": -0.67,
+   "gain_moyen_moins_marche_J+3_pct": -0.56,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "déjà monté de 8 % ou plus quand on l'a vu, sans news de moins de 24 h": {
-   "cas": 12,
-   "jours": 2,
+   "cas": 19,
+   "jours": 3,
    "niveau_de_preuve": "exploratoire",
-   "gain_moyen_moins_marche_J+1_pct": 0.47,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": 0.12,
+   "gain_moyen_moins_marche_J+3_pct": -1.11,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "déjà monté de 3 à 8 % quand on l'a vu": {
-   "cas": 37,
-   "jours": 2,
+   "cas": 55,
+   "jours": 3,
    "niveau_de_preuve": "exploratoire",
-   "gain_moyen_moins_marche_J+1_pct": 0.23,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": -0.06,
+   "gain_moyen_moins_marche_J+3_pct": -0.17,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "déjà monté de 3 à 8 % quand on l'a vu, avec news de moins de 24 h": {
-   "cas": 20,
-   "jours": 2,
+   "cas": 25,
+   "jours": 3,
    "niveau_de_preuve": "exploratoire",
-   "gain_moyen_moins_marche_J+1_pct": 1.5,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": 0.67,
+   "gain_moyen_moins_marche_J+3_pct": 0.38,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "déjà monté de 3 à 8 % quand on l'a vu, sans news de moins de 24 h": {
-   "cas": 17,
-   "jours": 2,
+   "cas": 30,
+   "jours": 3,
    "niveau_de_preuve": "exploratoire",
-   "gain_moyen_moins_marche_J+1_pct": -1.27,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": -0.67,
+   "gain_moyen_moins_marche_J+3_pct": -0.88,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "calme quand on l'a vu": {
-   "cas": 38,
-   "jours": 2,
+   "cas": 65,
+   "jours": 3,
    "niveau_de_preuve": "exploratoire",
-   "gain_moyen_moins_marche_J+1_pct": -0.61,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": -0.81,
+   "gain_moyen_moins_marche_J+3_pct": 0.44,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "calme quand on l'a vu, sans news de moins de 24 h": {
-   "cas": 15,
-   "jours": 2,
+   "cas": 28,
+   "jours": 3,
    "niveau_de_preuve": "exploratoire",
-   "gain_moyen_moins_marche_J+1_pct": -0.88,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": -0.27,
+   "gain_moyen_moins_marche_J+3_pct": 0.15,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "proposé puis refusé": {
-   "cas": 5,
-   "jours": 2,
+   "cas": 7,
+   "jours": 3,
    "niveau_de_preuve": "exploratoire",
-   "gain_moyen_moins_marche_J+1_pct": 0.64,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": -1.75,
+   "gain_moyen_moins_marche_J+3_pct": 2.1,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "acheté": {
-   "cas": 3,
-   "jours": 2,
-   "niveau_de_preuve": "anecdotique",
-   "gain_moyen_moins_marche_J+1_pct": -2.07,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "cas": 7,
+   "jours": 3,
+   "niveau_de_preuve": "exploratoire",
+   "gain_moyen_moins_marche_J+1_pct": -2.16,
+   "gain_moyen_moins_marche_J+3_pct": -0.78,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "calme quand on l'a vu, avec news de moins de 24 h": {
-   "cas": 23,
-   "jours": 2,
+   "cas": 37,
+   "jours": 3,
    "niveau_de_preuve": "exploratoire",
-   "gain_moyen_moins_marche_J+1_pct": -0.43,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": -1.22,
+   "gain_moyen_moins_marche_J+3_pct": 0.64,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "déjà monté de 8 % ou plus quand on l'a vu, avec news de moins de 24 h": {
-   "cas": 7,
-   "jours": 2,
+   "cas": 8,
+   "jours": 3,
    "niveau_de_preuve": "exploratoire",
-   "gain_moyen_moins_marche_J+1_pct": -3.3,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": -2.54,
+   "gain_moyen_moins_marche_J+3_pct": 2.22,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "déjà baissé de 3 % ou plus quand on l'a vu": {
-   "cas": 2,
-   "jours": 1,
+   "cas": 3,
+   "jours": 2,
    "niveau_de_preuve": "anecdotique",
-   "gain_moyen_moins_marche_J+1_pct": 0.86,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": 0.0,
+   "gain_moyen_moins_marche_J+3_pct": 1.75,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "déjà baissé de 3 % ou plus quand on l'a vu, avec news de moins de 24 h": {
-   "cas": 2,
-   "jours": 1,
+   "cas": 3,
+   "jours": 2,
    "niveau_de_preuve": "anecdotique",
-   "gain_moyen_moins_marche_J+1_pct": 0.86,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": 0.0,
+   "gain_moyen_moins_marche_J+3_pct": 1.75,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   },
   "détecté par la garde entre deux réunions": {
-   "cas": 30,
-   "jours": 2,
+   "cas": 49,
+   "jours": 3,
    "niveau_de_preuve": "exploratoire",
-   "gain_moyen_moins_marche_J+1_pct": -0.54,
-   "gain_moyen_moins_marche_J+3_pct": null,
+   "gain_moyen_moins_marche_J+1_pct": -1.63,
+   "gain_moyen_moins_marche_J+3_pct": -1.29,
    "gain_moyen_moins_marche_J+7_pct": null,
    "gain_moyen_vente_a_5_frais_deduits_pct": null
   }
  },
  "calibration": {
   "hausse_demain": {
-   "arrive_en_realite_pct": 74,
-   "brier_si_on_annoncait_toujours_cette_moyenne": 0.193,
+   "arrive_en_realite_pct": 67,
+   "brier_si_on_annoncait_toujours_cette_moyenne": 0.219,
    "claude": {
-    "previsions": 103,
-    "brier": 0.249,
-    "annonce_moyenne_pct": 50
-   },
-   "gpt": {
-    "previsions": 103,
-    "brier": 0.243,
+    "previsions": 163,
+    "brier": 0.251,
     "annonce_moyenne_pct": 51
    },
+   "gpt": {
+    "previsions": 163,
+    "brier": 0.247,
+    "annonce_moyenne_pct": 52
+   },
    "temoin": {
-    "previsions": 103,
+    "previsions": 163,
     "brier": 0.251,
     "annonce_moyenne_pct": 50
    },
    "effet_de_la_memoire": {
-    "cas_compares": 103,
-    "brier_avec_memoire": 0.249,
+    "cas_compares": 163,
+    "brier_avec_memoire": 0.251,
     "brier_sans_memoire": 0.251
    },
    "niveau_de_preuve": "exploratoire"
@@ -1673,18 +1687,47 @@ window.TRADING_DATA = {
  "carnet_crypto": {
   "depuis": "2026-12-16",
   "tout_le_marche": {
-   "cas": 39,
-   "mesures": 0
+   "cas": 40,
+   "mesures": 24,
+   "moyenne_j1_pct": 0.5,
+   "moyenne_j3_pct": 0.5,
+   "moyenne_j7_pct": null,
+   "gagnants_j3_pct": 54,
+   "stop_touche_pct": 38,
+   "resultat_moyen_3j_avec_stop_pct": 4.2
   },
   "hors_alpaca": {
-   "cas": 38,
-   "mesures": 0
+   "cas": 39,
+   "mesures": 23,
+   "moyenne_j1_pct": 0.9,
+   "moyenne_j3_pct": 0.7,
+   "moyenne_j7_pct": null,
+   "gagnants_j3_pct": 57,
+   "stop_touche_pct": 39,
+   "resultat_moyen_3j_avec_stop_pct": 4.6
   },
   "chez_alpaca": {
    "cas": 1,
-   "mesures": 0
+   "mesures": 1,
+   "moyenne_j1_pct": -8.7,
+   "moyenne_j3_pct": -4.7,
+   "moyenne_j7_pct": null,
+   "gagnants_j3_pct": 0,
+   "stop_touche_pct": 0,
+   "resultat_moyen_3j_avec_stop_pct": -4.7
   },
   "dernieres": [
+   {
+    "id": "edgex",
+    "symbol": "EDGE",
+    "nom": "edgeX",
+    "prix": 0.2473,
+    "variation_24h_pct": 22.3,
+    "rang": 250,
+    "chez_alpaca": false,
+    "jour": "2026-12-22",
+    "t": "2026-12-22T05:09:07.863832+00:00"
+   },
    {
     "id": "aioz-network",
     "symbol": "AIOZ",
@@ -1859,7 +1902,13 @@ window.TRADING_DATA = {
     "rang": 492,
     "chez_alpaca": false,
     "jour": "2026-12-18",
-    "t": "2026-12-18T20:17:10.922679+00:00"
+    "t": "2026-12-18T20:17:10.922679+00:00",
+    "suite": {
+     "j1": 6.6,
+     "j3": -16.3,
+     "stop_touche_avant_j3": true,
+     "resultat_3j_avec_stop": -12.0
+    }
    },
    {
     "id": "arcium",
@@ -1870,7 +1919,13 @@ window.TRADING_DATA = {
     "rang": 420,
     "chez_alpaca": false,
     "jour": "2026-12-18",
-    "t": "2026-12-18T16:26:04.440281+00:00"
+    "t": "2026-12-18T16:26:04.440281+00:00",
+    "suite": {
+     "j1": 1.4,
+     "j3": 16.3,
+     "stop_touche_avant_j3": false,
+     "resultat_3j_avec_stop": 16.3
+    }
    },
    {
     "id": "river",
@@ -1881,7 +1936,13 @@ window.TRADING_DATA = {
     "rang": 391,
     "chez_alpaca": false,
     "jour": "2026-12-18",
-    "t": "2026-12-18T16:26:04.440281+00:00"
+    "t": "2026-12-18T16:26:04.440281+00:00",
+    "suite": {
+     "j1": -4.6,
+     "j3": -5.1,
+     "stop_touche_avant_j3": false,
+     "resultat_3j_avec_stop": -5.1
+    }
    },
    {
     "id": "initia",
@@ -1892,18 +1953,13 @@ window.TRADING_DATA = {
     "rang": 341,
     "chez_alpaca": false,
     "jour": "2026-12-18",
-    "t": "2026-12-18T14:10:37.289517+00:00"
-   },
-   {
-    "id": "impossible-cloud-network-token",
-    "symbol": "ICNT",
-    "nom": "Impossible Cloud Network Token",
-    "prix": 0.528593,
-    "variation_24h_pct": 23.0,
-    "rang": 184,
-    "chez_alpaca": false,
-    "jour": "2026-12-18",
-    "t": "2026-12-18T14:10:37.289517+00:00"
+    "t": "2026-12-18T14:10:37.289517+00:00",
+    "suite": {
+     "j1": 22.0,
+     "j3": -14.2,
+     "stop_touche_avant_j3": true,
+     "resultat_3j_avec_stop": -12.0
+    }
    }
   ]
  },
@@ -2117,7 +2173,7 @@ window.TRADING_DATA = {
     "trades_gagnes": 6,
     "pl_usd_attribue": 61.26,
     "vetos_poses": 1,
-    "cycles_presides": 13,
+    "cycles_presides": 14,
     "taux_reussite_pct": 66.7
    },
    "gpt": {
@@ -4573,12 +4629,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T20:45:00Z",
-     "c": 8.26
+     "c": 8.29
     }
    ],
    "entree": 8.19,
    "stop": 7.719,
-   "pl_pct": 1.22
+   "pl_pct": 1.34
   },
   "CTRI": {
    "points": [
@@ -4684,12 +4740,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T20:45:00Z",
-     "c": 25.44
+     "c": 25.41
     }
    ],
    "entree": 23.92,
    "stop": 24.843925,
-   "pl_pct": 6.27
+   "pl_pct": 6.19
   },
   "GLD": {
    "points": [
@@ -4799,12 +4855,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T20:45:00Z",
-     "c": 331.19
+     "c": 331.305
     }
    ],
    "entree": 331.99,
    "stop": 308.72,
-   "pl_pct": -0.21
+   "pl_pct": -0.78
   },
   "IEF": {
    "points": [
@@ -4910,12 +4966,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T20:45:00Z",
-     "c": 90.715
+     "c": 90.71
     }
    ],
    "entree": 90.72,
    "stop": 84.37,
-   "pl_pct": -0.02
+   "pl_pct": 0.06
   },
   "KMX": {
    "points": [
@@ -5021,12 +5077,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T20:45:00Z",
-     "c": 59.2
+     "c": 58.95
     }
    ],
    "entree": 59.18,
    "stop": 58.482,
-   "pl_pct": -0.21
+   "pl_pct": -0.3
   },
   "SGOV": {
    "points": [
@@ -5080,12 +5136,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T20:45:00Z",
+     "c": 100.295
+    },
+    {
+     "t": "2026-12-21T21:30:00Z",
      "c": 100.3
     }
    ],
    "entree": 100.3,
    "stop": 93.27,
-   "pl_pct": -0.0
+   "pl_pct": 0.01
   },
   "SPY": {
    "points": [
@@ -5191,12 +5251,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T20:45:00Z",
-     "c": 731.28
+     "c": 731.55
+    },
+    {
+     "t": "2026-12-21T21:00:00Z",
+     "c": 731.93
     }
    ],
    "entree": 692.843333,
    "stop": 644.37,
-   "pl_pct": 5.64
+   "pl_pct": 5.52
   },
   "TSLA": {
    "points": [
@@ -5302,131 +5366,15 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-21T20:45:00Z",
-     "c": 391.85
+     "c": 391.455
     }
    ],
    "entree": 364.76,
    "stop": 389.952,
-   "pl_pct": 7.51
+   "pl_pct": 6.76
   }
  },
  "decisions": [
-  {
-   "id": "2026-12-16_1644",
-   "timestamp": "2026-12-16T16:44:10.283798+00:00",
-   "president": "gpt",
-   "declencheur": null,
-   "modeles": null,
-   "steps": {
-    "decision_commune": {
-     "resume": "Le comité conserve TSLA sans renforcement et valide deux achats à taille réduite sur ALKS et FRVO, dont les catalyseurs sont soutenus par une dynamique intrajournalière favorable. L'exposition cible cumulée au scanner est limitée à 12 % afin de contenir le risque commun de retournement après de fortes hausses. CBRS est écarté, aucune rotation n'est nécessaire et les nouvelles positions respecteront l'horizon initial de 5 jours ainsi que le stop-loss de 7 %.",
-     "ordres": [
-      {
-       "action": "acheter",
-       "symbol": "ALKS",
-       "poids_pct": 7.0,
-       "raison": "Résultats positifs de phase 2 et progression de 6,65 % depuis l'ouverture, avec un cours proche du sommet de séance. La hausse journalière de 22,83 % et l'absence de détails cliniques justifient de retenir la taille la plus prudente proposée. Stop indicatif à 60,99 $ pour une entrée à 65,58 $.",
-       "categorie": "autre"
-      },
-      {
-       "action": "acheter",
-       "symbol": "FRVO",
-       "poids_pct": 5.0,
-       "raison": "Engagement conditionnel de 4,8 milliards de dollars du Département américain de l'Énergie et progression de 8,42 % depuis l'ouverture. Consensus sur une exposition limitée à 5 % compte tenu du financement non finalisé, de la hausse journalière de 19,05 % et d'une amplitude intrajournalière supérieure au seuil de stop. Stop indicatif à 14,97 $ pour une entrée à 16,09 $.",
-       "categorie": "autre"
-      }
-     ]
-    },
-    "gestion_positions": {
-     "par": "claude",
-     "revue": [
-      {
-       "symbol": "TSLA",
-       "avis": "garder",
-       "raison": "Position ouverte aujourd'hui (jour 1 sur 5), à -0,47 %, très loin du stop à 7 % ; le catalyseur (approbation européenne de la conduite assistée) n'est contredit par aucune nouvelle et aucune publication de résultats n'est signalée sous 48 h. Aucune rotation à envisager avec 1 position sur 6 et 89 % "
-      }
-     ],
-     "ventes": [],
-     "prolongations_demandees": []
-    },
-    "execution": [
-     {
-      "symbol": "ALKS",
-      "action": "acheter",
-      "notional": 653.85,
-      "qty": 10,
-      "stop_bourse": 60.81,
-      "statut": "exécuté",
-      "prix_execution": 65.42
-     },
-     {
-      "symbol": "FRVO",
-      "action": "acheter",
-      "notional": 485.4,
-      "qty": 30,
-      "stop_bourse": 15.05,
-      "statut": "exécuté",
-      "prix_execution": 16.17
-     }
-    ],
-    "analyse_claude": {
-     "propositions": [
-      {
-       "action": "garder",
-       "symbol": "TSLA",
-       "poids_pct": 11.0,
-       "confiance": 5
-      },
-      {
-       "action": "acheter",
-       "symbol": "ALKS",
-       "poids_pct": 8.0,
-       "confiance": 5
-      },
-      {
-       "action": "acheter",
-       "symbol": "FRVO",
-       "poids_pct": 5.0,
-       "confiance": 4
-      }
-     ]
-    },
-    "analyse_gpt": {
-     "propositions": [
-      {
-       "action": "garder",
-       "symbol": "TSLA",
-       "poids_pct": 10.9,
-       "confiance": 5
-      },
-      {
-       "action": "acheter",
-       "symbol": "ALKS",
-       "poids_pct": 7.9,
-       "confiance": 7
-      },
-      {
-       "action": "acheter",
-       "symbol": "FRVO",
-       "poids_pct": 8.1,
-       "confiance": 7
-      },
-      {
-       "action": "acheter",
-       "symbol": "CBRS",
-       "poids_pct": 7.3,
-       "confiance": 6
-      }
-     ]
-    },
-    "risk_manager": {
-     "rejetes": []
-    },
-    "verification": {
-     "ok": true
-    }
-   }
-  },
   {
    "id": "2026-12-16_1855",
    "timestamp": "2026-12-16T18:55:20.961337+00:00",
@@ -9014,6 +8962,31 @@ window.TRADING_DATA = {
      "ok": false
     }
    }
+  },
+  {
+   "id": "2026-12-22_0509",
+   "timestamp": "2026-12-22T05:09:07.863832+00:00",
+   "president": "claude",
+   "declencheur": "réunion d'urgence : ONDO/USD -19.2 % en 24 h (seuil crypto : 10 %), Bourse fermée",
+   "modeles": null,
+   "steps": {
+    "decision_commune": {
+     "resume": "Aucune des cinq cryptos ne présente un signal exploitable : pas de baisse d'au moins 10% en 24 h (donc pas de rebond statistique à jouer), et pas de hype avec cause identifiée. Ce sont des replis modestes (-1% à -4%) après une semaine de hausse (+4% à +14%), et les titres du jour (sécurité quantique d'Ethereum, évaluation de risque des fonds Solana, réglementation) n'expliquent aucun de ces mouvements. Acheter ici reviendrait à courir après une hausse hebdomadaire de cause inconnue, sans surveillance pendant la nuit, dans un marché de fond baissier : je ne prends aucune position crypto.",
+     "ordres": []
+    },
+    "analyse_claude": {
+     "propositions": []
+    },
+    "analyse_gpt": {
+     "propositions": []
+    },
+    "risk_manager": {
+     "rejetes": []
+    },
+    "verification": {
+     "ok": null
+    }
+   }
   }
  ],
  "societes": {
@@ -9025,10 +8998,9 @@ window.TRADING_DATA = {
   "SGOV": "Fonds qui suit des bons du Trésor américain à très court terme",
   "SPY": "Fonds qui suit les 500 plus grandes entreprises américaines",
   "TSLA": "Fabrique des voitures électriques, batteries et panneaux solaires",
+  "HAE": "Équipements médicaux pour la collecte et le traitement du sang",
   "ALKS": "Laboratoire pharmaceutique, médicaments pour troubles neurologiques et psychiatriques",
   "FRVO": "Développe de l'électricité géothermique",
-  "CBRS": "Fabrique des puces géantes pour l'intelligence artificielle",
-  "HAE": "Équipements médicaux pour la collecte et le traitement du sang",
   "GEV": "Fabrique turbines à gaz, éoliennes et équipements électriques",
   "CDNA": "Tests génétiques pour surveiller les greffes d'organes",
   "MRVL": "Conçoit des puces pour centres de données, réseaux et stockage",
@@ -10493,1232 +10465,15 @@ window.TRADING_DATA = {
    "haiku": null,
    "sonnet": null,
    "note": "plafond de réunions d'urgence atteint pour aujourd'hui"
+  },
+  {
+   "t": "2026-12-22T05:09:07.759847+00:00",
+   "haiku": null,
+   "sonnet": null,
+   "note": "réveil crypto : ONDO/USD -19.2 % en 24 h"
   }
  ],
  "autopsies": [
-  {
-   "jour": "2026-12-17",
-   "symbol": "SKIL",
-   "statut": "repéré par la garde, jamais étudié en réunion",
-   "prix_vu": 5.42,
-   "variation_jour_pct": 45.6,
-   "simulation": {
-    "prix_achat_possible": 5.2,
-    "stop_pct": 7,
-    "heure_achat_NY": "12:15",
-    "plus_haut_ensuite_pct": 7.12,
-    "heure_plus_haut_NY": "15:15",
-    "plus_bas_ensuite_pct": -5.0,
-    "heure_plus_bas_NY": "13:45",
-    "garde_jusqu_au_bilan_pct": 1.92,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": 5.0,
-     "+8%": 1.92,
-     "+12%": 1.92
-    },
-    "sorties_touchees": [
-     "+3%",
-     "+5%"
-    ],
-    "prix_marche": 715.26,
-    "marche_pct": 0.53
-   },
-   "verdict": "occasion ratée",
-   "cause": "Aucune news fournie n'explique la hausse de +45,6 %, bien au-delà du marché (+3,3 %). Cause inconnue.",
-   "certitude": "inconnue",
-   "type": "inconnu",
-   "preuves": [],
-   "signal_a_reperer": "Aucun signal visible avant.",
-   "achat_et_vente": "Un achat à 12h15 à 5,20 $ touchait +3 % et +5 %, avec un plus haut à +7,12 % à 15h15, mais après un creux à -5 % à 13h45, proche du stop de 7 %. Garder jusqu'au bilan ne laissait que +1,92 % : seul un objectif court (+3 % à +5 %) payait, pour un risque élevé sans cause identifiée.",
-   "erreur_de_raisonnement": "Le titre n'a pas été étudié, donc pas de raisonnement à juger. Sans catalyseur connu et après +45 % déjà faits, ne pas poursuivre le mouvement restait défendable malgré le verdict.",
-   "suite": {
-    "seances_suivies": 1,
-    "clotures_pct": {
-     "J+0": 1.92,
-     "J+1": -7.5
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": 1.39,
-     "J+1": -9.18
-    },
-    "plus_haut_pct": 7.12,
-    "plus_bas_pct": -27.69,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": 5.0,
-     "+8%": -7.0,
-     "+12%": -7.0
-    },
-    "verdict": "occasion ratée"
-   }
-  },
-  {
-   "jour": "2026-12-17",
-   "symbol": "MEI",
-   "statut": "repéré par la garde, jamais étudié en réunion",
-   "prix_vu": 8.09,
-   "variation_jour_pct": 37.61,
-   "simulation": {
-    "prix_achat_possible": 8.15,
-    "stop_pct": 7,
-    "heure_achat_NY": "13:00",
-    "plus_haut_ensuite_pct": 0.92,
-    "heure_plus_haut_NY": "13:15",
-    "plus_bas_ensuite_pct": -5.28,
-    "heure_plus_bas_NY": "15:45",
-    "garde_jusqu_au_bilan_pct": -3.93,
-    "vente_a_objectif_pct": {
-     "+3%": -3.93,
-     "+5%": -3.93,
-     "+8%": -3.93,
-     "+12%": -3.93
-    },
-    "sorties_touchees": [],
-    "prix_marche": 716.81,
-    "marche_pct": 0.32
-   },
-   "verdict": "bonne abstention",
-   "cause": "Methode Electronics a annoncé avant l'ouverture (14:02 UTC) la cession de son activité Hetronic à Allgon pour environ 100 M$ en cash, et le titre a bondi dès le pré-marché. Le dividende trimestriel de 0,05 $ annoncé au même moment est secondaire.",
-   "certitude": "confirmée",
-   "type": "fusion_acquisition",
-   "preuves": [
-    {
-     "titre": "Methode Electronics to Sell Hetronic Business to Allgon for Approximately $100 Million",
-     "date": "2026-12-17T14:02:52Z",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/methode-electronics-to-sell-hetronic-business-to-allgon-for-about-$100-mln;-shares-jump-in-premarket-1036845570",
-     "connue_au_moment_du_choix": true
-    }
-   ],
-   "signal_a_reperer": "Un communiqué de cession d'actif en cash, important pour une action à environ 8 $, publié avant l'ouverture avec un saut en pré-marché : le mouvement se joue à l'ouverture, pas à la mi-journée.",
-   "achat_et_vente": "Il ne fallait pas acheter à 13:00 NY : à 8,15 $ le titre n'a repris que +0,92 %, a reculé jusqu'à -5,28 % et finit à -3,93 %, sans atteindre aucun objectif. La hausse de +37,6 % était déjà faite quand le desk l'a vu.",
-   "erreur_de_raisonnement": "Aucune erreur : le comité ne l'a pas étudié et l'abstention était la bonne décision. Poursuivre à la mi-journée un gap dû à une news du matin, c'était acheter la prise de bénéfices.",
-   "suite": {
-    "seances_suivies": 1,
-    "clotures_pct": {
-     "J+0": -3.93,
-     "J+1": 0.55
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": -4.25,
-     "J+1": -0.91
-    },
-    "plus_haut_pct": 12.64,
-    "plus_bas_pct": -5.28,
-    "vente_a_objectif_pct": {
-     "+3%": 5.95,
-     "+5%": 5.95,
-     "+8%": 8.0,
-     "+12%": 12.0
-    },
-    "verdict": "occasion ratée"
-   }
-  },
-  {
-   "jour": "2026-12-17",
-   "symbol": "WOLF",
-   "statut": "repéré par la garde, jamais étudié en réunion",
-   "prix_vu": 28.46,
-   "variation_jour_pct": 36.8,
-   "simulation": {
-    "prix_achat_possible": 28.48,
-    "stop_pct": 7,
-    "heure_achat_NY": "09:45",
-    "plus_haut_ensuite_pct": 4.83,
-    "heure_plus_haut_NY": "15:45",
-    "plus_bas_ensuite_pct": -3.05,
-    "heure_plus_bas_NY": "09:45",
-    "garde_jusqu_au_bilan_pct": 3.9,
-    "vente_a_objectif_pct": {
-     "+3%": 3.3,
-     "+5%": 3.9,
-     "+8%": 3.9,
-     "+12%": 3.9
-    },
-    "sorties_touchees": [
-     "+3%"
-    ],
-    "prix_marche": 708.22,
-    "marche_pct": 1.53
-   },
-   "verdict": "occasion ratée",
-   "cause": "Aucune news fournie n'explique les +36,8 %. Les semi-conducteurs montent fortement le même jour (NVDA +11,5 %, AMD +10,7 %, ARM +12,9 %, MRVL +11,1 %) et le SPY gagne +3,3 %, mais cela ne justifie pas un écart de cette taille : il y a probablement un catalyseur propre, non identifié.",
-   "certitude": "hypothèse",
-   "type": "secteur",
-   "preuves": [],
-   "signal_a_reperer": "À 09:45 NY, le titre était déjà en forte hausse sur gros écart, dans un secteur semi-conducteurs entièrement vert et un marché en rallye, et il tenait son gap (creux limité à -3,05 % à l'achat).",
-   "achat_et_vente": "Un achat à 09:45 NY à 28,48 $ était possible : +3,9 % en gardant jusqu'au bilan, +3,3 % avec l'objectif +3 % (le seul touché), plus haut à +4,83 % à 15:45. Le stop de 7 % n'a jamais été menacé ; le bon réglage était un objectif modeste ou une sortie en clôture.",
-   "erreur_de_raisonnement": "Le titre a été repéré par la garde dès 09:40 mais jamais porté en réunion : c'est un défaut de processus, pas de thèse. Sans catalyseur identifié, le gain accessible restait toutefois modeste (+3 à +4 %) au regard du risque d'un titre déjà à +30 %.",
-   "suite": {
-    "seances_suivies": 1,
-    "clotures_pct": {
-     "J+0": 3.9,
-     "J+1": 6.55
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": 2.37,
-     "J+1": 3.85
-    },
-    "plus_haut_pct": 11.66,
-    "plus_bas_pct": -3.05,
-    "vente_a_objectif_pct": {
-     "+3%": 3.3,
-     "+5%": 5.0,
-     "+8%": 8.0,
-     "+12%": 6.55
-    },
-    "verdict": "occasion ratée"
-   }
-  },
-  {
-   "jour": "2026-12-17",
-   "symbol": "AGLT",
-   "statut": "signalé par le scanner, non proposé par les analystes",
-   "prix_vu": 12.57,
-   "variation_jour_pct": 24.27,
-   "simulation": {
-    "prix_achat_possible": 12.46,
-    "stop_pct": 7,
-    "heure_achat_NY": "12:45",
-    "plus_haut_ensuite_pct": 2.85,
-    "heure_plus_haut_NY": "15:45",
-    "plus_bas_ensuite_pct": -1.12,
-    "heure_plus_bas_NY": "15:00",
-    "garde_jusqu_au_bilan_pct": 2.33,
-    "vente_a_objectif_pct": {
-     "+3%": 2.33,
-     "+5%": 2.33,
-     "+8%": 2.33,
-     "+12%": 2.33
-    },
-    "sorties_touchees": [],
-    "prix_marche": 716.105,
-    "marche_pct": 0.41
-   },
-   "verdict": "sans enjeu",
-   "cause": "Agility Robotics a publié avant l'ouverture un point d'activité : croissance du pipeline commercial, nouveaux partenariats et avancées sur le robot humanoïde Digit 5. Le marché très porteur (SPY +3,3 %) a amplifié la hausse.",
-   "certitude": "confirmée",
-   "type": "contrat_ou_produit",
-   "preuves": [
-    {
-     "titre": "Agility Robotics Provides Business Update on Commercial Momentum and Digit 5 Development",
-     "date": "2026-12-17T14:03:31Z",
-     "url": "https://www.globenewswire.com/news-release/2026/12/16/3423124/0/en/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai.html",
-     "connue_au_moment_du_choix": true
-    }
-   ],
-   "signal_a_reperer": "Un communiqué de « business update » positif publié vers 09:00 NY sur une petite valeur robotique/IA, un jour où tout le compartiment IA s'envole.",
-   "achat_et_vente": "À 12:45 NY, il restait peu à prendre : achat à 12,46 $, plus haut à +2,85 %, +2,33 % au bilan, aucun objectif touché. Pour capter le mouvement, il fallait agir à l'ouverture sur la news, pas trois heures et demie plus tard.",
-   "erreur_de_raisonnement": "Les analystes ne l'ont pas proposé après le signal du scanner, et le résultat leur donne raison : enjeu faible. Pas d'erreur, seulement une détection tardive d'une news disponible dès 14:03 UTC.",
-   "suite": {
-    "seances_suivies": 1,
-    "clotures_pct": {
-     "J+0": 2.33,
-     "J+1": 9.23
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": 1.92,
-     "J+1": 7.67
-    },
-    "plus_haut_pct": 9.23,
-    "plus_bas_pct": -2.01,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": 5.0,
-     "+8%": 8.0,
-     "+12%": 9.23
-    },
-    "verdict": "occasion ratée"
-   }
-  },
-  {
-   "jour": "2026-12-17",
-   "symbol": "MLKN",
-   "statut": "repéré par la garde, jamais étudié en réunion",
-   "prix_vu": 13.29,
-   "variation_jour_pct": -21.72,
-   "simulation": {
-    "prix_achat_possible": 13.03,
-    "stop_pct": 7,
-    "heure_achat_NY": "09:45",
-    "plus_haut_ensuite_pct": 1.46,
-    "heure_plus_haut_NY": "10:15",
-    "plus_bas_ensuite_pct": -5.45,
-    "heure_plus_bas_NY": "13:15",
-    "garde_jusqu_au_bilan_pct": -0.27,
-    "vente_a_objectif_pct": {
-     "+3%": -0.27,
-     "+5%": -0.27,
-     "+8%": -0.27,
-     "+12%": -0.27
-    },
-    "sorties_touchees": [],
-    "prix_marche": 708.22,
-    "marche_pct": 1.53
-   },
-   "verdict": "sans enjeu",
-   "cause": "La seule news est la publication des résultats trimestriels de MillerKnoll, datée de la veille. La chute de -21,7 % en est vraisemblablement la sanction, mais le résumé ne donne ni chiffres ni prévisions, et l'horodatage (la veille à 14:02 UTC) ne colle pas parfaitement avec une baisse le 17.",
-   "certitude": "hypothèse",
-   "type": "resultats",
-   "preuves": [
-    {
-     "titre": "MillerKnoll Reports Quarterly Financial Results",
-     "date": "2026-12-16T14:02:44Z",
-     "url": "https://www.wallstreet-online.de/nachrichten",
-     "connue_au_moment_du_choix": true
-    }
-   ],
-   "signal_a_reperer": "Une publication de résultats suivie d'un gap baissier de plus de 20 % à l'ouverture, à contre-courant d'un marché à +3,3 % : la faiblesse est propre au titre et il ne faut pas compter sur un rebond.",
-   "achat_et_vente": "Il ne fallait pas acheter le rebond : achat à 13,03 $ à 09:45 NY, plus haut à +1,46 % seulement, creux à -5,45 %, -0,27 % au bilan. Aucun objectif touché, aucun gain à prendre.",
-   "erreur_de_raisonnement": "Pas d'erreur : le titre n'a pas été étudié et s'abstenir était neutre. Un titre incapable de rebondir un jour de rallye général confirme qu'on ne rattrape pas un gap de résultats sans en connaître le contenu.",
-   "suite": {
-    "seances_suivies": 1,
-    "clotures_pct": {
-     "J+0": -0.27,
-     "J+1": -1.96
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": -1.8,
-     "J+1": -4.66
-    },
-    "plus_haut_pct": 1.46,
-    "plus_bas_pct": -5.45,
-    "vente_a_objectif_pct": {
-     "+3%": -1.96,
-     "+5%": -1.96,
-     "+8%": -1.96,
-     "+12%": -1.96
-    },
-    "verdict": "bonne abstention"
-   }
-  },
-  {
-   "jour": "2026-12-17",
-   "symbol": "PPCB",
-   "statut": "repéré par la garde, jamais étudié en réunion",
-   "prix_vu": 5.15,
-   "variation_jour_pct": 20.44,
-   "simulation": {
-    "prix_achat_possible": 5.03,
-    "stop_pct": 7,
-    "heure_achat_NY": "10:30",
-    "plus_haut_ensuite_pct": 4.17,
-    "heure_plus_haut_NY": "10:30",
-    "plus_bas_ensuite_pct": -18.29,
-    "heure_plus_bas_NY": "12:15",
-    "garde_jusqu_au_bilan_pct": -7.0,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": -7.0,
-     "+8%": -7.0,
-     "+12%": -7.0
-    },
-    "sorties_touchees": [
-     "+3%",
-     "+5%",
-     "+8%",
-     "+12%"
-    ],
-    "prix_marche": 711.88,
-    "marche_pct": 1.01
-   },
-   "verdict": "bonne abstention",
-   "cause": "Aucune news fournie, et la hausse de +20,4 % dépasse de loin le marché. La cause est inconnue ; le pic suivi d'un effondrement intraday fait penser à un mouvement spéculatif sur petite valeur, sans que rien ne l'établisse.",
-   "certitude": "inconnue",
-   "type": "inconnu",
-   "preuves": [],
-   "signal_a_reperer": "Aucun signal visible avant. L'absence de toute news sur une action à 5 $ en hausse de plus de 20 % est elle-même un avertissement.",
-   "achat_et_vente": "Il ne fallait pas acheter : à 5,03 $ à 10:30 NY, le plus haut (+4,17 %) est atteint dans le même quart d'heure, puis le titre chute jusqu'à -18,29 % à 12:15 et le stop sort à -7 %. Seul un objectif à +3 % pris immédiatement aurait été gagnant.",
-   "erreur_de_raisonnement": "Aucune : ne pas toucher une hausse sans catalyseur identifiable était la bonne décision. La simulation confirme le risque d'acheter le sommet.",
-   "suite": {
-    "seances_suivies": 1,
-    "clotures_pct": {
-     "J+0": -13.32,
-     "J+1": -12.52
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": -14.33,
-     "J+1": -14.69
-    },
-    "plus_haut_pct": 4.17,
-    "plus_bas_pct": -18.29,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": -7.0,
-     "+8%": -7.0,
-     "+12%": -7.0
-    },
-    "verdict": "bonne abstention"
-   }
-  },
-  {
-   "jour": "2026-12-17",
-   "symbol": "BMNR",
-   "statut": "repéré par la garde, jamais étudié en réunion",
-   "prix_vu": 11.91,
-   "variation_jour_pct": 18.42,
-   "simulation": {
-    "prix_achat_possible": 11.87,
-    "stop_pct": 7,
-    "heure_achat_NY": "10:00",
-    "plus_haut_ensuite_pct": 5.73,
-    "heure_plus_haut_NY": "15:45",
-    "plus_bas_ensuite_pct": -1.1,
-    "heure_plus_bas_NY": "10:30",
-    "garde_jusqu_au_bilan_pct": 5.73,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": 5.0,
-     "+8%": 5.73,
-     "+12%": 5.73
-    },
-    "sorties_touchees": [
-     "+3%",
-     "+5%"
-    ],
-    "prix_marche": 710.84,
-    "marche_pct": 1.16
-   },
-   "verdict": "occasion ratée",
-   "cause": "Aucune news du jour. Le titre, qui détient 6,1 millions d'ETH (annonce du 15/12, trop ancienne pour expliquer le mouvement), monte avec tout le compartiment crypto (GLXY +16,4 %, CIFR +13,3 %, HOOD +12,2 %, IREN +7,7 %) et un marché à +3,3 %.",
-   "certitude": "hypothèse",
-   "type": "secteur",
-   "preuves": [],
-   "signal_a_reperer": "Dès l'ouverture, toutes les valeurs liées aux cryptos montaient ensemble dans un marché en fort rallye ; BMNR, pure exposition à l'Ethereum, en est un proxy à fort bêta.",
-   "achat_et_vente": "Un achat à 10:00 NY à 11,87 $ était valable : creux limité à -1,1 %, objectifs +3 % et +5 % touchés, +5,73 % en gardant jusqu'à la clôture, qui est aussi le plus haut. Le mieux était de garder jusqu'au bilan tant que le secteur crypto et le SPY tenaient.",
-   "erreur_de_raisonnement": "Repéré par la garde à 09:55 mais jamais étudié en réunion : occasion ratée par défaut de processus. Un mouvement de secteur lisible sans news propre aurait dû suffire à ouvrir le dossier.",
-   "suite": {
-    "seances_suivies": 1,
-    "clotures_pct": {
-     "J+0": 5.73,
-     "J+1": 6.74
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": 4.57,
-     "J+1": 4.42
-    },
-    "plus_haut_pct": 7.67,
-    "plus_bas_pct": -1.1,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": 5.0,
-     "+8%": 6.74,
-     "+12%": 6.74
-    },
-    "verdict": "occasion ratée"
-   }
-  },
-  {
-   "jour": "2026-12-17",
-   "symbol": "QMCO",
-   "statut": "signalé par le scanner, non proposé par les analystes",
-   "prix_vu": 17.23,
-   "variation_jour_pct": 17.49,
-   "simulation": {
-    "prix_achat_possible": 17.255,
-    "stop_pct": 7,
-    "heure_achat_NY": "12:45",
-    "plus_haut_ensuite_pct": 8.9,
-    "heure_plus_haut_NY": "15:15",
-    "plus_bas_ensuite_pct": -0.09,
-    "heure_plus_bas_NY": "12:45",
-    "garde_jusqu_au_bilan_pct": 8.4,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": 5.59,
-     "+8%": 8.0,
-     "+12%": 8.4
-    },
-    "sorties_touchees": [
-     "+3%",
-     "+5%",
-     "+8%"
-    ],
-    "prix_marche": 716.105,
-    "marche_pct": 0.41
-   },
-   "verdict": "occasion ratée",
-   "cause": "Aucune news fournie n'explique le mouvement. L'hypothèse la plus plausible est un rallye sectoriel stockage / semi-conducteurs / matériel IA (STX +11,06 %, NVDA +11,53 %, MRVL +11,08 %, CRDO +15,85 %) dans un marché en forte hausse (SPY +3,3 %), amplifié sur une petite valeur. Un catalyseur propre au titre, non visible ici, reste possible.",
-   "certitude": "hypothèse",
-   "type": "secteur",
-   "preuves": [],
-   "signal_a_reperer": "Une petite valeur de stockage signalée par le scanner à la mi-séance, déjà en forte hausse, un jour où tout le compartiment stockage/semis monte fortement avec l'indice, et qui ne recède presque pas après le signal (plus bas à -0,09 %).",
-   "achat_et_vente": "Oui, l'achat était possible au signal du scanner vers 12:45 NY à 17,255 avec un stop à 7 % jamais menacé. Les objectifs +3 %, +5 % et +8 % ont été touchés, avec un plus haut à +8,9 % à 15:15. Vendre à +8 % ou garder jusqu'au bilan (+8,4 %) donnait à peu près le même résultat, alors que le marché ne faisait que +0,41 % sur la même fenêtre.",
-   "erreur_de_raisonnement": "Le comité n'a laissé aucun commentaire, donc il n'y a pas de raisonnement à comparer : le titre a été signalé par le scanner mais pas proposé par les analystes. L'erreur probable est d'avoir écarté un signal sans news sans vérifier le contexte sectoriel ; cela reste à confirmer, car la force des pairs à 12:45 n'est pas connue (seules les variations de fin de journée sont fournies).",
-   "suite": {
-    "seances_suivies": 1,
-    "clotures_pct": {
-     "J+0": 8.4,
-     "J+1": 10.46
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": 7.99,
-     "J+1": 8.9
-    },
-    "plus_haut_pct": 13.79,
-    "plus_bas_pct": -0.09,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": 5.59,
-     "+8%": 8.0,
-     "+12%": 12.0
-    },
-    "verdict": "occasion ratée"
-   }
-  },
-  {
-   "jour": "2026-12-18",
-   "symbol": "MRK",
-   "statut": "vendu aujourd'hui",
-   "prix_vu": 138.755,
-   "variation_jour_pct": -1.32,
-   "simulation": {
-    "prix_achat_possible": 137.705,
-    "stop_pct": 7,
-    "heure_achat_NY": "09:30",
-    "plus_haut_ensuite_pct": 0.18,
-    "heure_plus_haut_NY": "11:30",
-    "plus_bas_ensuite_pct": -2.04,
-    "heure_plus_bas_NY": "09:30",
-    "garde_jusqu_au_bilan_pct": -1.15,
-    "vente_a_objectif_pct": {
-     "+3%": -1.15,
-     "+5%": -1.15,
-     "+8%": -1.15,
-     "+12%": -1.15
-    },
-    "sorties_touchees": [],
-    "prix_marche": 716.89,
-    "marche_pct": 1.45
-   },
-   "verdict": "mauvais achat",
-   "trade": {
-    "these_d_achat": "Achat de 8 actions (environ 11 %, sous le plafond de 12 %) sur la phase 3 positive de la combinaison LIPFENDRA, publiée hier après la clôture. C'est la première séance de réaction, sur un titre peu volatil encore environ 6 % sous son plus haut de 20 séances. Risque assumé : le gap de +3,1 % a peut-être déjà payé une nouvelle incrémentale. Ne pas poursuivre au-delà de 140,50 $ à l'ouverture ; stop à 7 % sous le prix exécuté, et sortie si le titre clôture sous le plus haut de la veille (135,77 $).",
-    "resultat_reel_pct": -0.54,
-    "marche_pendant_ce_temps_pct": 3.18,
-    "prix_marche_entree": 704.89,
-    "t_entree": "2026-12-17T14:17:21.917455+00:00",
-    "defendu_par": [
-     "claude",
-     "gpt"
-    ],
-    "confiance": 6,
-    "raison_sortie": "Vendre intégralement les 8 actions. Les résultats cliniques étaient déjà publics le 16 décembre, invalidant la thèse d’une première séance de réaction. La sous-performance face au SPY et l’absence de "
-   },
-   "cause": "Aucune news négative n'explique le recul de 1,32 % dans un marché à +1,15 % ; la seule news du jour (approbation au Japon, MRK-1) est positive. Hypothèse : le catalyseur LIPFENDRA, public depuis le 16/12 à 13h02 UTC, était déjà payé, et la grande pharma traînait ce jour-là (LLY -0,71 %, UNH -0,5 %, MRNA -0,48 %).",
-   "certitude": "hypothèse",
-   "type": "secteur",
-   "preuves": [
-    {
-     "titre": "Merck's LIPFENDRA® Combination Therapy Meets Primary and Secondary Endpoints in Phase 3 Study",
-     "date": "2026-12-16T13:02:17Z",
-     "url": "https://www.businesswire.com/newsroom/industry/health",
-     "connue_au_moment_du_choix": true
-    },
-    {
-     "titre": "Merck Announces Positive Phase 3 Results for LIPFENDRA Combination Therapy",
-     "date": "2026-12-16T21:01:45Z",
-     "url": "https://www.nasdaq.com/articles/merckmrk-expands-lipfendra-opportunity-phase-3-combination-success-across-four-statin",
-     "connue_au_moment_du_choix": true
-    }
-   ],
-   "signal_a_reperer": "Vérifier l'heure du premier communiqué (BusinessWire, 16/12 à 13h02 UTC) et non celle de sa reprise le soir : un gap de +3,1 % sur une nouvelle déjà vieille d'une séance n'est plus une première réaction.",
-   "achat_et_vente": "Il ne fallait pas acheter : depuis l'ouverture du 18, le titre n'a jamais dépassé +0,18 % et finit à -1,15 %, quand le SPY prend +1,45 %. La vente était justifiée (-0,54 % réel contre +3,18 % pour le marché) et il n'y a rien à reprendre sans nouveau catalyseur.",
-   "erreur_de_raisonnement": "La thèse reposait sur une erreur de date : le desk a pris la reprise du soir (MRK-6) pour la publication, alors que les résultats étaient sortis le matin du 16 (MRK-7). Le desk avait lui-même écrit que le gap avait peut-être déjà payé la nouvelle, et il a acheté quand même.",
-   "suite": {
-    "seances_suivies": 0,
-    "clotures_pct": {
-     "J+0": -1.15
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": -2.6
-    },
-    "plus_haut_pct": 0.18,
-    "plus_bas_pct": -2.04,
-    "vente_a_objectif_pct": {
-     "+3%": -1.15,
-     "+5%": -1.15,
-     "+8%": -1.15,
-     "+12%": -1.15
-    },
-    "verdict": "bonne abstention"
-   }
-  },
-  {
-   "jour": "2026-12-18",
-   "symbol": "HAE",
-   "statut": "vendu aujourd'hui",
-   "prix_vu": 131.98,
-   "variation_jour_pct": -0.28,
-   "simulation": {
-    "prix_achat_possible": 134.54,
-    "stop_pct": 7,
-    "heure_achat_NY": "09:30",
-    "plus_haut_ensuite_pct": 0.28,
-    "heure_plus_haut_NY": "11:30",
-    "plus_bas_ensuite_pct": -1.45,
-    "heure_plus_bas_NY": "14:45",
-    "garde_jusqu_au_bilan_pct": -0.95,
-    "vente_a_objectif_pct": {
-     "+3%": -0.95,
-     "+5%": -0.95,
-     "+8%": -0.95,
-     "+12%": -0.95
-    },
-    "sorties_touchees": [],
-    "prix_marche": 716.89,
-    "marche_pct": 1.45
-   },
-   "verdict": "mauvais achat",
-   "trade": {
-    "these_d_achat": "Acheter 9 actions vers 131,45 $ (environ 1 183 $), stop à 7 % vers 122,25 $. Les deux positions s'accordent : cassure du plus haut de 20 séances sur un volume 2,1x, cours au plus haut du jour, sans excès (1,12 ATR). Risque admis : aucune cause identifiée et toute la santé monte aujourd'hui, mais le risque est borné par le stop. Horizon 7 jours.",
-    "resultat_reel_pct": 1.98,
-    "marche_pendant_ce_temps_pct": 4.3,
-    "prix_marche_entree": 697.32,
-    "t_entree": "2026-12-16T19:01:37.307273+00:00",
-    "defendu_par": [
-     "claude",
-     "gpt"
-    ],
-    "confiance": 6,
-    "raison_sortie": "Vente totale des 8 actions, accord des deux analyses. Deuxième séance de faiblesse relative (-0,04 % depuis l'ouverture contre +1,27 % pour le SPY) malgré le relèvement de JPMorgan. On encaisse enviro"
-   },
-   "cause": "Aucune news du jour n'explique le -0,28 % ; le relèvement de JPMorgan date de la veille et n'a pas créé de force relative. Hypothèse : la santé défensive est restée à l'écart d'une séance tirée par les valeurs à fort bêta (MRK, LLY et UNH aussi dans le rouge).",
-   "certitude": "hypothèse",
-   "type": "secteur",
-   "preuves": [],
-   "signal_a_reperer": "Un titre qui fait moins que le SPY depuis l'ouverture le lendemain d'un relèvement d'analyste : le catalyseur est épuisé.",
-   "achat_et_vente": "Pas d'achat à faire le 18 : +0,28 % au mieux, -0,95 % en fin de séance contre +1,45 % pour le marché. La cassure du 16 a rapporté +1,98 %, mais le SPY a fait +4,3 % sur la même période. La vente pour libérer une place était cohérente.",
-   "erreur_de_raisonnement": "Le desk a acheté une cassure en reconnaissant qu'il n'y avait aucune cause identifiée et que toute la santé montait ce jour-là : c'était un mouvement de secteur, pas une force propre au titre. Le gain obtenu est inférieur à celui de l'indice, et le relèvement de JPMorgan est arrivé après coup sans valider la thèse.",
-   "suite": {
-    "seances_suivies": 0,
-    "clotures_pct": {
-     "J+0": -0.95
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": -2.4
-    },
-    "plus_haut_pct": 0.28,
-    "plus_bas_pct": -1.45,
-    "vente_a_objectif_pct": {
-     "+3%": -0.95,
-     "+5%": -0.95,
-     "+8%": -0.95,
-     "+12%": -0.95
-    },
-    "verdict": "bonne abstention"
-   }
-  },
-  {
-   "jour": "2026-12-18",
-   "symbol": "ALKS",
-   "statut": "vendu aujourd'hui",
-   "prix_vu": 65.42,
-   "variation_jour_pct": 0.82,
-   "simulation": {
-    "prix_achat_possible": 69.18,
-    "stop_pct": 7,
-    "heure_achat_NY": "09:30",
-    "plus_haut_ensuite_pct": 0.85,
-    "heure_plus_haut_NY": "09:30",
-    "plus_bas_ensuite_pct": -1.42,
-    "heure_plus_bas_NY": "11:15",
-    "garde_jusqu_au_bilan_pct": 0.58,
-    "vente_a_objectif_pct": {
-     "+3%": 0.58,
-     "+5%": 0.58,
-     "+8%": 0.58,
-     "+12%": 0.58
-    },
-    "sorties_touchees": [],
-    "prix_marche": 716.89,
-    "marche_pct": 1.45
-   },
-   "verdict": "achat neutre",
-   "trade": {
-    "these_d_achat": "Résultats positifs de phase 2 et progression de 6,65 % depuis l'ouverture, avec un cours proche du sommet de séance. La hausse journalière de 22,83 % et l'absence de détails cliniques justifient de retenir la taille la plus prudente proposée. Stop indicatif à 60,99 $ pour une entrée à 65,58 $.",
-    "resultat_reel_pct": 4.59,
-    "marche_pendant_ce_temps_pct": 5.07,
-    "prix_marche_entree": 692.245,
-    "t_entree": "2026-12-16T16:46:41.626279+00:00",
-    "defendu_par": [
-     "claude",
-     "gpt"
-    ],
-    "confiance": 7,
-    "raison_sortie": "Vente totale des 10 actions, accord des deux analyses. Le catalyseur clinique a deux jours et le titre perd 1,06 % depuis l'ouverture dans un marché à +1,27 %. On encaisse environ +4,5 % plutôt que d'"
-   },
-   "cause": "Aucune news nouvelle le 18 : le titre gagne 0,82 %, moins que le marché. Hypothèse : c'est une consolidation après le bond de près de 23 % du 16/12 sur la phase 2 positive, prolongé le 17 par l'objectif de Deutsche Bank relevé à 72 $.",
-   "certitude": "hypothèse",
-   "type": "technique",
-   "preuves": [
-    {
-     "titre": "Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia",
-     "date": "2026-12-16T14:02:03Z",
-     "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-     "connue_au_moment_du_choix": true
-    },
-    {
-     "titre": "Deutsche Bank Raises Price Target on Alkermes to $72 From $60, Keeps Buy Rating",
-     "date": "2026-12-17T14:02:12Z",
-     "url": "https://www.marketscreener.com/news/deutsche-bank-raises-price-target-on-alkermes-to-72-from-60-keeps-buy-rating-ce7850ddd981fe26",
-     "connue_au_moment_du_choix": false
-    }
-   ],
-   "signal_a_reperer": "Deux jours après le catalyseur, le titre recule depuis l'ouverture dans un marché en nette hausse et s'approche de son filet, pendant qu'une vente d'initié est déclarée (ALKS-2).",
-   "achat_et_vente": "La thèse clinique s'est vérifiée (+4,59 % réel), mais sans battre le marché (+5,07 %). Le 18 il n'y avait plus rien à prendre : +0,85 % au mieux à l'ouverture, +0,58 % en fin de séance. Vendre pour encaisser était raisonnable.",
-   "erreur_de_raisonnement": "Le raisonnement était correct et prudent, avec une taille réduite parce que la hausse du jour atteignait déjà 22,83 %. L'essentiel du mouvement était toutefois fait avant l'entrée, et le reste n'a rapporté que ce que l'indice donnait.",
-   "suite": {
-    "seances_suivies": 0,
-    "clotures_pct": {
-     "J+0": 0.58
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": -0.87
-    },
-    "plus_haut_pct": 0.85,
-    "plus_bas_pct": -1.42,
-    "vente_a_objectif_pct": {
-     "+3%": 0.58,
-     "+5%": 0.58,
-     "+8%": 0.58,
-     "+12%": 0.58
-    },
-    "verdict": "sans enjeu"
-   }
-  },
-  {
-   "jour": "2026-12-18",
-   "symbol": "CTAS",
-   "statut": "vendu aujourd'hui",
-   "prix_vu": 226.05,
-   "variation_jour_pct": -0.41,
-   "simulation": {
-    "prix_achat_possible": 226.695,
-    "stop_pct": 7,
-    "heure_achat_NY": "09:30",
-    "plus_haut_ensuite_pct": 0.99,
-    "heure_plus_haut_NY": "11:45",
-    "plus_bas_ensuite_pct": -1.65,
-    "heure_plus_bas_NY": "09:45",
-    "garde_jusqu_au_bilan_pct": -0.99,
-    "vente_a_objectif_pct": {
-     "+3%": -0.99,
-     "+5%": -0.99,
-     "+8%": -0.99,
-     "+12%": -0.99
-    },
-    "sorties_touchees": [],
-    "prix_marche": 716.89,
-    "marche_pct": 1.45
-   },
-   "verdict": "achat neutre",
-   "trade": {
-    "these_d_achat": "Acheter 5 actions vers 226,04 $, soit 1 130,20 $, après confirmation de la vente d’IEF, sans dépasser 230 $ par action. Chiffre d’affaires de 3,07 Md$ contre 3,03 Md$ attendus, prévisions relevées et maintien près du sommet de séance. Malgré une extension de 1,54 ATR et une légère sous-performance face au SPY depuis l’ouverture, une poursuite de la réévaluation post-résultats reste défendable. Confiance : 6/10. Horizon : 7 séances. Stop initial à 210,22 $, à recalculer à 7 % sous le prix effecti",
-    "resultat_reel_pct": 0.15,
-    "marche_pendant_ce_temps_pct": 1.48,
-    "prix_marche_entree": 716.73,
-    "t_entree": "2026-12-17T18:39:17.334649+00:00",
-    "defendu_par": [
-     "claude",
-     "gpt"
-    ],
-    "confiance": 7,
-    "raison_sortie": "Vendre les 5 actions avant les achats : depuis l’ouverture, CTAS recule de 0,05 % alors que le SPY gagne 1,31 %, ce qui confirme le critère de sortie."
-   },
-   "cause": "La dérive post-résultats n'a pas eu lieu : -0,41 % dans un marché à +1,15 %. Hypothèse : les analystes relèvent leurs objectifs mais restent neutres ou très en dessous du cours de 226 $ (Citi 186 $, Bernstein 205 $, Deutsche Bank 240 $ en « conserver »), ce qui plafonne la réévaluation.",
-   "certitude": "hypothèse",
-   "type": "analystes",
-   "preuves": [
-    {
-     "titre": "Wall Street Analysts Update Price Targets for Cintas Corporation",
-     "date": "2026-12-18T19:03:22Z",
-     "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-cintas-to-205-from-200-ce7850d2db8df126",
-     "connue_au_moment_du_choix": false
-    },
-    {
-     "titre": "Citigroup Adjusts Price Target on Cintas to $186 From $181",
-     "date": "2026-12-18T14:32:16Z",
-     "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-cintas-to-186-from-181-ce7850d2d889f424",
-     "connue_au_moment_du_choix": false
-    },
-    {
-     "titre": "Deutsche Bank Adjusts Cintas Price Target to $240 From $227, Maintains Hold Rating",
-     "date": "2026-12-18T13:01:53Z",
-     "url": "https://www.marketscreener.com/news/deutsche-bank-adjusts-cintas-price-target-to-240-from-227-maintains-hold-rating-ce7850d2d98ff623",
-     "connue_au_moment_du_choix": false
-    }
-   ],
-   "signal_a_reperer": "Le jour même de résultats supérieurs aux attentes avec prévisions relevées, le titre ne battait déjà pas le SPY depuis l'ouverture, et les objectifs d'analystes restaient sous le cours ou en neutre.",
-   "achat_et_vente": "Pas d'achat à faire le 18 : +0,99 % au mieux, -0,99 % en fin de séance contre +1,45 % pour le marché. La thèse ne s'est pas vérifiée (+0,15 % réel contre +1,48 %). La sortie sur le critère fixé la veille, deux séances de sous-performance, était la bonne.",
-   "erreur_de_raisonnement": "Le desk a acheté une dérive post-résultats alors qu'il notait lui-même une sous-performance face au SPY et une extension de 1,54 ATR, sur un écart de chiffre d'affaires modeste (3,07 contre 3,03 Md$). La discipline de sortie a en revanche été bien appliquée.",
-   "suite": {
-    "seances_suivies": 0,
-    "clotures_pct": {
-     "J+0": -0.99
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": -2.44
-    },
-    "plus_haut_pct": 0.99,
-    "plus_bas_pct": -1.65,
-    "vente_a_objectif_pct": {
-     "+3%": -0.99,
-     "+5%": -0.99,
-     "+8%": -0.99,
-     "+12%": -0.99
-    },
-    "verdict": "bonne abstention"
-   }
-  },
-  {
-   "jour": "2026-12-18",
-   "symbol": "PEP",
-   "statut": "vendu aujourd'hui",
-   "prix_vu": 140.54,
-   "variation_jour_pct": 2.1,
-   "simulation": {
-    "prix_achat_possible": 141.3,
-    "stop_pct": 7,
-    "heure_achat_NY": "11:45",
-    "plus_haut_ensuite_pct": 0.2,
-    "heure_plus_haut_NY": "11:45",
-    "plus_bas_ensuite_pct": -1.79,
-    "heure_plus_bas_NY": "15:15",
-    "garde_jusqu_au_bilan_pct": -1.35,
-    "vente_a_objectif_pct": {
-     "+3%": -1.35,
-     "+5%": -1.35,
-     "+8%": -1.35,
-     "+12%": -1.35
-    },
-    "sorties_touchees": [],
-    "prix_marche": 727.38,
-    "marche_pct": -0.01
-   },
-   "verdict": "achat neutre",
-   "trade": {
-    "these_d_achat": "Achat de 8 actions autour de 140,5 $ (environ 1 124 $, sous le plafond de 12 %), accord des deux analyses. Elliott accentue la pression (news de ce matin) et BofA relève son objectif à 153 $ ; le titre gagne 2,14 % depuis l'ouverture contre 1,27 % pour le SPY, avec un volume de 1,83 fois la normale et une extension encore modérée. Risques reconnus : BofA reste neutre, une campagne activiste se joue sur des mois, et la hausse du jour peut déjà intégrer la nouvelle.",
-    "resultat_reel_pct": -1.19,
-    "marche_pendant_ce_temps_pct": -0.01,
-    "prix_marche_entree": 727.38,
-    "t_entree": "2026-12-18T16:32:12.263092+00:00",
-    "defendu_par": [
-     "claude",
-     "gpt"
-    ],
-    "confiance": 6,
-    "raison_sortie": "Vendre la totalité des 8 actions (environ 1 111 $, perte d'environ 1,2 %). La dégradation de BTIG à Neutre à 20h02 UTC, le reflux depuis 141,58 $ et la sous-performance face au SPY depuis l'ouverture "
-   },
-   "cause": "La hausse du jour (+2,1 %, volume 1,8 fois la normale) suit la news d'avant-ouverture sur la pression accrue d'Elliott, relayée par l'objectif BofA porté à 153 $. Le reflux a commencé dès 11h45 NY, bien avant la dégradation de BTIG publiée à 20h02 UTC, qui ne coïncide qu'avec le point bas.",
-   "certitude": "confirmée",
-   "type": "analystes",
-   "preuves": [
-    {
-     "titre": "Activist Investor Elliott Investment Management Increases Pressure on PepsiCo",
-     "date": "2026-12-18T11:32:13Z",
-     "url": "https://www.marketscreener.com/news/pepsico-facing-fresh-pressure-by-elliot-investment-management-over-lagging-share-price-ce7850ddd08af123",
-     "connue_au_moment_du_choix": true
-    },
-    {
-     "titre": "BofA Securities Adjusts PepsiCo Price Target to $153",
-     "date": "2026-12-18T16:02:24Z",
-     "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-pepsico-price-target-to-153-from-145-maintains-neutral-rating-ce7850d2d880f22c",
-     "connue_au_moment_du_choix": true
-    },
-    {
-     "titre": "BTIG Downgrades PepsiCo to Neutral",
-     "date": "2026-12-18T20:02:00Z",
-     "url": "https://de.marketscreener.com/boerse-nachrichten/pepsico-inc-btig-senkt-seine-meinung-und-wechselt-zu-neutral-ce7850d2d98df424",
-     "connue_au_moment_du_choix": false
-    }
-   ],
-   "signal_a_reperer": "Une news activiste sortie avant l'ouverture avec +2 % déjà faits à midi, et des analystes qui restent neutres (BofA) ou viennent de dégrader (Piper Sandler le 16/12, PEP-7) : le mouvement du jour est consommé.",
-   "achat_et_vente": "Le gain était accessible à l'ouverture, pas à 11h45 : l'entrée à 141,30 $ s'est faite au plus haut (+0,2 % au mieux, -1,35 % en fin de séance). Il ne fallait pas acheter si tard une thèse qui se joue en semaines. La sortie à -1,19 % limite la casse, sans que la thèse activiste soit invalidée.",
-   "erreur_de_raisonnement": "Le desk a listé les bons risques (BofA neutre, campagne sur des mois, hausse déjà intégrée) puis les a ignorés en achetant le sommet de séance sur un horizon de 7 jours. Revendre quatre heures plus tard confirme que l'horizon de la thèse ne correspondait pas à celui du desk.",
-   "suite": {
-    "seances_suivies": 0,
-    "clotures_pct": {
-     "J+0": -1.35
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": -1.34
-    },
-    "plus_haut_pct": 0.2,
-    "plus_bas_pct": -1.79,
-    "vente_a_objectif_pct": {
-     "+3%": -1.35,
-     "+5%": -1.35,
-     "+8%": -1.35,
-     "+12%": -1.35
-    },
-    "verdict": "sans enjeu"
-   }
-  },
-  {
-   "jour": "2026-12-18",
-   "symbol": "TSLA",
-   "statut": "en portefeuille",
-   "prix_vu": 364.76,
-   "variation_jour_pct": 4.68,
-   "simulation": {
-    "prix_achat_possible": 375.46,
-    "stop_pct": 7,
-    "heure_achat_NY": "09:30",
-    "plus_haut_ensuite_pct": 4.89,
-    "heure_plus_haut_NY": "15:45",
-    "plus_bas_ensuite_pct": -0.18,
-    "heure_plus_bas_NY": "09:30",
-    "garde_jusqu_au_bilan_pct": 4.79,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": 4.79,
-     "+8%": 4.79,
-     "+12%": 4.79
-    },
-    "sorties_touchees": [
-     "+3%"
-    ],
-    "prix_marche": 716.89,
-    "marche_pct": 1.45
-   },
-   "verdict": "bon achat",
-   "trade": {
-    "these_d_achat": "Seul titre retenu par les deux positions, au même poids : l'approbation de la conduite assistée à l'échelle de l'UE est un catalyseur identifiable, et le titre gagne 2,2 % dans un marché en baisse. Le risque est reconnu des deux côtés : la news date d'hier, le titre a reflué de 379 à 370, et un « sell the news » ou un gap d'ouverture défavorable reste possible. La taille est donc limitée à 12 %, avec un stop-loss à 7 % sur le prix d'exécution et un horizon de 5 séances.",
-    "resultat_reel_pct": 7.87,
-    "marche_pendant_ce_temps_pct": 5.11,
-    "prix_marche_entree": 691.97,
-    "t_entree": "2026-12-16T14:23:22.164975+00:00",
-    "defendu_par": [
-     "claude",
-     "gpt"
-    ],
-    "confiance": 6,
-    "raison_sortie": null
-   },
-   "cause": "Aucune news du jour n'explique les +4,68 % : l'accident du Cybercab est négatif et l'ajustement d'objectif de Seaport est marginal. Hypothèse : séance d'appétit pour le risque sur les valeurs à fort bêta (RGTI +17 %, QBTS +12 %, IONQ +11 %, APP +9 %, RKLB +5,6 %), que TSLA a suivie en amplifiant un marché à +1,15 %.",
-   "certitude": "hypothèse",
-   "type": "marche_general",
-   "preuves": [],
-   "signal_a_reperer": "Un titre à fort bêta qui tient son plus haut et bat le SPY depuis l'ouverture malgré une news négative (TSLA-1), pendant que tout le compartiment spéculatif monte.",
-   "achat_et_vente": "Bon achat : +7,87 % réel contre +5,11 % pour le marché, et encore +4,79 % depuis l'ouverture du 18, avec un plus haut à 15h45. Garder avec le filet de 4 % sous le plus haut. Sortir si le filet est touché, si les incidents Cybercab entraînent une enquête ou une suspension, ou si le titre retombe sous le SPY deux séances de suite.",
-   "erreur_de_raisonnement": "Le résultat est bon mais la cause n'est pas celle de la thèse : l'approbation européenne avait déjà un jour à l'achat, et le gain vient surtout du bêta dans un marché en hausse, ce que le desk a reconnu le 17. Le dimensionnement et le filet étaient corrects ; il ne faut pas mettre ce gain au crédit du catalyseur réglementaire.",
-   "suite": {
-    "seances_suivies": 0,
-    "clotures_pct": {
-     "J+0": 4.79
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": 3.34
-    },
-    "plus_haut_pct": 4.89,
-    "plus_bas_pct": -0.18,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": 4.79,
-     "+8%": 4.79,
-     "+12%": 4.79
-    },
-    "verdict": "occasion ratée"
-   }
-  },
-  {
-   "jour": "2026-12-18",
-   "symbol": "CTRI",
-   "statut": "en portefeuille",
-   "prix_vu": 23.92,
-   "variation_jour_pct": 1.95,
-   "simulation": {
-    "prix_achat_possible": 24.61,
-    "stop_pct": 7,
-    "heure_achat_NY": "09:30",
-    "plus_haut_ensuite_pct": 3.13,
-    "heure_plus_haut_NY": "15:30",
-    "plus_bas_ensuite_pct": 0.0,
-    "heure_plus_bas_NY": "09:30",
-    "garde_jusqu_au_bilan_pct": 1.75,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": 1.75,
-     "+8%": 1.75,
-     "+12%": 1.75
-    },
-    "sorties_touchees": [
-     "+3%"
-    ],
-    "prix_marche": 716.89,
-    "marche_pct": 1.45
-   },
-   "verdict": "achat neutre",
-   "trade": {
-    "these_d_achat": "Acheter 42 actions vers 23,875 $ (environ 1 003 $), stop à 7 % vers 22,20 $. Les deux positions s'accordent : volume 2,6x, +7,3 % depuis l'ouverture, cours au plus haut du jour pour 0,96 ATR. Taille limitée à 10 % : pas de news propre, +12 % en cinq séances, résistance proche vers 24,18 $ et thème électricité déjà porté par FRVO. Horizon 5 jours.",
-    "resultat_reel_pct": 4.68,
-    "marche_pendant_ce_temps_pct": 4.3,
-    "prix_marche_entree": 697.32,
-    "t_entree": "2026-12-16T19:01:37.307281+00:00",
-    "defendu_par": [
-     "claude",
-     "gpt"
-    ],
-    "confiance": 6,
-    "raison_sortie": null
-   },
-   "cause": "Aucune news fournie pour ce titre. Sa hausse de +1,95 % suit un marché porteur (SPY +1,15 % sur la journée, +1,45 % depuis l'ouverture) ; le relèvement UBS du 14/12 cité par le comité ne figure pas au dossier et ne peut pas être vérifié ici.",
-   "certitude": "hypothèse",
-   "type": "marche_general",
-   "preuves": [],
-   "signal_a_reperer": "Aucun signal propre visible avant : le titre tenait simplement au-dessus de l'ancienne résistance de 24,18 $ dans un marché en hausse.",
-   "achat_et_vente": "La thèse technique (cassure à fort volume) n'est pas démentie, mais le gain de +4,68 % depuis l'entrée est presque entièrement celui du marché (+4,3 %). Garder avec le filet vers 24,30 $ et sortir sur clôture sous 24,18 $. Ce jour-là, un objectif de +3 % depuis l'ouverture était touché (plus haut +3,13 % à 15h30) et valait mieux que garder jusqu'au bilan (+1,75 %).",
-   "erreur_de_raisonnement": "Le raisonnement d'entrée était prudent et correct (taille limitée, pas de news propre). L'erreur à éviter est de lire ce gain comme une preuve de la thèse : le titre fait à peine mieux que le SPY, c'est du bêta.",
-   "suite": {
-    "seances_suivies": 0,
-    "clotures_pct": {
-     "J+0": 1.75
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": 0.3
-    },
-    "plus_haut_pct": 3.13,
-    "plus_bas_pct": 0.0,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": 1.75,
-     "+8%": 1.75,
-     "+12%": 1.75
-    },
-    "verdict": "sans enjeu"
-   }
-  },
-  {
-   "jour": "2026-12-18",
-   "symbol": "KMX",
-   "statut": "en portefeuille",
-   "prix_vu": 59.18,
-   "variation_jour_pct": 7.1,
-   "simulation": {
-    "prix_achat_possible": 58.63,
-    "stop_pct": 7,
-    "heure_achat_NY": "09:30",
-    "plus_haut_ensuite_pct": 4.96,
-    "heure_plus_haut_NY": "11:45",
-    "plus_bas_ensuite_pct": -0.39,
-    "heure_plus_bas_NY": "09:30",
-    "garde_jusqu_au_bilan_pct": 2.78,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": 2.78,
-     "+8%": 2.78,
-     "+12%": 2.78
-    },
-    "sorties_touchees": [
-     "+3%"
-    ],
-    "prix_marche": 716.89,
-    "marche_pct": 1.45
-   },
-   "verdict": "achat neutre",
-   "trade": {
-    "these_d_achat": "Acheter au maximum 19 actions après exécution de la vente de MRK, avec une limite impérative de 57,95 $ et sous réserve de conserver au moins 15 % de cash. JPMorgan et UBS relèvent simultanément leurs recommandations après les résultats trimestriels, avec un volume précédent de 2,57 fois la normale et un cours proche du sommet de 20 séances. La hausse préalable de 11,81 % impose de ne pas poursuivre un gap excessif : aucune exécution au-dessus de la limite, réexamen en séance si nécessaire. Hori",
-    "resultat_reel_pct": 1.82,
-    "marche_pendant_ce_temps_pct": 1.45,
-    "prix_marche_entree": 716.89,
-    "t_entree": "2026-12-18T14:18:08.991766+00:00",
-    "defendu_par": [
-     "claude",
-     "gpt"
-    ],
-    "confiance": 6,
-    "raison_sortie": null
-   },
-   "cause": "Double relèvement JPMorgan (Surpondérer, objectif 70 $) et UBS (Achat) publié avant l'ouverture, au lendemain de résultats trimestriels supérieurs aux attentes. L'essentiel des +7,1 % du jour s'est fait dans le gap d'ouverture ; en séance, le titre n'a ajouté que +2,78 %.",
-   "certitude": "confirmée",
-   "type": "analystes",
-   "preuves": [
-    {
-     "titre": "JPMorgan and UBS Upgrade CarMax to Buy/Overweight",
-     "date": "2026-12-18T12:32:45Z",
-     "url": "https://www.marketscreener.com/news/jpmorgan-upgrades-carmax-to-overweight-from-neutral-price-target-is-70-ce7850ddd08cff26",
-     "connue_au_moment_du_choix": true
-    },
-    {
-     "titre": "CarMax Reports Third Quarter Fiscal 2027 Results",
-     "date": "2026-12-17T19:02:46Z",
-     "url": "https://stockanalysis.com/stocks/kmx/",
-     "connue_au_moment_du_choix": true
-    }
-   ],
-   "signal_a_reperer": "Deux relèvements simultanés de grandes banques en pré-ouverture, le lendemain de résultats battus, avec un volume de 2,6 fois la normale la veille.",
-   "achat_et_vente": "Acheté à l'ouverture (58,63 $), le titre touchait +3 % et culminait à +4,96 % à 11h45, avant de finir à +2,78 %. La thèse est vérifiée, mais le gain réel du desk (+1,82 % contre +1,45 % pour le marché) reste mince. Garder avec le filet de 5 % et sortir si le titre referme le gap sous environ 58,4 $.",
-   "erreur_de_raisonnement": "Le raisonnement était juste, et la crainte d'un gap déjà payé s'est confirmée : la hausse d'avant l'ouverture n'était pas accessible. Le prix vu (59,18 $) dépasse la limite « impérative » de 57,95 $ : si l'exécution s'est faite à ce niveau, la discipline de prix n'a pas été tenue.",
-   "suite": {
-    "seances_suivies": 0,
-    "clotures_pct": {
-     "J+0": 2.78
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": 1.33
-    },
-    "plus_haut_pct": 4.96,
-    "plus_bas_pct": -0.39,
-    "vente_a_objectif_pct": {
-     "+3%": 3.0,
-     "+5%": 2.78,
-     "+8%": 2.78,
-     "+12%": 2.78
-    },
-    "verdict": "sans enjeu"
-   }
-  },
-  {
-   "jour": "2026-12-18",
-   "symbol": "CORZ",
-   "statut": "en portefeuille",
-   "prix_vu": 11.91,
-   "variation_jour_pct": 8.14,
-   "simulation": {
-    "prix_achat_possible": 11.98,
-    "stop_pct": 7,
-    "heure_achat_NY": "13:00",
-    "plus_haut_ensuite_pct": 0.42,
-    "heure_plus_haut_NY": "13:00",
-    "plus_bas_ensuite_pct": -1.75,
-    "heure_plus_bas_NY": "14:30",
-    "garde_jusqu_au_bilan_pct": -0.08,
-    "vente_a_objectif_pct": {
-     "+3%": -0.08,
-     "+5%": -0.08,
-     "+8%": -0.08,
-     "+12%": -0.08
-    },
-    "sorties_touchees": [],
-    "prix_marche": 725.995,
-    "marche_pct": 0.18
-   },
-   "verdict": "achat neutre",
-   "trade": {
-    "these_d_achat": "Acheter jusqu’à 87 actions à 11,87 $ maximum, sur un horizon de cinq séances. Le feu vert d’ERCOT pour 300 MW à Pecos lève un obstacle concret, mais le titre reste en baisse de 15,7 % sur vingt séances.",
-    "resultat_reel_pct": 0.5,
-    "marche_pendant_ce_temps_pct": 0.18,
-    "prix_marche_entree": 725.995,
-    "t_entree": "2026-12-18T17:46:18.309636+00:00",
-    "defendu_par": [
-     "claude",
-     "gpt"
-    ],
-    "confiance": 6,
-    "raison_sortie": null
-   },
-   "cause": "Feu vert d'ERCOT pour 300 MW en charge de base à Pecos, annoncé la veille après clôture, suivi de +8,14 % le lendemain. Mais les comparables sans cette news montent autant (WULF +8,82 %, CRWV +8,49 %), donc la part propre à l'annonce n'est pas isolable.",
-   "certitude": "hypothèse",
-   "type": "reglementation",
-   "preuves": [
-    {
-     "titre": "Core Scientific Receives ERCOT Approval for 300 MW Base Load at Pecos Facility",
-     "date": "2026-12-17T23:02:02Z",
-     "url": "https://www.fidelity.com/news/article/default/202612171729PRIMZONEFULLFEED9898623",
-     "connue_au_moment_du_choix": true
-    }
-   ],
-   "signal_a_reperer": "Annonce réglementaire publiée après clôture la veille, à exploiter dès l'ouverture en vérifiant si les comparables (WULF, CRWV) montent autant sans news.",
-   "achat_et_vente": "Il fallait acheter à l'ouverture : à 13h (11,98 $), le mouvement était fini, avec un plus haut à +0,42 %, un creux à -1,75 % et un bilan à -0,08 %. La thèse n'est ni validée ni invalidée, le desk est à +0,5 %. Garder sur l'horizon de 5 séances avec le stop de 7 %, et sortir si le titre décroche alors que WULF et CRWV tiennent.",
-   "erreur_de_raisonnement": "Le catalyseur était bien identifié et la taille limitée était justifiée. Mais la news datait de la veille au soir et l'entrée s'est faite à la mi-séance, après +6,8 % depuis l'ouverture. Le desk n'a pas distingué non plus l'effet de la news de la hausse de tout le groupe à fort bêta.",
-   "suite": {
-    "seances_suivies": 0,
-    "clotures_pct": {
-     "J+0": -0.08
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": -0.26
-    },
-    "plus_haut_pct": 0.42,
-    "plus_bas_pct": -1.75,
-    "vente_a_objectif_pct": {
-     "+3%": -0.08,
-     "+5%": -0.08,
-     "+8%": -0.08,
-     "+12%": -0.08
-    },
-    "verdict": "sans enjeu"
-   }
-  },
-  {
-   "jour": "2026-12-18",
-   "symbol": "RKLB",
-   "statut": "en portefeuille",
-   "prix_vu": 59.4744,
-   "variation_jour_pct": 5.62,
-   "simulation": {
-    "prix_achat_possible": 59.63,
-    "stop_pct": 7,
-    "heure_achat_NY": "15:30",
-    "plus_haut_ensuite_pct": 0.91,
-    "heure_plus_haut_NY": "15:45",
-    "plus_bas_ensuite_pct": -0.15,
-    "heure_plus_bas_NY": "15:30",
-    "garde_jusqu_au_bilan_pct": 0.52,
-    "vente_a_objectif_pct": {
-     "+3%": 0.52,
-     "+5%": 0.52,
-     "+8%": 0.52,
-     "+12%": 0.52
-    },
-    "sorties_touchees": [],
-    "prix_marche": 726.55,
-    "marche_pct": 0.1
-   },
-   "verdict": "achat neutre",
-   "trade": {
-    "these_d_achat": "Acheter 18 actions vers 59,7 $ (environ 1 075 $), financé par la seule vente de PEP. Catalyseur : première mission réussie du contrat Space Force de 266 M$ (communiqué de 19h01 UTC). Le titre gagne 7,9 % depuis l'ouverture contre 1,35 % pour le SPY, avec un volume relatif de 1,73 et une extension limitée à 0,71 ATR, à 3 % sous le plus haut de 20 séances. Réserves partagées : contrat déjà acquis, hausse en partie antérieure au communiqué et peut-être liée au bêta du jour, volatilité élevée, entré",
-    "resultat_reel_pct": 0.78,
-    "marche_pendant_ce_temps_pct": 0.1,
-    "prix_marche_entree": 726.55,
-    "t_entree": "2026-12-18T20:23:11.648279+00:00",
-    "defendu_par": [
-     "claude",
-     "gpt"
-    ],
-    "confiance": 6,
-    "raison_sortie": null
-   },
-   "cause": "Le communiqué sur la première mission du contrat Space Force n'est sorti qu'à 14h01 NY, alors que l'essentiel de la hausse était déjà fait : il ne peut donc pas l'expliquer. Le mouvement ressemble surtout au rallye des valeurs à fort bêta du jour (IONQ +10,9 %, QBTS +12 %, CRWV +8,5 %), peut-être aidé par la finalisation du rachat d'Iridium la veille.",
-   "certitude": "hypothèse",
-   "type": "marche_general",
-   "preuves": [
-    {
-     "titre": "Rocket Lab Completes First Mission Under $266 Million U.S. Space Force Contract",
-     "date": "2026-12-18T19:01:48Z",
-     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424590/0/en/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-s-space-force.html",
-     "connue_au_moment_du_choix": true
-    },
-    {
-     "titre": "Rocket Lab Completes Acquisition of Iridium Communications",
-     "date": "2026-12-17T19:02:12Z",
-     "url": "https://www.newswire.ca/news-releases/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations-831292880.html",
-     "connue_au_moment_du_choix": true
-    }
-   ],
-   "signal_a_reperer": "Dès la matinée, un titre à fort bêta qui surperforme nettement le SPY aux côtés de tout le panier spéculatif, sans news propre du jour : c'est du bêta, pas un catalyseur.",
-   "achat_et_vente": "L'achat à 15h30 (59,63 $) arrivait après le mouvement : plus haut à +0,91 %, bilan à +0,52 %, aucun objectif touché. La thèse du catalyseur opérationnel n'est pas vérifiée à ce stade. Garder avec le stop de 7 %, mais sortir si le panier à fort bêta se retourne ou si le titre repasse sous le niveau d'avant communiqué.",
-   "erreur_de_raisonnement": "Le comité avait bien vu les réserves (contrat déjà connu, hausse antérieure au communiqué, bêta du jour) et a réduit la taille, ce qui était cohérent. Mais il a quand même attribué à la news un mouvement qui la précédait, ce qui revient à acheter une hausse déjà faite en fin de séance.",
-   "suite": {
-    "seances_suivies": 0,
-    "clotures_pct": {
-     "J+0": 0.52
-    },
-    "clotures_moins_marche_pct": {
-     "J+0": 0.42
-    },
-    "plus_haut_pct": 0.91,
-    "plus_bas_pct": -0.15,
-    "vente_a_objectif_pct": {
-     "+3%": 0.52,
-     "+5%": 0.52,
-     "+8%": 0.52,
-     "+12%": 0.52
-    },
-    "verdict": "sans enjeu"
-   }
-  },
   {
    "jour": "2026-12-18",
    "symbol": "COCO",
@@ -11766,22 +10521,24 @@ window.TRADING_DATA = {
    "achat_et_vente": "Un achat à 11h30 (63,75 $) n'aurait rien donné : plus haut à +1,85 % un quart d'heure plus tard, puis repli jusqu'à -1,72 % et bilan à -1,2 %. L'abstention n'a rien coûté. Ce type de news s'achète à l'ouverture ou pas du tout.",
    "erreur_de_raisonnement": "L'analyste qui proposait l'achat avait bien repéré le catalyseur, mais trop tard dans la séance et malgré un volume faible qu'il signalait lui-même. L'abstention du comité, née d'un désaccord, a été la bonne issue.",
    "suite": {
-    "seances_suivies": 0,
+    "seances_suivies": 1,
     "clotures_pct": {
-     "J+0": -1.2
+     "J+0": -1.2,
+     "J+1": -13.55
     },
     "clotures_moins_marche_pct": {
-     "J+0": -1.38
+     "J+0": -1.38,
+     "J+1": -14.31
     },
     "plus_haut_pct": 1.85,
-    "plus_bas_pct": -1.72,
+    "plus_bas_pct": -14.01,
     "vente_a_objectif_pct": {
-     "+3%": -1.2,
-     "+5%": -1.2,
-     "+8%": -1.2,
-     "+12%": -1.2
+     "+3%": -7.0,
+     "+5%": -7.0,
+     "+8%": -7.0,
+     "+12%": -7.0
     },
-    "verdict": "sans enjeu"
+    "verdict": "bonne abstention"
    }
   },
   {
@@ -11825,20 +10582,22 @@ window.TRADING_DATA = {
    "achat_et_vente": "Un achat à 11h30 (21,26 $) aurait été sans intérêt : plus haut à +0,24 %, bilan à -0,71 %, aucun objectif touché. Il n'y avait pas lieu d'acheter, et l'abstention n'a rien coûté.",
    "erreur_de_raisonnement": "L'analyste qui proposait l'achat a pris un rachat d'actions, catalyseur lent, pour un moteur de swing à 5 jours. La hausse était surtout celle du marché et s'est arrêtée dès l'entrée envisagée.",
    "suite": {
-    "seances_suivies": 0,
+    "seances_suivies": 1,
     "clotures_pct": {
-     "J+0": -0.71
+     "J+0": -0.71,
+     "J+1": -0.38
     },
     "clotures_moins_marche_pct": {
-     "J+0": -0.89
+     "J+0": -0.89,
+     "J+1": -1.14
     },
     "plus_haut_pct": 0.24,
-    "plus_bas_pct": -0.87,
+    "plus_bas_pct": -1.76,
     "vente_a_objectif_pct": {
-     "+3%": -0.71,
-     "+5%": -0.71,
-     "+8%": -0.71,
-     "+12%": -0.71
+     "+3%": -0.38,
+     "+5%": -0.38,
+     "+8%": -0.38,
+     "+12%": -0.38
     },
     "verdict": "sans enjeu"
    }
@@ -11884,22 +10643,24 @@ window.TRADING_DATA = {
    "achat_et_vente": "Non : quand la garde l'a vu (15h10 NY), le mouvement était fait. Un achat à 14,245 oscillait entre +1,86 % et -1,72 % et finissait à -1,72 %. Pour jouer ce type de dossier, il faut le voir le matin, pas en fin de séance.",
    "erreur_de_raisonnement": "Pas d'erreur du desk : le titre a été repéré trop tard et ne pas le poursuivre à +56 % ne coûtait rien. Seule amélioration possible : surveiller les IPO récentes dès l'ouverture.",
    "suite": {
-    "seances_suivies": 0,
+    "seances_suivies": 1,
     "clotures_pct": {
-     "J+0": -1.72
+     "J+0": -1.72,
+     "J+1": -23.31
     },
     "clotures_moins_marche_pct": {
-     "J+0": -1.78
+     "J+0": -1.78,
+     "J+1": -23.96
     },
-    "plus_haut_pct": 1.86,
-    "plus_bas_pct": -1.72,
+    "plus_haut_pct": 17.73,
+    "plus_bas_pct": -23.31,
     "vente_a_objectif_pct": {
-     "+3%": -1.72,
-     "+5%": -1.72,
-     "+8%": -1.72,
-     "+12%": -1.72
+     "+3%": 11.09,
+     "+5%": 11.09,
+     "+8%": 11.09,
+     "+12%": -7.0
     },
-    "verdict": "sans enjeu"
+    "verdict": "occasion ratée"
    }
   },
   {
@@ -11948,12 +10709,14 @@ window.TRADING_DATA = {
    "achat_et_vente": "Il ne fallait pas acheter. Une entrée à 31,05 à 9h45 ne montait que de +1,38 % avant de glisser à -7,42 % à 13h30, stop touché à -7 %. Pas de rebond à jouer le jour d'un avertissement sur résultats.",
    "erreur_de_raisonnement": "Aucune : l'abstention était la bonne décision, même avec le SPY à +1,3 % ensuite. La news produit MOVEit (PRGS-2) ne pesait rien face à l'avertissement.",
    "suite": {
-    "seances_suivies": 0,
+    "seances_suivies": 1,
     "clotures_pct": {
-     "J+0": -6.31
+     "J+0": -6.31,
+     "J+1": -4.94
     },
     "clotures_moins_marche_pct": {
-     "J+0": -7.59
+     "J+0": -7.59,
+     "J+1": -6.81
     },
     "plus_haut_pct": 1.38,
     "plus_bas_pct": -7.42,
@@ -12009,22 +10772,24 @@ window.TRADING_DATA = {
    "achat_et_vente": "Pas d'intérêt. Un achat à 8,925 à 14h15 NY descendait à -5,66 % puis touchait à peine +3,08 %, pour finir à -1,06 %. Seul un objectif court à +3 % était payé, avec un risque disproportionné.",
    "erreur_de_raisonnement": "Pas d'erreur : le titre a été vu tard, après l'essentiel de la baisse, et le rebond était trop mince pour valoir le risque juridique.",
    "suite": {
-    "seances_suivies": 0,
+    "seances_suivies": 1,
     "clotures_pct": {
-     "J+0": -1.06
+     "J+0": -1.06,
+     "J+1": -4.71
     },
     "clotures_moins_marche_pct": {
-     "J+0": -1.22
+     "J+0": -1.22,
+     "J+1": -5.45
     },
     "plus_haut_pct": 3.08,
-    "plus_bas_pct": -5.66,
+    "plus_bas_pct": -7.79,
     "vente_a_objectif_pct": {
      "+3%": 3.0,
-     "+5%": -1.06,
-     "+8%": -1.06,
-     "+12%": -1.06
+     "+5%": -7.0,
+     "+8%": -7.0,
+     "+12%": -7.0
     },
-    "verdict": "sans enjeu"
+    "verdict": "bonne abstention"
    }
   },
   {
@@ -12065,20 +10830,22 @@ window.TRADING_DATA = {
    "achat_et_vente": "Oui, il fallait acheter dès le repérage à 10h NY vers 12,00. Le titre n'est jamais repassé sous le prix d'entrée, a atteint +10,67 % à 15h45 et finissait à +10,25 %. Garder jusqu'à la clôture ou sortir à +8 % donnait le meilleur résultat, et l'objectif +12 % n'a pas été touché.",
    "erreur_de_raisonnement": "Le titre a été vu par la garde mais jamais porté en réunion. L'absence de news a sans doute fait écarter le dossier, alors que la hausse synchronisée du secteur était en soi le signal.",
    "suite": {
-    "seances_suivies": 0,
+    "seances_suivies": 1,
     "clotures_pct": {
-     "J+0": 10.25
+     "J+0": 10.25,
+     "J+1": 6.58
     },
     "clotures_moins_marche_pct": {
-     "J+0": 8.98
+     "J+0": 8.98,
+     "J+1": 4.72
     },
-    "plus_haut_pct": 10.67,
+    "plus_haut_pct": 13.92,
     "plus_bas_pct": 0.0,
     "vente_a_objectif_pct": {
      "+3%": 3.0,
      "+5%": 5.0,
      "+8%": 8.0,
-     "+12%": 10.25
+     "+12%": 12.08
     },
     "verdict": "occasion ratée"
    }
@@ -12129,12 +10896,14 @@ window.TRADING_DATA = {
    "achat_et_vente": "Il ne fallait pas acheter. Une entrée à 7,90 à 9h45 plongeait à -15,06 % dès 10h45, stop touché à -7 %. Le rebond de +5,57 % à 14h45 venait après la sortie. Un rebond ne se jouait qu'après stabilisation en fin de matinée, pas dans le premier quart d'heure.",
    "erreur_de_raisonnement": "Aucune : s'abstenir était juste. Les mandats de conseil positifs (PWP-2, PWP-3) ne compensaient pas le départ des équipes.",
    "suite": {
-    "seances_suivies": 0,
+    "seances_suivies": 1,
     "clotures_pct": {
-     "J+0": -0.13
+     "J+0": -0.13,
+     "J+1": -0.89
     },
     "clotures_moins_marche_pct": {
-     "J+0": -1.41
+     "J+0": -1.41,
+     "J+1": -2.76
     },
     "plus_haut_pct": 5.57,
     "plus_bas_pct": -15.06,
@@ -12191,20 +10960,22 @@ window.TRADING_DATA = {
    "achat_et_vente": "Oui, même à 11h30 NY à 64,35. Le creux n'a été que de -0,69 %, le plus haut de +6,08 % à 15h45, et le titre finissait à +4,9 %. L'objectif +5 % était touché, et viser plus haut ramenait à +4,9 % en clôture.",
    "erreur_de_raisonnement": "Le scanner l'a signalé mais les analystes ne l'ont pas proposé. La news produit faible a probablement fait juger le dossier sans catalyseur, alors que la force du secteur entier suffisait à justifier une entrée.",
    "suite": {
-    "seances_suivies": 0,
+    "seances_suivies": 1,
     "clotures_pct": {
-     "J+0": 4.9
+     "J+0": 4.9,
+     "J+1": 4.1
     },
     "clotures_moins_marche_pct": {
-     "J+0": 4.72
+     "J+0": 4.72,
+     "J+1": 3.34
     },
-    "plus_haut_pct": 6.08,
+    "plus_haut_pct": 6.96,
     "plus_bas_pct": -0.69,
     "vente_a_objectif_pct": {
      "+3%": 3.23,
      "+5%": 5.0,
-     "+8%": 4.9,
-     "+12%": 4.9
+     "+8%": 4.1,
+     "+12%": 4.1
     },
     "verdict": "occasion ratée"
    }
@@ -12264,22 +11035,24 @@ window.TRADING_DATA = {
    "achat_et_vente": "Le desk ne l'a vue qu'à 15h32 NY, quand l'essentiel des +12 % était déjà fait. Un achat à 15h45 (148,49) donnait encore +4,45 % au bilan : l'objectif +3 % était touché, garder jusqu'au bilan faisait mieux. Le vrai gain se jouait le matin, à la lecture de l'initiation Daiwa.",
    "erreur_de_raisonnement": "Pas d'erreur de thèse : le titre n'a jamais été étudié en réunion alors que les news d'analystes étaient connues depuis 11h32 UTC. Attention aussi au bruit dans le flux : ANT-3 concerne Anteros Metals, une autre société.",
    "suite": {
-    "seances_suivies": 0,
+    "seances_suivies": 1,
     "clotures_pct": {
-     "J+0": 4.45
+     "J+0": 4.45,
+     "J+1": -0.11
     },
     "clotures_moins_marche_pct": {
-     "J+0": 4.38
+     "J+0": 4.38,
+     "J+1": -0.76
     },
     "plus_haut_pct": 4.56,
-    "plus_bas_pct": -1.56,
+    "plus_bas_pct": -7.97,
     "vente_a_objectif_pct": {
      "+3%": 3.0,
-     "+5%": 4.45,
-     "+8%": 4.45,
-     "+12%": 4.45
+     "+5%": -7.0,
+     "+8%": -7.0,
+     "+12%": -7.0
     },
-    "verdict": "occasion ratée"
+    "verdict": "bonne abstention"
    }
   },
   {
@@ -12319,20 +11092,22 @@ window.TRADING_DATA = {
    "achat_et_vente": "Un achat à 9h45 NY (9,95) restait jouable : creux limité à -1,76 %, plus haut à +5,28 % à 15h45, +4,82 % au bilan. Les objectifs +3 % et +5 % ont été touchés. Sortie raisonnable à +5 % ou en clôture, car une bonne part des +12 % du jour était déjà faite avant 9h45.",
    "erreur_de_raisonnement": "Pas de raisonnement à juger : la garde l'a repéré mais le comité ne l'a jamais étudié. La leçon est de traiter en réunion un panier sectoriel qui décolle en bloc, sans attendre une news propre au titre.",
    "suite": {
-    "seances_suivies": 0,
+    "seances_suivies": 1,
     "clotures_pct": {
-     "J+0": 4.82
+     "J+0": 4.82,
+     "J+1": 5.48
     },
     "clotures_moins_marche_pct": {
-     "J+0": 3.54
+     "J+0": 3.54,
+     "J+1": 3.61
     },
-    "plus_haut_pct": 5.28,
+    "plus_haut_pct": 12.16,
     "plus_bas_pct": -1.76,
     "vente_a_objectif_pct": {
      "+3%": 3.0,
      "+5%": 5.0,
-     "+8%": 4.82,
-     "+12%": 4.82
+     "+8%": 9.15,
+     "+12%": 12.0
     },
     "verdict": "occasion ratée"
    }
@@ -12371,22 +11146,24 @@ window.TRADING_DATA = {
    "achat_et_vente": "Un achat à 10h15 NY (36,05) ne rapportait que +1,86 % au bilan, après un creux de -3,33 % à 10h30. Aucun objectif n'a été touché, il n'y avait donc pas d'enjeu. Dans un rallye sectoriel, le véhicule vu le plus tôt (ici QBTS à 9h45) valait mieux qu'un rattrapage tardif.",
    "erreur_de_raisonnement": "Aucune erreur : s'abstenir à ce stade était sans conséquence, la hausse du jour étant déjà faite avant que le desk voie le titre.",
    "suite": {
-    "seances_suivies": 0,
+    "seances_suivies": 1,
     "clotures_pct": {
-     "J+0": 1.86
+     "J+0": 1.86,
+     "J+1": 0.44
     },
     "clotures_moins_marche_pct": {
-     "J+0": 0.73
+     "J+0": 0.73,
+     "J+1": -1.28
     },
-    "plus_haut_pct": 2.23,
+    "plus_haut_pct": 5.8,
     "plus_bas_pct": -3.33,
     "vente_a_objectif_pct": {
-     "+3%": 1.86,
-     "+5%": 1.86,
-     "+8%": 1.86,
-     "+12%": 1.86
+     "+3%": 3.08,
+     "+5%": 5.0,
+     "+8%": 0.44,
+     "+12%": 0.44
     },
-    "verdict": "sans enjeu"
+    "verdict": "occasion ratée"
    }
   },
   {
@@ -12441,20 +11218,1142 @@ window.TRADING_DATA = {
    "achat_et_vente": "Il ne fallait pas acheter : une entrée à l'ouverture (131,805) n'a jamais dépassé +0,3 % et a touché le stop de -7 %, avec un plus bas à -8,11 % en fin de séance, dans un marché à +1,45 %. Attendre une stabilisation autour du prix de placement avant toute entrée.",
    "erreur_de_raisonnement": "Raisonnement correct : les analystes n'ont pas proposé le titre malgré les objectifs relevés de Jefferies et H.C. Wainwright. Une dilution fraîche pesait plus lourd que les notes d'analystes.",
    "suite": {
-    "seances_suivies": 0,
+    "seances_suivies": 1,
     "clotures_pct": {
-     "J+0": -8.03
+     "J+0": -8.03,
+     "J+1": -11.0
     },
     "clotures_moins_marche_pct": {
-     "J+0": -9.48
+     "J+0": -9.48,
+     "J+1": -13.04
     },
     "plus_haut_pct": 0.3,
-    "plus_bas_pct": -8.11,
+    "plus_bas_pct": -11.09,
     "vente_a_objectif_pct": {
      "+3%": -7.0,
      "+5%": -7.0,
      "+8%": -7.0,
      "+12%": -7.0
+    },
+    "verdict": "bonne abstention"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "CORZ",
+   "statut": "vendu aujourd'hui",
+   "prix_vu": 11.91,
+   "variation_jour_pct": -5.43,
+   "simulation": {
+    "prix_achat_possible": 11.935,
+    "stop_pct": 7,
+    "heure_achat_NY": "09:30",
+    "plus_haut_ensuite_pct": 0.96,
+    "heure_plus_haut_NY": "09:30",
+    "plus_bas_ensuite_pct": -5.82,
+    "heure_plus_bas_NY": "15:45",
+    "garde_jusqu_au_bilan_pct": -5.24,
+    "vente_a_objectif_pct": {
+     "+3%": -5.24,
+     "+5%": -5.24,
+     "+8%": -5.24,
+     "+12%": -5.24
+    },
+    "sorties_touchees": [],
+    "prix_marche": 731.46,
+    "marche_pct": 0.01
+   },
+   "verdict": "mauvais achat",
+   "trade": {
+    "these_d_achat": "Acheter jusqu’à 87 actions à 11,87 $ maximum, sur un horizon de cinq séances. Le feu vert d’ERCOT pour 300 MW à Pecos lève un obstacle concret, mais le titre reste en baisse de 15,7 % sur vingt séances.",
+    "resultat_reel_pct": -1.6,
+    "marche_pendant_ce_temps_pct": 0.77,
+    "prix_marche_entree": 725.995,
+    "t_entree": "2026-12-18T17:46:18.309636+00:00",
+    "defendu_par": [
+     "claude",
+     "gpt"
+    ],
+    "confiance": 6,
+    "raison_sortie": "Vendre les 86 actions. Le titre sous-performe le marché, cote au plus bas de séance et subit le recul du bitcoin. L'autorisation ERCOT du 17 décembre n'a pas produit de force relative durable. Les deu"
+   },
+   "cause": "Aucune news fournie n'explique la baisse de 5,4 % dans un marché vert. La seule piste est le recul du bitcoin (environ -5 %) relevé par le comité, qui pèserait sur les mineurs ; CORZ-1 (règlement d'un recours collectif portant sur 2022) est paru à 19h03 UTC, alors que la baisse était déjà engagée.",
+   "certitude": "hypothèse",
+   "type": "secteur",
+   "preuves": [],
+   "signal_a_reperer": "Un titre en baisse de 15,7 % sur vingt séances qui ne fait pas mieux que ses pairs le lendemain d'une bonne news propre, pendant que le bitcoin décroche.",
+   "achat_et_vente": "Il ne fallait pas acheter : depuis l'ouverture, le titre n'a offert que +0,96 % dès 9h30, puis a glissé jusqu'à -5,82 % sans toucher aucun objectif. La vente à -1,6 % sur perte de force relative était la bonne sortie, elle a évité de finir vers -5 % ou de subir le filet.",
+   "erreur_de_raisonnement": "Le desk a pris le feu vert ERCOT pour un catalyseur propre alors que la hausse du jour était surtout sectorielle, sur un titre en tendance baissière et dépendant du bitcoin. En revanche la règle de sortie (deuxième séance sous le marché) a bien fonctionné.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": -5.24
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": -5.25
+    },
+    "plus_haut_pct": 0.96,
+    "plus_bas_pct": -5.82,
+    "vente_a_objectif_pct": {
+     "+3%": -5.24,
+     "+5%": -5.24,
+     "+8%": -5.24,
+     "+12%": -5.24
+    },
+    "verdict": "bonne abstention"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "RKLB",
+   "statut": "vendu aujourd'hui",
+   "prix_vu": 59.4744,
+   "variation_jour_pct": 1.97,
+   "simulation": {
+    "prix_achat_possible": 62.81,
+    "stop_pct": 7,
+    "heure_achat_NY": "09:30",
+    "plus_haut_ensuite_pct": 3.66,
+    "heure_plus_haut_NY": "09:30",
+    "plus_bas_ensuite_pct": -3.71,
+    "heure_plus_bas_NY": "13:00",
+    "garde_jusqu_au_bilan_pct": -2.69,
+    "vente_a_objectif_pct": {
+     "+3%": 3.0,
+     "+5%": -2.69,
+     "+8%": -2.69,
+     "+12%": -2.69
+    },
+    "sorties_touchees": [
+     "+3%"
+    ],
+    "prix_marche": 731.46,
+    "marche_pct": 0.01
+   },
+   "verdict": "achat neutre",
+   "trade": {
+    "these_d_achat": "Acheter 18 actions vers 59,7 $ (environ 1 075 $), financé par la seule vente de PEP. Catalyseur : première mission réussie du contrat Space Force de 266 M$ (communiqué de 19h01 UTC). Le titre gagne 7,9 % depuis l'ouverture contre 1,35 % pour le SPY, avec un volume relatif de 1,73 et une extension limitée à 0,71 ATR, à 3 % sous le plus haut de 20 séances. Réserves partagées : contrat déjà acquis, hausse en partie antérieure au communiqué et peut-être liée au bêta du jour, volatilité élevée, entré",
+    "resultat_reel_pct": 1.83,
+    "marche_pendant_ce_temps_pct": 0.69,
+    "prix_marche_entree": 726.55,
+    "t_entree": "2026-12-18T20:23:11.648279+00:00",
+    "defendu_par": [
+     "claude",
+     "gpt"
+    ],
+    "confiance": 6,
+    "raison_sortie": "stop de Bourse déclenché (entre deux passages)"
+   },
+   "cause": "Aucune news fournie. La hausse de 1,97 % accompagne celle de tout le compartiment spatial (ASTS +16,75 %, PL +6,8 %, VOYG +3,43 %, LUNR +3,04 %). Elle s'est faite pour l'essentiel à l'ouverture, avant un rejet depuis 65,11 $ signalé par le comité.",
+   "certitude": "hypothèse",
+   "type": "secteur",
+   "preuves": [],
+   "signal_a_reperer": "Une ouverture en gap vers un plus haut de 20 séances avec un volume 7 fois la normale, suivie d'un rejet immédiat : c'est un signal de prise de bénéfice, pas d'achat.",
+   "achat_et_vente": "Acheter à l'ouverture du jour ne valait rien : le plus haut (+3,66 %) est touché à 9h30, puis le titre tombe à -3,71 % et finit à -2,69 %. La thèse du desk s'est vérifiée modestement (+1,83 % contre +0,69 % pour le marché) et le filet resserré a sorti la ligne en gain. Vendre sur le rejet de 65 $ aurait rapporté davantage.",
+   "erreur_de_raisonnement": "Le raisonnement était correct et ses réserves lucides (hausse en partie due au bêta), et le resserrement du filet a protégé le gain. Le seul reproche : avoir laissé le filet décider après un rejet sur très fort volume, au lieu de vendre dans la force.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": -2.69
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": -2.7
+    },
+    "plus_haut_pct": 3.66,
+    "plus_bas_pct": -3.71,
+    "vente_a_objectif_pct": {
+     "+3%": 3.0,
+     "+5%": -2.69,
+     "+8%": -2.69,
+     "+12%": -2.69
+    },
+    "verdict": "bonne abstention"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "TSLA",
+   "statut": "en portefeuille",
+   "prix_vu": 364.76,
+   "variation_jour_pct": -0.51,
+   "simulation": {
+    "prix_achat_possible": 401.815,
+    "stop_pct": 7,
+    "heure_achat_NY": "09:30",
+    "plus_haut_ensuite_pct": 1.05,
+    "heure_plus_haut_NY": "09:30",
+    "plus_bas_ensuite_pct": -2.61,
+    "heure_plus_bas_NY": "15:45",
+    "garde_jusqu_au_bilan_pct": -2.58,
+    "vente_a_objectif_pct": {
+     "+3%": -2.58,
+     "+5%": -2.58,
+     "+8%": -2.58,
+     "+12%": -2.58
+    },
+    "sorties_touchees": [],
+    "prix_marche": 731.46,
+    "marche_pct": 0.01
+   },
+   "verdict": "achat neutre",
+   "trade": {
+    "these_d_achat": "Seul titre retenu par les deux positions, au même poids : l'approbation de la conduite assistée à l'échelle de l'UE est un catalyseur identifiable, et le titre gagne 2,2 % dans un marché en baisse. Le risque est reconnu des deux côtés : la news date d'hier, le titre a reflué de 379 à 370, et un « sell the news » ou un gap d'ouverture défavorable reste possible. La taille est donc limitée à 12 %, avec un stop-loss à 7 % sur le prix d'exécution et un horizon de 5 séances.",
+    "resultat_reel_pct": 7.32,
+    "marche_pendant_ce_temps_pct": 5.72,
+    "prix_marche_entree": 691.97,
+    "t_entree": "2026-12-16T14:23:22.164975+00:00",
+    "defendu_par": [
+     "claude",
+     "gpt"
+    ],
+    "confiance": 6,
+    "raison_sortie": null
+   },
+   "cause": "Le titre recule de 0,51 % dans un marché en hausse alors que les news du jour sont favorables (feu vert suisse, pilote de Grünheide) : elles n'expliquent donc pas la baisse. L'hypothèse est une respiration après environ +10 % en quatre séances, avec le rejet à 406 $ noté par le comité.",
+   "certitude": "hypothèse",
+   "type": "technique",
+   "preuves": [],
+   "signal_a_reperer": "Des bonnes nouvelles qui s'accumulent sans que le titre monte, et une première séance sous le SPY après un fort rallye : le catalyseur est en train de s'épuiser.",
+   "achat_et_vente": "Pas d'achat aujourd'hui : depuis l'ouverture, +1,05 % au mieux à 9h30, puis -2,58 % au bilan. La position d'origine reste gagnante (+7,32 % contre +5,72 % pour le marché). On garde avec le filet à 389,95 $, et on sort à la deuxième séance de sous-performance face au SPY ou si le filet est touché.",
+   "erreur_de_raisonnement": "La thèse réglementaire n'est que partiellement vérifiée : l'essentiel du gain vient du rallye général, ce que le comité a reconnu lui-même. La gestion par filet resserré et règle de sous-performance est saine, sans erreur notable.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": -2.58
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": -2.59
+    },
+    "plus_haut_pct": 1.05,
+    "plus_bas_pct": -2.61,
+    "vente_a_objectif_pct": {
+     "+3%": -2.58,
+     "+5%": -2.58,
+     "+8%": -2.58,
+     "+12%": -2.58
+    },
+    "verdict": "bonne abstention"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "CTRI",
+   "statut": "en portefeuille",
+   "prix_vu": 23.92,
+   "variation_jour_pct": 1.48,
+   "simulation": {
+    "prix_achat_possible": 25.215,
+    "stop_pct": 7,
+    "heure_achat_NY": "09:30",
+    "plus_haut_ensuite_pct": 2.08,
+    "heure_plus_haut_NY": "13:30",
+    "plus_bas_ensuite_pct": -0.65,
+    "heure_plus_bas_NY": "09:30",
+    "garde_jusqu_au_bilan_pct": 0.77,
+    "vente_a_objectif_pct": {
+     "+3%": 0.77,
+     "+5%": 0.77,
+     "+8%": 0.77,
+     "+12%": 0.77
+    },
+    "sorties_touchees": [],
+    "prix_marche": 731.46,
+    "marche_pct": 0.01
+   },
+   "verdict": "achat neutre",
+   "trade": {
+    "these_d_achat": "Acheter 42 actions vers 23,875 $ (environ 1 003 $), stop à 7 % vers 22,20 $. Les deux positions s'accordent : volume 2,6x, +7,3 % depuis l'ouverture, cours au plus haut du jour pour 0,96 ATR. Taille limitée à 10 % : pas de news propre, +12 % en cinq séances, résistance proche vers 24,18 $ et thème électricité déjà porté par FRVO. Horizon 5 jours.",
+    "resultat_reel_pct": 6.23,
+    "marche_pendant_ce_temps_pct": 4.91,
+    "prix_marche_entree": 697.32,
+    "t_entree": "2026-12-16T19:01:37.307281+00:00",
+    "defendu_par": [
+     "claude",
+     "gpt"
+    ],
+    "confiance": 6,
+    "raison_sortie": null
+   },
+   "cause": "Aucune news fournie. La hausse de 1,48 % prolonge la cassure des 24,18 $ suivie par le desk, sans catalyseur du jour identifiable dans le dossier.",
+   "certitude": "inconnue",
+   "type": "inconnu",
+   "preuves": [],
+   "signal_a_reperer": "Une cassure de résistance sur un volume 2,6 fois la normale, qui tient ensuite au-dessus du niveau cassé plusieurs séances de suite.",
+   "achat_et_vente": "Acheter aujourd'hui n'apportait presque rien (+2,08 % au mieux à 13h30, +0,77 % au bilan, aucun objectif touché). La position prise le 16 décembre valide sa thèse technique (+6,23 % contre +4,91 % pour le marché). On garde avec le filet suiveur, et on sort sur une clôture sous 24,18 $.",
+   "erreur_de_raisonnement": "Pas d'erreur : l'achat sans news propre a été assumé avec une taille réduite, et la cassure a tenu. Il faut retenir que l'avance sur le marché est mince (environ 1,3 point), donc que le gain doit surtout au rallye général.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": 0.77
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": 0.76
+    },
+    "plus_haut_pct": 2.08,
+    "plus_bas_pct": -0.65,
+    "vente_a_objectif_pct": {
+     "+3%": 0.77,
+     "+5%": 0.77,
+     "+8%": 0.77,
+     "+12%": 0.77
+    },
+    "verdict": "sans enjeu"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "KMX",
+   "statut": "en portefeuille",
+   "prix_vu": 59.18,
+   "variation_jour_pct": -2.17,
+   "simulation": {
+    "prix_achat_possible": 60.19,
+    "stop_pct": 7,
+    "heure_achat_NY": "09:30",
+    "plus_haut_ensuite_pct": 0.9,
+    "heure_plus_haut_NY": "09:30",
+    "plus_bas_ensuite_pct": -2.67,
+    "heure_plus_bas_NY": "10:00",
+    "garde_jusqu_au_bilan_pct": -2.06,
+    "vente_a_objectif_pct": {
+     "+3%": -2.06,
+     "+5%": -2.06,
+     "+8%": -2.06,
+     "+12%": -2.06
+    },
+    "sorties_touchees": [],
+    "prix_marche": 731.46,
+    "marche_pct": 0.01
+   },
+   "verdict": "mauvais achat",
+   "trade": {
+    "these_d_achat": "Acheter au maximum 19 actions après exécution de la vente de MRK, avec une limite impérative de 57,95 $ et sous réserve de conserver au moins 15 % de cash. JPMorgan et UBS relèvent simultanément leurs recommandations après les résultats trimestriels, avec un volume précédent de 2,57 fois la normale et un cours proche du sommet de 20 séances. La hausse préalable de 11,81 % impose de ne pas poursuivre un gap excessif : aucune exécution au-dessus de la limite, réexamen en séance si nécessaire. Hori",
+    "resultat_reel_pct": -0.39,
+    "marche_pendant_ce_temps_pct": 2.04,
+    "prix_marche_entree": 716.89,
+    "t_entree": "2026-12-18T14:18:08.991766+00:00",
+    "defendu_par": [
+     "claude",
+     "gpt"
+    ],
+    "confiance": 6,
+    "raison_sortie": null
+   },
+   "cause": "Le titre perd 2,17 % alors que le marché et l'automobile montent (F +5,31 %, GM +7,44 %). La seule news, KMX-1 (Stifel reste à « conserver », objectif relevé à 60 $), est parue à 19h02 UTC, bien après le plus bas de 10h, et ne l'explique pas. L'hypothèse est l'épuisement de l'effet des relèvements JPMorgan/UBS et un retour vers le comblement du gap.",
+   "certitude": "hypothèse",
+   "type": "technique",
+   "preuves": [],
+   "signal_a_reperer": "Au lendemain d'un double relèvement d'analystes, le titre fait moins bien que le SPY et que son secteur alors qu'il avait déjà pris près de 12 % : le catalyseur est consommé.",
+   "achat_et_vente": "Il ne fallait pas acheter : depuis l'ouverture, +0,9 % au mieux à 9h30, puis -2,67 % dès 10h et -2,06 % au bilan. La thèse de dérive après résultats ne s'est pas vérifiée (-0,39 % contre +2,04 % pour le marché). Il faut sortir si le gap se referme vers 58,4 $ (filet à 58,48 $), sans attendre mieux.",
+   "erreur_de_raisonnement": "Deux fautes : le desk a couru après une hausse de 11,81 % déjà faite sur de simples relèvements d'analystes, et l'exécution à 59,18 $ a dépassé la limite impérative de 57,95 $ qu'il s'était fixée. Cette limite existait précisément pour éviter ce cas.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": -2.06
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": -2.07
+    },
+    "plus_haut_pct": 0.9,
+    "plus_bas_pct": -2.67,
+    "vente_a_objectif_pct": {
+     "+3%": -2.06,
+     "+5%": -2.06,
+     "+8%": -2.06,
+     "+12%": -2.06
+    },
+    "verdict": "bonne abstention"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "ALM",
+   "statut": "en portefeuille",
+   "prix_vu": 8.19,
+   "variation_jour_pct": 5.07,
+   "simulation": {
+    "prix_achat_possible": 8.3,
+    "stop_pct": 7,
+    "heure_achat_NY": "10:15",
+    "plus_haut_ensuite_pct": 0.42,
+    "heure_plus_haut_NY": "15:45",
+    "plus_bas_ensuite_pct": -2.17,
+    "heure_plus_bas_NY": "12:15",
+    "garde_jusqu_au_bilan_pct": -0.12,
+    "vente_a_objectif_pct": {
+     "+3%": -0.12,
+     "+5%": -0.12,
+     "+8%": -0.12,
+     "+12%": -0.12
+    },
+    "sorties_touchees": [],
+    "prix_marche": 730.575,
+    "marche_pct": 0.13
+   },
+   "verdict": "achat neutre",
+   "trade": {
+    "these_d_achat": "Acheter 122 actions avec une limite impérative de 8,45 $ par action, sans exécution au-delà. Le passage de l'usine de tungstène de Sangdong à un régime de production stable réduit un risque opérationnel concret. Le volume atteint quatre fois la normale et le titre gagne 1,20 % depuis l'ouverture malgré le reflux du SPY. Le jalon pouvait être anticipé et la volatilité reste élevée, ce qui justifie une allocation de 10 % plutôt que le plafond de 12 %. Horizon envisagé : cinq séances.",
+    "resultat_reel_pct": 1.22,
+    "marche_pendant_ce_temps_pct": 0.13,
+    "prix_marche_entree": 730.575,
+    "t_entree": "2026-12-21T15:02:23.214410+00:00",
+    "defendu_par": [
+     "claude",
+     "gpt"
+    ],
+    "confiance": 7,
+    "raison_sortie": null
+   },
+   "cause": "Le communiqué annonçant le régime stable de l'usine de tungstène de Sangdong est paru à 12h33 UTC, avant l'ouverture. Le titre a gagné 5,07 % sur un volume quatre fois la normale : l'heure et le sens concordent.",
+   "certitude": "confirmée",
+   "type": "contrat_ou_produit",
+   "preuves": [
+    {
+     "titre": "Almonty Industries Announces Sangdong Tungsten Plant Reaches Steady-State Operations",
+     "date": "2026-12-21T12:33:39Z",
+     "url": "https://stockhouse.com/news/newswire/2026/12/21/almonty-says-sangdong-tungsten-plant-reaches-steady-state-operations",
+     "connue_au_moment_du_choix": true
+    }
+   ],
+   "signal_a_reperer": "Un communiqué de jalon opérationnel avant l'ouverture, suivi d'un volume 4 fois la normale et d'un titre qui tient depuis l'ouverture malgré un SPY en reflux.",
+   "achat_et_vente": "L'essentiel de la hausse était fait avant que le desk puisse entrer : après 10h15, +0,42 % au mieux et -0,12 % au bilan, aucun objectif touché. La position (+1,22 % depuis 8,19 $) reste à garder sur l'horizon de cinq séances, la thèse n'étant ni validée ni invalidée. On sort au stop vers 7,7 $ ou si le titre rend tout le gain de la news.",
+   "erreur_de_raisonnement": "Le raisonnement était bon : news fraîche, volume, limite de prix respectée, taille réduite pour la volatilité. Il faut seulement retenir qu'une news d'avant-ouverture est largement intégrée dès les premières minutes, et que le gain restant dépend d'une suite sur plusieurs séances.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": -0.12
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": -0.25
+    },
+    "plus_haut_pct": 0.42,
+    "plus_bas_pct": -2.17,
+    "vente_a_objectif_pct": {
+     "+3%": -0.12,
+     "+5%": -0.12,
+     "+8%": -0.12,
+     "+12%": -0.12
+    },
+    "verdict": "sans enjeu"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "RBLX",
+   "statut": "proposé par un analyste puis écarté au débat (abstention ou désaccord)",
+   "prix_vu": 77.525,
+   "variation_jour_pct": 8.09,
+   "simulation": {
+    "prix_achat_possible": 77.14,
+    "stop_pct": 7,
+    "heure_achat_NY": "10:15",
+    "plus_haut_ensuite_pct": 3.21,
+    "heure_plus_haut_NY": "12:30",
+    "plus_bas_ensuite_pct": -0.3,
+    "heure_plus_bas_NY": "10:15",
+    "garde_jusqu_au_bilan_pct": 1.17,
+    "vente_a_objectif_pct": {
+     "+3%": 3.0,
+     "+5%": 1.17,
+     "+8%": 1.17,
+     "+12%": 1.17
+    },
+    "sorties_touchees": [
+     "+3%"
+    ],
+    "prix_marche": 730.575,
+    "marche_pct": 0.13
+   },
+   "verdict": "sans enjeu",
+   "cause": "Oppenheimer relève son objectif de 55 à 84 $ (Outperform maintenu) deux minutes après l'ouverture, et la hausse se fait en séance avec un volume 3 fois la normale. L'ampleur (+8 %) tient sans doute aussi à l'élan du titre (+65 % en 20 séances) et à la force du compartiment à fort bêta.",
+   "certitude": "confirmée",
+   "type": "analystes",
+   "preuves": [
+    {
+     "titre": "Oppenheimer Adjusts Roblox Price Target to $84 From $55",
+     "date": "2026-12-21T14:32:49Z",
+     "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-roblox-price-target-to-84-from-55-maintains-outperform-rating-ce7850d3d88ff622",
+     "connue_au_moment_du_choix": true
+    }
+   ],
+   "signal_a_reperer": "Un relèvement d'objectif massif (+50 %) publié à l'ouverture sur un titre déjà en tendance, avec un volume 3 fois la normale et un cours qui progresse depuis l'ouverture.",
+   "achat_et_vente": "Un achat à 10:15 vers 77,14 $ ne laissait qu'un petit gain : plus haut à +3,21 % à 12:30, puis +1,17 % au bilan. Seule une sortie à +3 % captait le mouvement ; l'essentiel de la hausse était fait avant que le desk voie le titre.",
+   "erreur_de_raisonnement": "Pas d'erreur. L'analyste avait bien identifié le risque d'achat tardif sur un plus haut de séance, et le refus final de courir après un titre passé au-dessus de +8 % a coûté très peu (verdict sans enjeu).",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": 1.17
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": 1.04
+    },
+    "plus_haut_pct": 3.21,
+    "plus_bas_pct": -0.3,
+    "vente_a_objectif_pct": {
+     "+3%": 3.0,
+     "+5%": 1.17,
+     "+8%": 1.17,
+     "+12%": 1.17
+    },
+    "verdict": "sans enjeu"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "VST",
+   "statut": "proposé par un analyste puis écarté au débat (abstention ou désaccord)",
+   "prix_vu": 139.84,
+   "variation_jour_pct": 6.4,
+   "simulation": {
+    "prix_achat_possible": 146.42,
+    "stop_pct": 7,
+    "heure_achat_NY": "09:30",
+    "plus_haut_ensuite_pct": 2.45,
+    "heure_plus_haut_NY": "12:30",
+    "plus_bas_ensuite_pct": -1.0,
+    "heure_plus_bas_NY": "09:30",
+    "garde_jusqu_au_bilan_pct": 1.68,
+    "vente_a_objectif_pct": {
+     "+3%": 1.68,
+     "+5%": 1.68,
+     "+8%": 1.68,
+     "+12%": 1.68
+    },
+    "sorties_touchees": [],
+    "prix_marche": 731.46,
+    "marche_pct": 0.01
+   },
+   "verdict": "sans enjeu",
+   "cause": "Accord commercial avec Amazon et X-energy pour un projet nucléaire avancé d'environ 1 GW à Beaver Valley, publié avant l'ouverture. Le titre ouvre en gap haussier puis tient ce gap ; VST-1 concerne une autre société (Victory Square) et n'explique rien.",
+   "certitude": "confirmée",
+   "type": "contrat_ou_produit",
+   "preuves": [
+    {
+     "titre": "Vistra, Amazon, and X-energy Announce Advanced Nuclear Development Project",
+     "date": "2026-12-21T11:31:52Z",
+     "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html",
+     "connue_au_moment_du_choix": true
+    }
+   ],
+   "signal_a_reperer": "Un communiqué pré-ouverture associant un hyperscaler à un producteur d'électricité, suivi d'un gap qui tient au-dessus de l'ouverture avec un volume de 4 à 8 fois la normale alors que les pairs du panier (XE, OKLO) refluent.",
+   "achat_et_vente": "L'essentiel de la hausse était dans le gap, donc pas accessible. Un achat à l'ouverture à 146,42 $ donnait au mieux +2,45 % à 12:30 et +1,68 % au bilan, sans toucher aucun objectif. La thèse « le gap tient » s'est vérifiée, mais le gain restant était modeste ; sortie prévue si clôture sous le plus bas du jour.",
+   "erreur_de_raisonnement": "La lecture de Claude (catalyseur frais, gap tenu) était juste. L'objection initiale de GPT (déjà +15 % en cinq séances, potentiel restant limité) l'était aussi, et l'abstention n'a rien coûté de significatif.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": 1.68
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": 1.67
+    },
+    "plus_haut_pct": 2.45,
+    "plus_bas_pct": -1.0,
+    "vente_a_objectif_pct": {
+     "+3%": 1.68,
+     "+5%": 1.68,
+     "+8%": 1.68,
+     "+12%": 1.68
+    },
+    "verdict": "sans enjeu"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "HOOD",
+   "statut": "proposé par un analyste puis écarté au débat (abstention ou désaccord)",
+   "prix_vu": 75.44,
+   "variation_jour_pct": 2.58,
+   "simulation": {
+    "prix_achat_possible": 75.24,
+    "stop_pct": 7,
+    "heure_achat_NY": "15:30",
+    "plus_haut_ensuite_pct": 0.2,
+    "heure_plus_haut_NY": "15:30",
+    "plus_bas_ensuite_pct": -0.33,
+    "heure_plus_bas_NY": "15:45",
+    "garde_jusqu_au_bilan_pct": -0.25,
+    "vente_a_objectif_pct": {
+     "+3%": -0.25,
+     "+5%": -0.25,
+     "+8%": -0.25,
+     "+12%": -0.25
+    },
+    "sorties_touchees": [],
+    "prix_marche": 731.06,
+    "marche_pct": 0.07
+   },
+   "verdict": "sans enjeu",
+   "cause": "Cause non établie. L'achat de 222 000 actions par un administrateur (publié à 19:02 UTC) et le lancement des options de niveau 3 pour les comptes agentiques ont pu soutenir le titre, mais rien ne prouve que la hausse de +2,6 % date d'après ces news ; Mizuho abaissait au contraire son objectif le matin.",
+   "certitude": "hypothèse",
+   "type": "inconnu",
+   "preuves": [
+    {
+     "titre": "Robinhood Director Meyer Malka Acquires 222,000 Shares",
+     "date": "2026-12-21T19:02:00Z",
+     "url": "https://www.baystreet.ca/stockstowatch/24645/Stocks-to-Watch-Today",
+     "connue_au_moment_du_choix": true
+    },
+    {
+     "titre": "Robinhood Expands Agentic Trading Capabilities with Level 3 Options",
+     "date": "2026-12-21T11:32:08Z",
+     "url": "https://www.moomoo.com/hans/news/post/1008176819/agentic-trading-is-taking-off-wsj",
+     "connue_au_moment_du_choix": true
+    }
+   ],
+   "signal_a_reperer": "Un achat d'initié de taille significative (environ 15 M$) publié en séance alors que le titre résiste à une baisse de la crypto ; à repérer dès la publication, pas une heure et demie plus tard.",
+   "achat_et_vente": "Il ne fallait pas acheter à 15:30 : plus haut à +0,2 %, -0,25 % au bilan, il ne restait rien à prendre en fin de séance. Si le signal d'initié intéresse, c'est une thèse sur plusieurs jours, à évaluer le lendemain et non sur la dernière demi-heure.",
+   "erreur_de_raisonnement": "L'argument de force relative face au bitcoin était cohérent, mais la proposition arrivait trop tard dans la séance. Elle passait aussi sous silence la baisse d'objectif de Mizuho (HOOD-2), signal contraire du même jour.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": -0.25
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": -0.32
+    },
+    "plus_haut_pct": 0.2,
+    "plus_bas_pct": -0.33,
+    "vente_a_objectif_pct": {
+     "+3%": -0.25,
+     "+5%": -0.25,
+     "+8%": -0.25,
+     "+12%": -0.25
+    },
+    "verdict": "sans enjeu"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "BKR",
+   "statut": "proposé par un analyste puis écarté au débat (abstention ou désaccord)",
+   "prix_vu": 47.26,
+   "variation_jour_pct": 1.76,
+   "simulation": {
+    "prix_achat_possible": 47.68,
+    "stop_pct": 7,
+    "heure_achat_NY": "09:30",
+    "plus_haut_ensuite_pct": 1.52,
+    "heure_plus_haut_NY": "10:15",
+    "plus_bas_ensuite_pct": -0.76,
+    "heure_plus_bas_NY": "09:30",
+    "garde_jusqu_au_bilan_pct": 0.86,
+    "vente_a_objectif_pct": {
+     "+3%": 0.86,
+     "+5%": 0.86,
+     "+8%": 0.86,
+     "+12%": 0.86
+    },
+    "sorties_touchees": [],
+    "prix_marche": 731.46,
+    "marche_pct": 0.01
+   },
+   "verdict": "sans enjeu",
+   "cause": "Le contrat de services long terme avec NextDecade (Rio Grande LNG, trains 4 et 5), annoncé avant l'ouverture, a probablement soutenu le titre. Mais la hausse de +1,76 % reste proche de celle du marché (SPY +0,64 %) et du secteur (XOM +1,1 %), et le montant n'est pas communiqué.",
+   "certitude": "hypothèse",
+   "type": "contrat_ou_produit",
+   "preuves": [
+    {
+     "titre": "Baker Hughes Secures Long-Term Lifecycle Services Agreement with NextDecade",
+     "date": "2026-12-21T12:31:41Z",
+     "url": "https://www.morningstar.com/news/globe-newswire/9899649/baker-hughes-secures-significant-long-term-lifecycle-services-agreement-supporting-nextdecades-rio-grande-lng-operations",
+     "connue_au_moment_du_choix": true
+    }
+   ],
+   "signal_a_reperer": "Une annonce de contrat de services sans montant chiffré sur une grande capitalisation, avec un volume relatif faible (1,4) : signal de réaction lente et limitée.",
+   "achat_et_vente": "Un achat à l'ouverture à 47,68 $ donnait au mieux +1,52 % à 10:15 et +0,86 % au bilan, aucun objectif touché. Pas la peine d'acheter pour un trade de séance : le catalyseur est trop diffus.",
+   "erreur_de_raisonnement": "L'objection de Claude (catalyseur lent, montant inconnu) s'est vérifiée. La thèse de GPT n'était pas fausse sur le sens, mais elle surestimait la capacité d'un contrat non chiffré à faire bouger le titre au-delà du marché.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": 0.86
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": 0.85
+    },
+    "plus_haut_pct": 1.52,
+    "plus_bas_pct": -0.76,
+    "vente_a_objectif_pct": {
+     "+3%": 0.86,
+     "+5%": 0.86,
+     "+8%": 0.86,
+     "+12%": 0.86
+    },
+    "verdict": "sans enjeu"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "RETO",
+   "statut": "signalé par le scanner, non proposé par les analystes",
+   "prix_vu": 0.1321,
+   "variation_jour_pct": 4903.86,
+   "simulation": {
+    "prix_achat_possible": 7.835,
+    "stop_pct": 7,
+    "heure_achat_NY": "09:30",
+    "plus_haut_ensuite_pct": 0.0,
+    "heure_plus_haut_NY": "09:30",
+    "plus_bas_ensuite_pct": -30.19,
+    "heure_plus_bas_NY": "11:00",
+    "garde_jusqu_au_bilan_pct": -7.0,
+    "vente_a_objectif_pct": {
+     "+3%": -7.0,
+     "+5%": -7.0,
+     "+8%": -7.0,
+     "+12%": -7.0
+    },
+    "sorties_touchees": [
+     "+3%",
+     "+5%",
+     "+8%",
+     "+12%"
+    ],
+    "prix_marche": 731.46,
+    "marche_pct": 0.01
+   },
+   "verdict": "bonne abstention",
+   "cause": "La variation de +4903 % est un artefact du regroupement d'actions 1 pour 50 annoncé le 19 décembre : le cours est mécaniquement multiplié par environ 50, sans gain réel. Après ajustement, le titre a chuté en séance (jusqu'à -30 % depuis l'ouverture).",
+   "certitude": "confirmée",
+   "type": "technique",
+   "preuves": [
+    {
+     "titre": "ReTo Eco-Solutions, Inc. Announces Share Consolidation",
+     "date": "2026-12-19T01:02:28Z",
+     "url": "https://www.prnewswire.com/news-releases/environment-latest-news/conservation-recycling-list/",
+     "connue_au_moment_du_choix": true
+    }
+   ],
+   "signal_a_reperer": "Une annonce de reverse split dans les jours précédents, suivie d'une variation affichée proche du ratio du regroupement (ici environ x50) : c'est un faux signal de scanner à filtrer.",
+   "achat_et_vente": "Il ne fallait pas acheter : un achat à l'ouverture à 7,835 $ ne montait jamais (plus haut 0 %), tombait jusqu'à -30 % à 11:00 et sortait au stop à -7 %. Les regroupements d'actions de micro-capitalisations sont plutôt suivis de baisses.",
+   "erreur_de_raisonnement": "Aucune : les analystes n'ont pas proposé le titre malgré le signal du scanner, et c'était la bonne lecture. Le scanner gagnerait à corriger les variations des regroupements d'actions.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": -17.23
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": -17.24
+    },
+    "plus_haut_pct": 0.0,
+    "plus_bas_pct": -30.19,
+    "vente_a_objectif_pct": {
+     "+3%": -7.0,
+     "+5%": -7.0,
+     "+8%": -7.0,
+     "+12%": -7.0
+    },
+    "verdict": "bonne abstention"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "CSBR",
+   "statut": "repéré par la garde, jamais étudié en réunion",
+   "prix_vu": 16.55,
+   "variation_jour_pct": 113.03,
+   "simulation": {
+    "prix_achat_possible": 16.175,
+    "stop_pct": 7,
+    "heure_achat_NY": "10:00",
+    "plus_haut_ensuite_pct": 8.38,
+    "heure_plus_haut_NY": "10:30",
+    "plus_bas_ensuite_pct": -19.13,
+    "heure_plus_bas_NY": "15:45",
+    "garde_jusqu_au_bilan_pct": -7.0,
+    "vente_a_objectif_pct": {
+     "+3%": -7.0,
+     "+5%": -7.0,
+     "+8%": -7.0,
+     "+12%": -7.0
+    },
+    "sorties_touchees": [
+     "+3%",
+     "+5%",
+     "+8%",
+     "+12%"
+    ],
+    "prix_marche": 729.485,
+    "marche_pct": 0.28
+   },
+   "verdict": "bonne abstention",
+   "cause": "Corellia AI, filiale de Champions Oncology, signe une licence mondiale exclusive avec Ipsen sur un ADC, d'une valeur pouvant atteindre 880 M$. L'annonce date de 14:02 UTC, avant l'ouverture, et le titre a doublé sur le gap.",
+   "certitude": "confirmée",
+   "type": "contrat_ou_produit",
+   "preuves": [
+    {
+     "titre": "Champions Oncology Announces Corellia AI's Exclusive Licensing Agreement with Ipsen",
+     "date": "2026-12-21T14:02:29Z",
+     "url": "https://www.morningstar.com/news/accesswire/1555803msn/champions-oncology-announces-corellia-ais-exclusive-licensing-agreement-with-ipsen-in-a-deal-worth-up-to-880-million",
+     "connue_au_moment_du_choix": true
+    }
+   ],
+   "signal_a_reperer": "Un communiqué pré-ouverture annonçant un accord de licence avec une grande pharma, d'un montant hors de proportion avec la taille d'une petite capitalisation : le mouvement se fait dans le gap, avant toute entrée possible.",
+   "achat_et_vente": "Il ne fallait pas acheter après coup : un achat à 10:00 vers 16,18 $ montait à +8,38 % à 10:30, puis plongeait jusqu'à -19 % à 15:45, et la simulation sort au stop à -7 % dans tous les cas. Le doublement était fait avant l'ouverture, donc pas accessible.",
+   "erreur_de_raisonnement": "Aucune : le titre n'a jamais été étudié en réunion, et ne pas courir après une hausse de plus de 100 % déjà faite était la bonne abstention.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": -19.13
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": -19.41
+    },
+    "plus_haut_pct": 8.38,
+    "plus_bas_pct": -19.13,
+    "vente_a_objectif_pct": {
+     "+3%": -7.0,
+     "+5%": -7.0,
+     "+8%": -7.0,
+     "+12%": -7.0
+    },
+    "verdict": "bonne abstention"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "CARS",
+   "statut": "repéré par la garde, jamais étudié en réunion",
+   "prix_vu": 17.105,
+   "variation_jour_pct": 32.16,
+   "simulation": {
+    "prix_achat_possible": 17.055,
+    "stop_pct": 7,
+    "heure_achat_NY": "09:45",
+    "plus_haut_ensuite_pct": 0.23,
+    "heure_plus_haut_NY": "10:30",
+    "plus_bas_ensuite_pct": -0.76,
+    "heure_plus_bas_NY": "15:15",
+    "garde_jusqu_au_bilan_pct": -0.62,
+    "vente_a_objectif_pct": {
+     "+3%": -0.62,
+     "+5%": -0.62,
+     "+8%": -0.62,
+     "+12%": -0.62
+    },
+    "sorties_touchees": [],
+    "prix_marche": 730.47,
+    "marche_pct": 0.15
+   },
+   "verdict": "sans enjeu",
+   "cause": "Capital One a annoncé à 09:02 NY, avant l'ouverture, le rachat de Cars.com en numéraire pour environ 993 M$. Le titre a ouvert directement au niveau de l'offre : les +32 % étaient faits avant que le desk le voie.",
+   "certitude": "confirmée",
+   "type": "fusion_acquisition",
+   "preuves": [
+    {
+     "titre": "Capital One to Acquire Cars.com for $993 Million",
+     "date": "2026-12-21T14:02:12Z",
+     "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+     "connue_au_moment_du_choix": true
+    }
+   ],
+   "signal_a_reperer": "Aucun signal visible avant ; une fois une offre tout en numéraire annoncée, le cours se cale près du prix d'offre et ne bouge plus.",
+   "achat_et_vente": "Il ne fallait pas acheter : entrée possible à 17,055 à 09:45, plus haut ensuite +0,23 %, bilan -0,62 %. Toute la hausse s'est faite dans le gap d'ouverture, inaccessible.",
+   "erreur_de_raisonnement": "Aucune : le titre n'a pas été étudié en réunion, et il n'y avait rien à gagner après l'annonce. Ne pas confondre la variation du jour (+32 %) avec un gain accessible.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": -0.62
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": -0.77
+    },
+    "plus_haut_pct": 0.23,
+    "plus_bas_pct": -0.76,
+    "vente_a_objectif_pct": {
+     "+3%": -0.62,
+     "+5%": -0.62,
+     "+8%": -0.62,
+     "+12%": -0.62
+    },
+    "verdict": "sans enjeu"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "VKTX",
+   "statut": "repéré par la garde, jamais étudié en réunion",
+   "prix_vu": 30.33,
+   "variation_jour_pct": -27.67,
+   "simulation": {
+    "prix_achat_possible": 30.76,
+    "stop_pct": 7,
+    "heure_achat_NY": "09:45",
+    "plus_haut_ensuite_pct": 1.66,
+    "heure_plus_haut_NY": "10:00",
+    "plus_bas_ensuite_pct": -9.53,
+    "heure_plus_bas_NY": "15:45",
+    "garde_jusqu_au_bilan_pct": -7.0,
+    "vente_a_objectif_pct": {
+     "+3%": -7.0,
+     "+5%": -7.0,
+     "+8%": -7.0,
+     "+12%": -7.0
+    },
+    "sorties_touchees": [
+     "+3%",
+     "+5%",
+     "+8%",
+     "+12%"
+    ],
+    "prix_marche": 730.47,
+    "marche_pct": 0.15
+   },
+   "verdict": "bonne abstention",
+   "cause": "Cause non identifiée : la seule news fournie est un maintien de recommandation haussière d'Oppenheimer daté du 18/12, qui ne peut pas expliquer une chute de 27,7 %. Un événement propre à la société est probable, mais il n'est pas documenté ici.",
+   "certitude": "inconnue",
+   "type": "inconnu",
+   "preuves": [],
+   "signal_a_reperer": "Aucun signal visible avant ; une biotech qui a déjà perdu environ 28 % à l'ouverture sans cause identifiée ne s'achète pas en pariant sur un rebond.",
+   "achat_et_vente": "Il ne fallait pas acheter : entrée à 30,76 à 09:45, rebond maximal +1,66 % à 10:00, puis glissade jusqu'à -9,53 % et stop à -7 %. La baisse s'est poursuivie toute la séance.",
+   "erreur_de_raisonnement": "Aucune : le titre n'a pas été étudié et l'abstention était la bonne décision. La note d'analyste haussière de la veille n'offrait aucune protection et ne devait pas servir d'argument d'achat.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": -8.81
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": -8.96
+    },
+    "plus_haut_pct": 1.66,
+    "plus_bas_pct": -9.53,
+    "vente_a_objectif_pct": {
+     "+3%": -7.0,
+     "+5%": -7.0,
+     "+8%": -7.0,
+     "+12%": -7.0
+    },
+    "verdict": "bonne abstention"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "AGLT",
+   "statut": "signalé par le scanner, non proposé par les analystes",
+   "prix_vu": 13.61,
+   "variation_jour_pct": 18.88,
+   "simulation": {
+    "prix_achat_possible": 14.395,
+    "stop_pct": 7,
+    "heure_achat_NY": "09:30",
+    "plus_haut_ensuite_pct": 12.85,
+    "heure_plus_haut_NY": "15:45",
+    "plus_bas_ensuite_pct": -0.83,
+    "heure_plus_bas_NY": "10:00",
+    "garde_jusqu_au_bilan_pct": 12.4,
+    "vente_a_objectif_pct": {
+     "+3%": 3.0,
+     "+5%": 5.0,
+     "+8%": 8.0,
+     "+12%": 12.0
+    },
+    "sorties_touchees": [
+     "+3%",
+     "+5%",
+     "+8%",
+     "+12%"
+    ],
+    "prix_marche": 731.46,
+    "marche_pct": 0.01
+   },
+   "verdict": "occasion ratée",
+   "cause": "Cause non établie : la seule news est la participation d'un dirigeant à un panel du CES 2027, publiée le 19/12, trop mince pour justifier +18,9 %. Le reste du marché n'explique rien (SPY quasi stable depuis l'ouverture).",
+   "certitude": "inconnue",
+   "type": "inconnu",
+   "preuves": [],
+   "signal_a_reperer": "Signalé par le scanner à 13,61 avant l'ouverture, le titre a ouvert plus haut à 14,395 et n'a jamais reculé de plus de 0,83 % ensuite : un gap qui tient dans la première demi-heure.",
+   "achat_et_vente": "Un achat à l'ouverture (14,395 à 09:30) atteignait tous les objectifs jusqu'à +12 %, avec un plus haut à +12,85 % à 15:45 et un creux de seulement -0,83 %. La meilleure sortie était l'objectif +12 % ou la fin de séance (+12,4 %).",
+   "erreur_de_raisonnement": "Les analystes n'ont pas proposé le titre et n'ont laissé aucune raison. Avec une seule news anecdotique connue, passer était défendable. La leçon : un signal scanner dont le gap tient après l'ouverture mérite une petite position avec stop serré, même sans catalyseur identifié.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": 12.4
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": 12.39
+    },
+    "plus_haut_pct": 12.85,
+    "plus_bas_pct": -0.83,
+    "vente_a_objectif_pct": {
+     "+3%": 3.0,
+     "+5%": 5.0,
+     "+8%": 8.0,
+     "+12%": 12.0
+    },
+    "verdict": "occasion ratée"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "ASTS",
+   "statut": "repéré par la garde, jamais étudié en réunion",
+   "prix_vu": 34.15,
+   "variation_jour_pct": 16.75,
+   "simulation": {
+    "prix_achat_possible": 34.26,
+    "stop_pct": 7,
+    "heure_achat_NY": "09:45",
+    "plus_haut_ensuite_pct": 3.47,
+    "heure_plus_haut_NY": "10:00",
+    "plus_bas_ensuite_pct": -7.24,
+    "heure_plus_bas_NY": "13:00",
+    "garde_jusqu_au_bilan_pct": -7.0,
+    "vente_a_objectif_pct": {
+     "+3%": 3.0,
+     "+5%": -7.0,
+     "+8%": -7.0,
+     "+12%": -7.0
+    },
+    "sorties_touchees": [
+     "+3%",
+     "+5%",
+     "+8%",
+     "+12%"
+    ],
+    "prix_marche": 730.47,
+    "marche_pct": 0.15
+   },
+   "verdict": "bonne abstention",
+   "cause": "Le titre était déjà en forte hausse à l'ouverture. La seule news connue alors (09:32 NY) rapporte un projet de connectivité satellite vers les ordinateurs portables, et elle paraît trop légère pour un tel gap. L'annonce majeure, la sélection par la coentreprise AT&T/T-Mobile/Verizon, est horodatée 14:02 NY, donc après le gap : le lien avec le mouvement n'est pas prouvé par les horaires.",
+   "certitude": "hypothèse",
+   "type": "contrat_ou_produit",
+   "preuves": [
+    {
+     "titre": "AST SpaceMobile Explores Direct-to-Laptop Satellite Connectivity",
+     "date": "2026-12-21T14:32:04Z",
+     "url": "https://www.finanznachrichten.de/nachrichten-branche/telekom.htm",
+     "connue_au_moment_du_choix": true
+    },
+    {
+     "titre": "AST SpaceMobile Selected as First Strategic Direct-to-Device Satellite Partner by AT&T, T-Mobile, and Verizon Joint Venture",
+     "date": "2026-12-21T19:02:18Z",
+     "url": "https://www.globenewswire.com/news-release/2026/12/21/3425192/0/en/at-t-t-mobile-and-verizon-joint-venture-selects-ast-spacemobile-as-first-strategic-direct-to-device-satellite-partner-to-help-end-dead-zones.html",
+     "connue_au_moment_du_choix": false
+    }
+   ],
+   "signal_a_reperer": "Aucun signal visible avant le gap ; à 09:45 le signal était négatif : forte hausse déjà faite sur une info de type « reportedly ».",
+   "achat_et_vente": "Il ne fallait pas acheter à 09:45 (34,26) : plus haut +3,47 % à 10:00, puis repli à -7,24 % à 13:00 et stop touché à -7 %. Seule une sortie immédiate à +3 % était gagnante.",
+   "erreur_de_raisonnement": "Aucune : le titre n'a pas été étudié et l'abstention était juste au vu de ce qui était connu. L'annonce du partenariat est arrivée après le point de décision et ne peut pas servir à juger ce choix.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": -4.17
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": -4.32
+    },
+    "plus_haut_pct": 3.47,
+    "plus_bas_pct": -7.24,
+    "vente_a_objectif_pct": {
+     "+3%": 3.0,
+     "+5%": -7.0,
+     "+8%": -7.0,
+     "+12%": -7.0
+    },
+    "verdict": "bonne abstention"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "RIVN",
+   "statut": "repéré par la garde, jamais étudié en réunion",
+   "prix_vu": 13.36,
+   "variation_jour_pct": 10.27,
+   "simulation": {
+    "prix_achat_possible": 13.44,
+    "stop_pct": 7,
+    "heure_achat_NY": "10:15",
+    "plus_haut_ensuite_pct": 3.83,
+    "heure_plus_haut_NY": "15:45",
+    "plus_bas_ensuite_pct": -1.19,
+    "heure_plus_bas_NY": "10:45",
+    "garde_jusqu_au_bilan_pct": 3.05,
+    "vente_a_objectif_pct": {
+     "+3%": 3.0,
+     "+5%": 3.05,
+     "+8%": 3.05,
+     "+12%": 3.05
+    },
+    "sorties_touchees": [
+     "+3%"
+    ],
+    "prix_marche": 730.575,
+    "marche_pct": 0.13
+   },
+   "verdict": "occasion ratée",
+   "cause": "Aucune news propre au titre. Tout le compartiment automobile montait le même jour (GM +7,4 %, F +5,3 %, XPEV +7,7 %) alors que le SPY était quasi stable depuis l'ouverture : un mouvement sectoriel est probable, sans preuve de son déclencheur.",
+   "certitude": "hypothèse",
+   "type": "secteur",
+   "preuves": [],
+   "signal_a_reperer": "Plusieurs constructeurs (GM, F, XPEV) en forte hausse simultanée dès la matinée alors que l'indice ne bouge pas : la hausse touche tout le secteur.",
+   "achat_et_vente": "Un achat à 10:15 (13,44) touchait l'objectif +3 % et finissait à +3,05 %, avec un plus haut de +3,83 % à 15:45 et un creux limité à -1,19 %. L'essentiel des +10 % du jour était déjà fait avant que le desk voie le titre : gain accessible modeste, à prendre à +3 % ou à la clôture.",
+   "erreur_de_raisonnement": "Pas de thèse à juger, le titre n'a jamais été étudié en réunion. Le manque vient de la lecture sectorielle : une hausse simultanée de plusieurs constructeurs aurait dû déclencher une étude, même sans news sur le titre.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": 3.05
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": 2.92
+    },
+    "plus_haut_pct": 3.83,
+    "plus_bas_pct": -1.19,
+    "vente_a_objectif_pct": {
+     "+3%": 3.0,
+     "+5%": 3.05,
+     "+8%": 3.05,
+     "+12%": 3.05
+    },
+    "verdict": "occasion ratée"
+   }
+  },
+  {
+   "jour": "2026-12-21",
+   "symbol": "ONDS",
+   "statut": "repéré par la garde, jamais étudié en réunion",
+   "prix_vu": 5.23,
+   "variation_jour_pct": 9.68,
+   "simulation": {
+    "prix_achat_possible": 5.32,
+    "stop_pct": 7,
+    "heure_achat_NY": "09:45",
+    "plus_haut_ensuite_pct": 1.32,
+    "heure_plus_haut_NY": "09:45",
+    "plus_bas_ensuite_pct": -5.08,
+    "heure_plus_bas_NY": "11:30",
+    "garde_jusqu_au_bilan_pct": -3.1,
+    "vente_a_objectif_pct": {
+     "+3%": -3.1,
+     "+5%": -3.1,
+     "+8%": -3.1,
+     "+12%": -3.1
+    },
+    "sorties_touchees": [],
+    "prix_marche": 730.47,
+    "marche_pct": 0.15
+   },
+   "verdict": "bonne abstention",
+   "cause": "Aucune news fournie et la hausse du jour était faite avant 09:45. D'autres petites valeurs défense/spatial montaient aussi (KRMN +8 %, MRCY +6,3 %), mais rien ne permet d'établir la cause.",
+   "certitude": "inconnue",
+   "type": "inconnu",
+   "preuves": [],
+   "signal_a_reperer": "Aucun signal visible avant ; à 09:45 le plus haut était déjà atteint, sur un gap sans catalyseur identifié.",
+   "achat_et_vente": "Il ne fallait pas acheter : entrée à 5,32 à 09:45, plus haut immédiat +1,32 %, puis repli à -5,08 % à 11:30 et bilan à -3,1 %. Aucun objectif n'a été touché.",
+   "erreur_de_raisonnement": "Aucune : le titre n'a pas été étudié et l'abstention était correcte. Les +9,7 % affichés sur la journée n'étaient pas un gain accessible après l'ouverture.",
+   "suite": {
+    "seances_suivies": 0,
+    "clotures_pct": {
+     "J+0": -3.1
+    },
+    "clotures_moins_marche_pct": {
+     "J+0": -3.25
+    },
+    "plus_haut_pct": 1.32,
+    "plus_bas_pct": -5.08,
+    "vente_a_objectif_pct": {
+     "+3%": -3.1,
+     "+5%": -3.1,
+     "+8%": -3.1,
+     "+12%": -3.1
     },
     "verdict": "bonne abstention"
    }
@@ -12464,136 +12363,174 @@ window.TRADING_DATA = {
   "reunions_notees": 16,
   "horizons": {
    "1": {
-    "reunions": 7,
-    "ancienne": 0.53,
-    "nouvelle": -0.04,
-    "nouvelle_gagne": 1
+    "reunions": 11,
+    "ancienne": 0.37,
+    "nouvelle": -0.24,
+    "nouvelle_gagne": 2
    }
   }
  },
  "dernier_cycle": {
-  "id": "2026-12-21_2025",
-  "timestamp": "2026-12-21T20:25:31.824972+00:00",
+  "id": "2026-12-22_0509",
+  "timestamp": "2026-12-22T05:09:07.863832+00:00",
   "president": "claude",
   "risk_level": "equilibre",
   "style": "swing",
-  "erreurs": [
-   "gestion des positions : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
-   "analyse GPT : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
-   "risk manager : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
-   "vérificateur : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
-  ],
+  "erreurs": [],
   "steps": {
    "crypto": {
     "fiches": {
-     "BTC/USD": {
-      "nom": "Bitcoin",
-      "prix": 44685.75,
-      "ecart_cotation_pct": 0.01,
-      "variation_24h_pct": -4.6,
-      "variation_7j_pct": -4.46,
-      "depuis_le_plus_haut_24h_pct": -3.71,
+     "HYPE/USD": {
+      "nom": "Hype",
+      "prix": 64.92795,
+      "ecart_cotation_pct": 0.49,
+      "variation_24h_pct": -3.69,
+      "variation_7j_pct": 7.65,
+      "depuis_le_plus_haut_24h_pct": -2.8,
       "pourquoi_ici": [
        "tendance"
       ],
-      "rang_tendance": 2,
-      "titres_qui_la_citent": [
-       "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-       "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-       "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-       "Bitcoin slips below $46k after $900M in weekly ETF outflows"
-      ],
+      "rang_tendance": 3,
       "avis_sonnet": {
-       "note": 2,
+       "note": 1,
        "type": "rien",
-       "resume": "Recul de 4,6 % expliqué par 900 M$ de sorties d'ETF et la tension Iran/États-Unis; Strategy a triplé ses achats."
+       "resume": "Tendance rang 3, +7,65% sur 7 j mais -3,69% sur 24 h. Aucun titre ne l'explique, mouvement propre."
       }
      },
-     "SOL/USD": {
-      "nom": "Solana",
-      "prix": 57.063900000000004,
-      "ecart_cotation_pct": 0.05,
-      "variation_24h_pct": -5.32,
-      "variation_7j_pct": 0.01,
-      "depuis_le_plus_haut_24h_pct": -4.02,
+     "PEPE/USD": {
+      "nom": "Pepe",
+      "prix": 3.91e-06,
+      "ecart_cotation_pct": 0.51,
+      "variation_24h_pct": -2.62,
+      "variation_7j_pct": 13.83,
+      "depuis_le_plus_haut_24h_pct": -2.74,
       "pourquoi_ici": [
        "tendance"
       ],
       "rang_tendance": 6,
+      "avis_sonnet": {
+       "note": 1,
+       "type": "hausse",
+       "resume": "+13,83% sur 7 j, léger repli de 2,6% sur 24 h, proche du plus haut. Cause inconnue, pas de mauvaise nouvelle."
+      }
+     },
+     "SOL/USD": {
+      "nom": "Solana",
+      "prix": 57.7,
+      "ecart_cotation_pct": 0.1,
+      "variation_24h_pct": -2.6,
+      "variation_7j_pct": 4.06,
+      "depuis_le_plus_haut_24h_pct": -2.48,
+      "pourquoi_ici": [
+       "tendance"
+      ],
+      "rang_tendance": 12,
       "titres_qui_la_citent": [
        "BlackRock, VanEck funds rank highest in Solana token risk assessment"
       ],
       "avis_sonnet": {
        "note": 1,
        "type": "rien",
-       "resume": "Recul de 5 % en phase avec le marché; le titre BlackRock/VanEck sur l'évaluation du risque n'est pas un catalyseur clair."
+       "resume": "+4% sur 7 j, -2,6% sur 24 h. Le titre sur l'évaluation du risque des fonds n'explique pas le prix."
       }
      },
      "ETH/USD": {
       "nom": "Ethereum",
-      "prix": 1472.525,
-      "ecart_cotation_pct": 0.02,
-      "variation_24h_pct": -5.26,
-      "variation_7j_pct": 1.82,
-      "depuis_le_plus_haut_24h_pct": -4.41,
+      "prix": 1488.65,
+      "ecart_cotation_pct": 0.03,
+      "variation_24h_pct": -1.33,
+      "variation_7j_pct": 7.98,
+      "depuis_le_plus_haut_24h_pct": -2.26,
       "pourquoi_ici": [
        "tendance"
       ],
-      "rang_tendance": 7,
+      "rang_tendance": 14,
       "titres_qui_la_citent": [
        "Ethereum plans to suspend security penalty over quantum attack concerns",
-       "Ethereum wallets should be quantum-safe without moving funds in 2027",
-       "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts"
+       "Ethereum wallets should be quantum-safe without moving funds in 2027"
       ],
       "avis_sonnet": {
        "note": 1,
-       "type": "rien",
-       "resume": "Baisse de 5 % avec le marché; titres sur la suspension d'une pénalité de sécurité (menace quantique), sans choc précis."
+       "type": "hausse",
+       "resume": "+8% sur 7 j, -1,3% sur 24 h. Titres sur la sécurité quantique, sans lien direct avec le prix."
       }
      },
-     "XRP/USD": {
-      "nom": "Ripple",
-      "prix": 0.7488385,
-      "ecart_cotation_pct": 0.38,
-      "variation_24h_pct": -4.95,
-      "variation_7j_pct": -2.39,
-      "depuis_le_plus_haut_24h_pct": -3.8,
+     "AAVE/USD": {
+      "nom": "Aave",
+      "prix": 92.6636,
+      "ecart_cotation_pct": 0.22,
+      "variation_24h_pct": -1.23,
+      "variation_7j_pct": 8.64,
+      "depuis_le_plus_haut_24h_pct": -1.31,
       "pourquoi_ici": [
        "tendance"
       ],
-      "rang_tendance": 11,
+      "rang_tendance": 8,
       "avis_sonnet": {
        "note": 1,
-       "type": "rien",
-       "resume": "Baisse de 5 % en 24 h dans le sillage du marché; cause inconnue, aucune mauvaise nouvelle propre."
-      }
-     },
-     "HYPE/USD": {
-      "nom": "Hype",
-      "prix": 64.5555,
-      "ecart_cotation_pct": 0.44,
-      "variation_24h_pct": -3.49,
-      "variation_7j_pct": 3.73,
-      "depuis_le_plus_haut_24h_pct": -4.24,
-      "pourquoi_ici": [
-       "tendance"
-      ],
-      "rang_tendance": 4,
-      "avis_sonnet": {
-       "note": 1,
-       "type": "rien",
-       "resume": "Baisse de 3,5 % en 24 h mais +3,7 % sur 7 j; tendance sans explication, pas de mauvaise nouvelle propre."
+       "type": "hausse",
+       "resume": "+8,64% sur 7 j, repli de 1,2% sur 24 h, proche du plus haut. Cause inconnue, sans mauvaise nouvelle."
       }
      }
     },
     "achetables": [
-     "BTC/USD",
+     "HYPE/USD",
+     "PEPE/USD",
      "SOL/USD",
      "ETH/USD",
-     "XRP/USD",
-     "HYPE/USD"
+     "AAVE/USD"
     ],
     "news": [
+     {
+      "titre": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "source": "Cointelegraph",
+      "date": "2026-12-22T03:36:21+00:00"
+     },
+     {
+      "titre": "Bitmax jumps 30% on plan to sell all its bitcoin and buy a fuel cell business",
+      "source": "Forexlive",
+      "date": "2026-12-22T03:32:49+00:00"
+     },
+     {
+      "titre": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "source": "Cointelegraph",
+      "date": "2026-12-22T00:25:54+00:00"
+     },
+     {
+      "titre": "Bangladesh banks begin restoring online services after cyberattack fears",
+      "source": "Cointelegraph",
+      "date": "2026-12-21T23:56:36+00:00"
+     },
+     {
+      "titre": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+      "source": "Cointelegraph",
+      "date": "2026-12-21T23:08:15+00:00"
+     },
+     {
+      "titre": "US Congress passes bill to ban prediction market bets on war, death",
+      "source": "Cointelegraph",
+      "date": "2026-12-21T21:40:33+00:00"
+     },
+     {
+      "titre": "AI models cast doubt on agentic payments gaining traction in 2027",
+      "source": "Cointelegraph",
+      "date": "2026-12-21T21:00:29+00:00"
+     },
+     {
+      "titre": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+      "source": "CoinDesk",
+      "date": "2026-12-21T20:52:58+00:00"
+     },
+     {
+      "titre": "JPMorgan extends blockchain deposit services to Japanese lenders",
+      "source": "Cointelegraph",
+      "date": "2026-12-21T20:38:35+00:00"
+     },
+     {
+      "titre": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+      "source": "CoinDesk",
+      "date": "2026-12-21T20:34:32+00:00"
+     },
      {
       "titre": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
       "source": "Cointelegraph",
@@ -12603,61 +12540,17 @@ window.TRADING_DATA = {
       "titre": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
       "source": "Cointelegraph",
       "date": "2026-12-21T18:26:41+00:00"
-     },
-     {
-      "titre": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "source": "Cointelegraph",
-      "date": "2026-12-21T17:42:56+00:00"
-     },
-     {
-      "titre": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-      "source": "Cointelegraph",
-      "date": "2026-12-21T16:48:15+00:00"
-     },
-     {
-      "titre": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-      "source": "CoinDesk",
-      "date": "2026-12-21T13:59:30+00:00"
-     },
-     {
-      "titre": "Aptos community approves post-quantum signatures with 100% support",
-      "source": "Cointelegraph",
-      "date": "2026-12-21T13:51:00+00:00"
-     },
-     {
-      "titre": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-      "source": "Cointelegraph",
-      "date": "2026-12-21T13:28:07+00:00"
-     },
-     {
-      "titre": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-      "source": "Cointelegraph",
-      "date": "2026-12-21T12:53:55+00:00"
-     },
-     {
-      "titre": "Ethereum plans to suspend security penalty over quantum attack concerns",
-      "source": "CoinDesk",
-      "date": "2026-12-21T12:49:28+00:00"
-     },
-     {
-      "titre": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-      "source": "Cointelegraph",
-      "date": "2026-12-21T12:14:52+00:00"
-     },
-     {
-      "titre": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
-      "source": "CoinDesk",
-      "date": "2026-12-21T12:02:08+00:00"
-     },
-     {
-      "titre": "US Senate confirms four new SEC, CFTC commissioners",
-      "source": "Cointelegraph",
-      "date": "2026-12-21T10:32:11+00:00"
      }
     ],
     "presélection": {
      "ONDO/USD": [
       "forte_baisse",
+      "tendance"
+     ],
+     "HYPE/USD": [
+      "tendance"
+     ],
+     "PEPE/USD": [
       "tendance"
      ],
      "SOL/USD": [
@@ -12666,13 +12559,10 @@ window.TRADING_DATA = {
      "ETH/USD": [
       "tendance"
      ],
-     "XRP/USD": [
+     "AAVE/USD": [
       "tendance"
      ],
      "BTC/USD": [
-      "tendance"
-     ],
-     "HYPE/USD": [
       "tendance"
      ]
     },
@@ -12680,1212 +12570,75 @@ window.TRADING_DATA = {
      "ONDO/USD": {
       "note": 0,
       "type": "rien",
-      "resume": "Chute de 19 % en 24 h et 25 % en 7 j; tendance due à l'effondrement; bataille judiciaire pour le contrôle du projet, mauvaise nouvelle propre."
-     },
-     "SOL/USD": {
-      "note": 1,
-      "type": "rien",
-      "resume": "Recul de 5 % en phase avec le marché; le titre BlackRock/VanEck sur l'évaluation du risque n'est pas un catalyseur clair."
-     },
-     "ETH/USD": {
-      "note": 1,
-      "type": "rien",
-      "resume": "Baisse de 5 % avec le marché; titres sur la suspension d'une pénalité de sécurité (menace quantique), sans choc précis."
-     },
-     "XRP/USD": {
-      "note": 1,
-      "type": "rien",
-      "resume": "Baisse de 5 % en 24 h dans le sillage du marché; cause inconnue, aucune mauvaise nouvelle propre."
-     },
-     "BTC/USD": {
-      "note": 2,
-      "type": "rien",
-      "resume": "Recul de 4,6 % expliqué par 900 M$ de sorties d'ETF et la tension Iran/États-Unis; Strategy a triplé ses achats."
+      "resume": "En tendance seulement car elle s'effondre (-19% en 24 h) alors que le marché baisse peu. Le titre cité évoque une bataille de contrôle."
      },
      "HYPE/USD": {
       "note": 1,
       "type": "rien",
-      "resume": "Baisse de 3,5 % en 24 h mais +3,7 % sur 7 j; tendance sans explication, pas de mauvaise nouvelle propre."
+      "resume": "Tendance rang 3, +7,65% sur 7 j mais -3,69% sur 24 h. Aucun titre ne l'explique, mouvement propre."
+     },
+     "PEPE/USD": {
+      "note": 1,
+      "type": "hausse",
+      "resume": "+13,83% sur 7 j, léger repli de 2,6% sur 24 h, proche du plus haut. Cause inconnue, pas de mauvaise nouvelle."
+     },
+     "SOL/USD": {
+      "note": 1,
+      "type": "rien",
+      "resume": "+4% sur 7 j, -2,6% sur 24 h. Le titre sur l'évaluation du risque des fonds n'explique pas le prix."
+     },
+     "ETH/USD": {
+      "note": 1,
+      "type": "hausse",
+      "resume": "+8% sur 7 j, -1,3% sur 24 h. Titres sur la sécurité quantique, sans lien direct avec le prix."
+     },
+     "AAVE/USD": {
+      "note": 1,
+      "type": "hausse",
+      "resume": "+8,64% sur 7 j, repli de 1,2% sur 24 h, proche du plus haut. Cause inconnue, sans mauvaise nouvelle."
+     },
+     "BTC/USD": {
+      "note": 1,
+      "type": "rien",
+      "resume": "Quasi stable (-0,29% sur 24 h, +1,8% sur 7 j). Titres sur sorties d'ETF et tension Iran-USA pèsent sur le marché."
      }
     }
    },
    "recherche": {
-    "resume": "S&P 500 en hausse de 0.54 % aujourd'hui. Plus forte hausse des titres suivis : AGLT (+16.75 %). Plus forte baisse : KMX (-1.83 %). 31 actualité(s) collectée(s).",
-    "snapshots": {
-     "BA": {
-      "prix": 160.78,
-      "variation_jour_pct": 2.83,
-      "variation_depuis_ouverture_pct": 2.31,
-      "volume": 286097,
-      "plus_haut": 160.84,
-      "plus_bas": 157.15
-     },
-     "MLYS": {
-      "prix": 13.51,
-      "variation_jour_pct": 6.71,
-      "variation_depuis_ouverture_pct": -5.98,
-      "volume": 430415,
-      "plus_haut": 14.45,
-      "plus_bas": 12.475
-     },
-     "RKLB": {
-      "prix": 61.46,
-      "variation_jour_pct": 2.54,
-      "variation_depuis_ouverture_pct": -2.15,
-      "volume": 564353,
-      "plus_haut": 65.11,
-      "plus_bas": 60.48
-     },
-     "RBLX": {
-      "prix": 79.17,
-      "variation_jour_pct": 10.19,
-      "variation_depuis_ouverture_pct": 8.59,
-      "volume": 1424466,
-      "plus_haut": 79.62,
-      "plus_bas": 72.81
-     },
-     "KMX": {
-      "prix": 59.16,
-      "variation_jour_pct": -1.83,
-      "variation_depuis_ouverture_pct": -1.71,
-      "volume": 195907,
-      "plus_haut": 60.73,
-      "plus_bas": 58.58
-     },
-     "ASTS": {
-      "prix": 32.655,
-      "variation_jour_pct": 16.13,
-      "variation_depuis_ouverture_pct": 0.69,
-      "volume": 2364707,
-      "plus_haut": 35.45,
-      "plus_bas": 31.78
-     },
-     "F": {
-      "prix": 12.435,
-      "variation_jour_pct": 4.85,
-      "variation_depuis_ouverture_pct": 3.93,
-      "volume": 2764731,
-      "plus_haut": 12.44,
-      "plus_bas": 11.95
-     },
-     "ANIP": {
-      "prix": 77.13,
-      "variation_jour_pct": 2.73,
-      "variation_depuis_ouverture_pct": 1.88,
-      "volume": 26884,
-      "plus_haut": 78.46,
-      "plus_bas": 75.705
-     },
-     "RIVN": {
-      "prix": 13.78,
-      "variation_jour_pct": 9.71,
-      "variation_depuis_ouverture_pct": 8.12,
-      "volume": 1951577,
-      "plus_haut": 13.78,
-      "plus_bas": 12.745
-     },
-     "VST": {
-      "prix": 149.195,
-      "variation_jour_pct": 6.69,
-      "variation_depuis_ouverture_pct": 1.9,
-      "volume": 332661,
-      "plus_haut": 150,
-      "plus_bas": 144.96
-     },
-     "PS": {
-      "prix": 38.01,
-      "variation_jour_pct": 9.63,
-      "variation_depuis_ouverture_pct": 3.09,
-      "volume": 32714,
-      "plus_haut": 38.065,
-      "plus_bas": 36.26
-     },
-     "U": {
-      "prix": 54.17,
-      "variation_jour_pct": 8.45,
-      "variation_depuis_ouverture_pct": 5.7,
-      "volume": 933394,
-      "plus_haut": 55.295,
-      "plus_bas": 50.48
-     },
-     "NUVB": {
-      "prix": 5.55,
-      "variation_jour_pct": 3.26,
-      "variation_depuis_ouverture_pct": 2.97,
-      "volume": 337158,
-      "plus_haut": 5.655,
-      "plus_bas": 5.31
-     },
-     "SUPN": {
-      "prix": 33.55,
-      "variation_jour_pct": 5.17,
-      "variation_depuis_ouverture_pct": 5.99,
-      "volume": 190039,
-      "plus_haut": 34.03,
-      "plus_bas": 31.655
-     },
-     "ALM": {
-      "prix": 8.22,
-      "variation_jour_pct": 4.18,
-      "variation_depuis_ouverture_pct": -1.26,
-      "volume": 215370,
-      "plus_haut": 8.58,
-      "plus_bas": 8.12
-     },
-     "TSLA": {
-      "prix": 394.42,
-      "variation_jour_pct": 0.24,
-      "variation_depuis_ouverture_pct": -1.84,
-      "volume": 577503,
-      "plus_haut": 406.02,
-      "plus_bas": 392.76
-     },
-     "TDOC": {
-      "prix": 9.035,
-      "variation_jour_pct": 7.69,
-      "variation_depuis_ouverture_pct": 6.54,
-      "volume": 485510,
-      "plus_haut": 9.05,
-      "plus_bas": 8.48
-     },
-     "AGLT": {
-      "prix": 15.89,
-      "variation_jour_pct": 16.75,
-      "variation_depuis_ouverture_pct": 10.39,
-      "volume": 189276,
-      "plus_haut": 15.89,
-      "plus_bas": 14.275
-     },
-     "HOOD": {
-      "prix": 75.44,
-      "variation_jour_pct": 3.12,
-      "variation_depuis_ouverture_pct": 1.13,
-      "volume": 503976,
-      "plus_haut": 75.83,
-      "plus_bas": 72.78
-     },
-     "XE": {
-      "prix": 10.455,
-      "variation_jour_pct": 9.99,
-      "variation_depuis_ouverture_pct": -1.09,
-      "volume": 630447,
-      "plus_haut": 11.32,
-      "plus_bas": 9.99
-     },
-     "ESLT": {
-      "prix": 858.745,
-      "variation_jour_pct": 1.23,
-      "variation_depuis_ouverture_pct": -0.27,
-      "volume": 3874,
-      "plus_haut": 865.95,
-      "plus_bas": 853.22
-     },
-     "BB": {
-      "prix": 13.34,
-      "variation_jour_pct": 4.87,
-      "variation_depuis_ouverture_pct": 2.62,
-      "volume": 726861,
-      "plus_haut": 13.38,
-      "plus_bas": 12.74
-     },
-     "KRMN": {
-      "prix": 41.675,
-      "variation_jour_pct": 8.44,
-      "variation_depuis_ouverture_pct": 1.08,
-      "volume": 87309,
-      "plus_haut": 42.3,
-      "plus_bas": 40.52
-     },
-     "RDDT": {
-      "prix": 113.365,
-      "variation_jour_pct": 5.13,
-      "variation_depuis_ouverture_pct": 2.87,
-      "volume": 197661,
-      "plus_haut": 113.88,
-      "plus_bas": 110.2
-     },
-     "CTRI": {
-      "prix": 25.665,
-      "variation_jour_pct": 2.5,
-      "variation_depuis_ouverture_pct": 1.78,
-      "volume": 118358,
-      "plus_haut": 25.74,
-      "plus_bas": 25.05
-     },
-     "HRMY": {
-      "prix": 40.85,
-      "variation_jour_pct": 2.66,
-      "variation_depuis_ouverture_pct": 2.87,
-      "volume": 125890,
-      "plus_haut": 41.165,
-      "plus_bas": 39.445
-     },
-     "QMCO": {
-      "prix": 20.31,
-      "variation_jour_pct": 6.56,
-      "variation_depuis_ouverture_pct": 4.99,
-      "volume": 42755,
-      "plus_haut": 20.355,
-      "plus_bas": 18.98
-     },
-     "THO": {
-      "prix": 64.56,
-      "variation_jour_pct": 2.93,
-      "variation_depuis_ouverture_pct": 2.1,
-      "volume": 176428,
-      "plus_haut": 65.17,
-      "plus_bas": 63.23
-     }
-    },
-    "news": [
-     {
-      "symbol": "ASTS",
-      "titre": "AST SpaceMobile Selected as First Strategic Direct-to-Device Satellite Partner by AT&T, T-Mobile, and Verizon Joint Venture",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T19:02:18Z",
-      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425192/0/en/at-t-t-mobile-and-verizon-joint-venture-selects-ast-spacemobile-as-first-strategic-direct-to-device-satellite-partner-to-help-end-dead-zones.html"
-     },
-     {
-      "symbol": "ASTS",
-      "titre": "AST SpaceMobile Explores Direct-to-Laptop Satellite Connectivity",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T14:32:04Z",
-      "url": "https://www.finanznachrichten.de/nachrichten-branche/telekom.htm"
-     },
-     {
-      "symbol": "XE",
-      "titre": "X-Energy, Amazon, and Vistra Announce Joint Development Agreement for 12-Unit Xe-100 SMR Project",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T12:32:08Z",
-      "url": "https://www.globenewswire.com/news-release/2026/12/21/3424928/0/en/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania.html"
-     },
-     {
-      "symbol": "MLYS",
-      "titre": "FDA Approves Mineralys Therapeutics' Lohypto (lorundrostat) for Hypertension",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T14:02:15Z",
-      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425021/0/en/fda-approves-mineralys-therapeutics-lohypto-lorundrostat-for-adults-with-hypertension-not-adequately-controlled-on-other-antihypertensive-medications.html"
-     },
-     {
-      "symbol": "ESLT",
-      "titre": "Elbit Systems Secures German Missile Contracts and Local Production Agreement",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T12:01:40Z",
-      "url": "https://www.poppress.de/en/elbit-systems-wins-german-missile-contracts-and-plans-local-production-50535/"
-     },
-     {
-      "symbol": "VST",
-      "titre": "Vistra, Amazon, and X-energy Announce Advanced Nuclear Development Project",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T11:31:52Z",
-      "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html"
-     },
-     {
-      "symbol": "PS",
-      "titre": "Citigroup Upgrades Pershing Square to Buy from Sell",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T14:32:53Z",
-      "url": "https://www.marketscreener.com/news/citigroup-upgrades-pershing-square-to-buy-from-sell-price-target-is-45-ce7850d3d980f22d"
-     },
-     {
-      "symbol": "HRMY",
-      "titre": "Harmony Biosciences Acquires Neurelis",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T14:32:52Z",
-      "url": "https://www.biobucks.co/biotech-ma-tracker"
-     },
-     {
-      "symbol": "KRMN",
-      "titre": "Karman Wins $180 Million Long-Term Agreement Supporting Munitions Acceleration Council Program",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T14:33:30Z",
-      "url": "https://www.marketscreener.com/news/karman-wins-180-million-long-term-agreement-supporting-munitions-acceleration-council-program-ce7850d3d880f126"
-     },
-     {
-      "symbol": "THO",
-      "titre": "THOR Industries Announces Long-Term Strategic Vision and $350 Million EBITDA Target",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T12:32:13Z",
-      "url": "https://www.prnewswire.com/news-releases/thor-industries-outlines-long-term-strategic-vision-and-related-earnings-improvement-302972022.html"
-     },
-     {
-      "symbol": "RBLX",
-      "titre": "Oppenheimer Adjusts Roblox Price Target to $84 From $55",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T14:32:49Z",
-      "url": "https://www.marketscreener.com/news/oppenheimer-adjusts-roblox-price-target-to-84-from-55-maintains-outperform-rating-ce7850d3d88ff622"
-     },
-     {
-      "symbol": "BA",
-      "titre": "Boeing 777-9 Flight Testing Progress",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T19:02:26Z",
-      "url": "https://www.marketscreener.com/news/boeing-says-777-9-flight-testing-continues-as-ge-aerospace-works-on-ge9x-redesign-ce7850d3da8df420"
-     },
-     {
-      "symbol": "BA",
-      "titre": "US State Department Announces $3.2 Billion Guided Munitions Sale to Israel Involving Boeing",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T12:32:07Z",
-      "url": "https://www.commondreams.org/news/congress-trump-arms-sale-israel"
-     },
-     {
-      "symbol": "BA",
-      "titre": "Atlas Air and Nippon Cargo Airlines Expand Partnership with Two Additional Boeing 747-400 Freighters",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T12:32:07Z",
-      "url": "https://cargonewswire.com/atlas-air-worldwide-and-nippon-cargo-airlines-expand-strategic-partnership-with-two-additional-boeing-747-400-freighters-2/"
-     },
-     {
-      "symbol": "F",
-      "titre": "1776 Off-Road Launches 2027 Ford Vehicle Modification Range",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T14:31:52Z",
-      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425185/0/en/1776-off-road-launches-full-2027-ford-truck-suv-lineup.html"
-     },
-     {
-      "symbol": "HOOD",
-      "titre": "Robinhood Director Meyer Malka Acquires 222,000 Shares",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T19:02:00Z",
-      "url": "https://www.baystreet.ca/stockstowatch/24645/Stocks-to-Watch-Today"
-     },
-     {
-      "symbol": "HOOD",
-      "titre": "Mizuho Adjusts Price Target on Robinhood Markets to $110 From $130",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T13:02:38Z",
-      "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-robinhood-markets-to-110-from-130-ce7850d3d98ff72d"
-     },
-     {
-      "symbol": "HOOD",
-      "titre": "Robinhood Expands Agentic Trading Capabilities with Level 3 Options",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T11:32:08Z",
-      "url": "https://www.moomoo.com/hans/news/post/1008176819/agentic-trading-is-taking-off-wsj"
-     },
-     {
-      "symbol": "KMX",
-      "titre": "Stifel Adjusts CarMax Price Target",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T19:02:29Z",
-      "url": "https://www.moomoo.com/news/flash/1008183159/carmax-inc-stifel-raises-target-price-to-60-from-55"
-     },
-     {
-      "symbol": "TSLA",
-      "titre": "Tesla Receives Swiss Regulatory Approval for Assisted Driving System",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T16:02:21Z",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/tesla-aktie-gefragt-werksleiter-kuendigt-tausende-neue-jobs-in-gruenheide-an-schweizer-zulassung-fuer-fahrassistenten-1036848207"
-     },
-     {
-      "symbol": "ALM",
-      "titre": "Almonty Industries Announces Sangdong Tungsten Plant Reaches Steady-State Operations",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T12:33:39Z",
-      "url": "https://stockhouse.com/news/newswire/2026/12/21/almonty-says-sangdong-tungsten-plant-reaches-steady-state-operations"
-     },
-     {
-      "symbol": "TSLA",
-      "titre": "Tesla Launches Supervised Pilot Shuttle Program in Grünheide",
-      "source": "fiscal.ai",
-      "date": "2026-12-21T11:31:40Z",
-      "url": "https://www.163.com/dy/article/LEMKV98B0529ECH8.html"
-     },
-     {
-      "symbol": "TSLA",
-      "titre": "Tesla Installs First European Megacharger in Germany",
-      "source": "fiscal.ai",
-      "date": "2026-12-20T02:01:37Z",
-      "url": "https://www.basenor.com/blogs/news/teslas-first-european-megacharger-spotted-in-germany"
-     },
-     {
-      "symbol": "TSLA",
-      "titre": "Tesla Receives Approval for Driverless Robotaxi Testing in Arizona",
-      "source": "fiscal.ai",
-      "date": "2026-12-19T03:01:29Z",
-      "url": "https://www.basenor.com/blogs/news/tesla-wins-arizona-dmv-approval-for-driverless-robotaxi-testing"
-     },
-     {
-      "symbol": "KMX",
-      "titre": "JPMorgan and UBS Upgrade CarMax to Buy/Overweight",
-      "source": "fiscal.ai",
-      "date": "2026-12-18T12:32:45Z",
-      "url": "https://www.marketscreener.com/news/jpmorgan-upgrades-carmax-to-overweight-from-neutral-price-target-is-70-ce7850ddd08cff26"
-     },
-     {
-      "symbol": "KMX",
-      "titre": "CarMax Reports Third Quarter Fiscal 2027 Results",
-      "source": "fiscal.ai",
-      "date": "2026-12-17T19:02:46Z",
-      "url": "https://stockanalysis.com/stocks/kmx/"
-     },
-     {
-      "symbol": "KMX",
-      "titre": "CarMax Sells $200 Million of Non-Prime Auto Loans to Single Investor",
-      "source": "fiscal.ai",
-      "date": "2026-12-16T23:02:34Z",
-      "url": "https://www.marketscreener.com/news/carmax-sells-200-million-of-non-prime-auto-loans-to-single-investor-ce7850dcdc8ff124"
-     },
-     {
-      "symbol": "CTRI",
-      "titre": "UBS Upgrades Centuri to Buy From Neutral, Price Target is $29",
-      "source": "fiscal.ai",
-      "date": "2026-12-14T12:32:23Z",
-      "url": "https://www.marketscreener.com/news/ubs-upgrades-centuri-to-buy-from-neutral-price-target-is-29-ce7850ded988f420"
-     },
-     {
-      "symbol": "ALM",
-      "titre": "Almonty Industries Commences Phase II Infrastructure Build-out at Sangdong Tungsten Mine",
-      "source": "fiscal.ai",
-      "date": "2026-12-11T12:32:32Z",
-      "url": "https://finviz.com/news/432655/almonty-commences-phase-ii-infrastructure-build-out-at-sangdong-tungsten-mine-with-expansion-expected-to-nearly-double-throughput-capacity"
-     },
-     {
-      "symbol": "CTRI",
-      "titre": "Investor Reports Over 5% Stake in Centuri Holdings, Inc.",
-      "source": "fiscal.ai",
-      "date": "2026-12-09T14:01:53Z",
-      "url": "https://bigstocks.com/filing/0001539497-26-003272"
-     },
-     {
-      "symbol": "ALM",
-      "titre": "Almonty Industries Provides Update on Tungsten Market and Sangdong Mine Progress",
-      "source": "fiscal.ai",
-      "date": "2026-12-07T02:02:46Z",
-      "url": "https://www.marketscreener.com/news/almonty-industries-the-tungsten-surge-that-hasna-t-started-yet-ce7851d2d08df42d"
-     }
-    ],
-    "placements_refuges": {
-     "GLD": {
-      "prix": 331.01,
-      "variation_jour_pct": -0.9,
-      "variation_depuis_ouverture_pct": -0.31,
-      "volume": 123804,
-      "plus_haut": 332.915,
-      "plus_bas": 330.81
-     },
-     "IEF": {
-      "prix": 90.71,
-      "variation_jour_pct": -0.24,
-      "variation_depuis_ouverture_pct": 0.06,
-      "volume": 315013,
-      "plus_haut": 90.775,
-      "plus_bas": 90.66
-     },
-     "SGOV": {
-      "prix": 100.295,
-      "variation_jour_pct": 0.0,
-      "variation_depuis_ouverture_pct": 0.0,
-      "volume": 60541,
-      "plus_haut": 100.3,
-      "plus_bas": 100.295
-     },
-     "SPY": {
-      "prix": 731.21,
-      "variation_jour_pct": 0.54,
-      "variation_depuis_ouverture_pct": -0.03,
-      "volume": 571080,
-      "plus_haut": 733.41,
-      "plus_bas": 728.35
-     }
-    }
-   },
-   "selection": {
-    "fiches": {
-     "ASTS": {
-      "societe": "AST SpaceMobile, Inc. Class A Common Stock",
-      "famille": "Tech & Médias",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 82,
-      "variation_5_seances_pct": 40.16,
-      "variation_20_seances_pct": 28.53,
-      "volume_relatif": 7.1,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 2.15,
-      "mouvement_5_seances_en_atr": 1.92,
-      "ecart_au_plus_haut_20_seances_pct": 4.74,
-      "deja_beaucoup_monte": true,
-      "news_importante": "Choisie premier partenaire satellite direct-to-device par la coentreprise AT&T, T-Mobile et Verizon."
-     },
-     "AGLT": {
-      "societe": "Agility Robotics, Inc. Common Stock",
-      "famille": "N/A",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 86,
-      "variation_5_seances_pct": 45.08,
-      "variation_20_seances_pct": 140.76,
-      "volume_relatif": 4.04,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.65,
-      "mouvement_5_seances_en_atr": 1.67,
-      "ecart_au_plus_haut_20_seances_pct": 14.72,
-      "deja_beaucoup_monte": true
-     },
-     "XE": {
-      "societe": "X-Energy, Inc. Class A Common Stock",
-      "famille": "Industrie & Transport",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 70,
-      "variation_5_seances_pct": 20.89,
-      "variation_20_seances_pct": 6.8,
-      "volume_relatif": 5.33,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.13,
-      "mouvement_5_seances_en_atr": 1.06,
-      "ecart_au_plus_haut_20_seances_pct": -0.92,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Accord de développement avec Amazon et Vistra pour 12 unités SMR Xe-100."
-     },
-     "MLYS": {
-      "societe": "Mineralys Therapeutics, Inc. Common Stock",
-      "famille": "Tech & Médias",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 62,
-      "variation_5_seances_pct": 2.82,
-      "variation_20_seances_pct": -4.8,
-      "volume_relatif": 11.47,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.01,
-      "mouvement_5_seances_en_atr": 0.2,
-      "ecart_au_plus_haut_20_seances_pct": -18.55,
-      "deja_beaucoup_monte": false,
-      "news_importante": "La FDA approuve Lohypto (lorundrostat) contre l'hypertension."
-     },
-     "TDOC": {
-      "societe": "Teladoc Health, Inc.",
-      "famille": "Santé",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 82,
-      "variation_5_seances_pct": 19.72,
-      "variation_20_seances_pct": 15.73,
-      "volume_relatif": 2.25,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.54,
-      "mouvement_5_seances_en_atr": 1.67,
-      "ecart_au_plus_haut_20_seances_pct": 2.33,
-      "deja_beaucoup_monte": true
-     },
-     "ANIP": {
-      "societe": "ANI Pharmaceuticals, Inc.",
-      "famille": "inconnue",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 46,
-      "variation_5_seances_pct": 5.61,
-      "variation_20_seances_pct": 11.44,
-      "volume_relatif": 2.8,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.76,
-      "mouvement_5_seances_en_atr": 0.71,
-      "ecart_au_plus_haut_20_seances_pct": 1.41,
-      "deja_beaucoup_monte": false
-     },
-     "ESLT": {
-      "societe": "Elbit Systems Ltd. Ordinary Shares",
-      "famille": "Industrie & Transport",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 38,
-      "variation_5_seances_pct": 7.29,
-      "variation_20_seances_pct": 25.92,
-      "volume_relatif": 2.3,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.48,
-      "mouvement_5_seances_en_atr": 1.13,
-      "ecart_au_plus_haut_20_seances_pct": 1.18,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Contrats de missiles allemands et accord de production locale."
-     },
-     "VST": {
-      "societe": "Vistra Corp.",
-      "famille": "Énergie & Matériaux",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 77,
-      "variation_5_seances_pct": 16.99,
-      "variation_20_seances_pct": 20.24,
-      "volume_relatif": 2.97,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.66,
-      "mouvement_5_seances_en_atr": 1.7,
-      "ecart_au_plus_haut_20_seances_pct": 6.58,
-      "deja_beaucoup_monte": true,
-      "news_importante": "Projet de développement nucléaire avancé avec Amazon et X-energy."
-     },
-     "RKLB": {
-      "societe": "Rocket Lab Corporation Common Stock",
-      "famille": "inconnue",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 34,
-      "variation_5_seances_pct": 7.92,
-      "variation_20_seances_pct": 20.47,
-      "volume_relatif": 2.55,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.38,
-      "mouvement_5_seances_en_atr": 0.51,
-      "ecart_au_plus_haut_20_seances_pct": -0.02,
-      "deja_beaucoup_monte": false
-     },
-     "PS": {
-      "societe": "Pershing Square Inc.",
-      "famille": "Finance",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 65,
-      "variation_5_seances_pct": 24.29,
-      "variation_20_seances_pct": 3.0,
-      "volume_relatif": 1.48,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.37,
-      "mouvement_5_seances_en_atr": 1.4,
-      "ecart_au_plus_haut_20_seances_pct": 0.52,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Citigroup relève Pershing Square de Sell à Buy."
-     },
-     "U": {
-      "societe": "Unity Software Inc.",
-      "famille": "Tech & Médias",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 75,
-      "variation_5_seances_pct": 9.01,
-      "variation_20_seances_pct": 15.9,
-      "volume_relatif": 3.59,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.43,
-      "mouvement_5_seances_en_atr": 0.68,
-      "ecart_au_plus_haut_20_seances_pct": -3.71,
-      "deja_beaucoup_monte": false
-     },
-     "HRMY": {
-      "societe": "Harmony Biosciences Holdings, Inc. Common Stock",
-      "famille": "Santé",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 60,
-      "variation_5_seances_pct": 17.47,
-      "variation_20_seances_pct": 23.77,
-      "volume_relatif": 2.49,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.68,
-      "mouvement_5_seances_en_atr": 1.88,
-      "ecart_au_plus_haut_20_seances_pct": 1.59,
-      "deja_beaucoup_monte": true,
-      "news_importante": "Harmony Biosciences acquiert Neurelis, acquisition majeure."
-     },
-     "KRMN": {
-      "societe": "Karman Holdings Inc.",
-      "famille": "Industrie & Transport",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 48,
-      "variation_5_seances_pct": 16.46,
-      "variation_20_seances_pct": 26.2,
-      "volume_relatif": 1.34,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.28,
-      "mouvement_5_seances_en_atr": 1.05,
-      "ecart_au_plus_haut_20_seances_pct": 8.23,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Contrat à long terme de 180 M$ pour le programme de munitions."
-     },
-     "RDDT": {
-      "societe": "Reddit, Inc.",
-      "famille": "Tech & Médias",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 73,
-      "variation_5_seances_pct": 20.49,
-      "variation_20_seances_pct": 26.16,
-      "volume_relatif": 1.88,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.15,
-      "mouvement_5_seances_en_atr": 1.79,
-      "ecart_au_plus_haut_20_seances_pct": 3.93,
-      "deja_beaucoup_monte": true
-     },
-     "BB": {
-      "societe": "BlackBerry Limited",
-      "famille": "Tech & Médias",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 66,
-      "variation_5_seances_pct": 24.53,
-      "variation_20_seances_pct": 59.56,
-      "volume_relatif": 2.27,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.73,
-      "mouvement_5_seances_en_atr": 1.55,
-      "ecart_au_plus_haut_20_seances_pct": -2.54,
-      "deja_beaucoup_monte": true
-     },
-     "THO": {
-      "societe": "Thor Industries, Inc.",
-      "famille": "Industrie & Transport",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 46,
-      "variation_5_seances_pct": 2.07,
-      "variation_20_seances_pct": -14.85,
-      "volume_relatif": 3.36,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.58,
-      "mouvement_5_seances_en_atr": 0.17,
-      "ecart_au_plus_haut_20_seances_pct": -19.43,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Vision stratégique à long terme et objectif d'EBITDA de 350 M$."
-     },
-     "RBLX": {
-      "societe": "Roblox Corporation",
-      "famille": "Tech & Médias",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 70,
-      "variation_5_seances_pct": 11.62,
-      "variation_20_seances_pct": 69.77,
-      "volume_relatif": 2.92,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.88,
-      "mouvement_5_seances_en_atr": 1.01,
-      "ecart_au_plus_haut_20_seances_pct": 5.81,
-      "deja_beaucoup_monte": true
-     },
-     "QMCO": {
-      "societe": "Quantum Corporation Common Stock",
-      "famille": "inconnue",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 52,
-      "variation_5_seances_pct": 31.81,
-      "variation_20_seances_pct": 45.21,
-      "volume_relatif": 2.05,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.69,
-      "mouvement_5_seances_en_atr": 1.44,
-      "ecart_au_plus_haut_20_seances_pct": 1.92,
-      "deja_beaucoup_monte": false
-     },
-     "BA": {
-      "societe": "Boeing Company",
-      "famille": "Industrie & Transport",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 33,
-      "variation_5_seances_pct": 6.05,
-      "variation_20_seances_pct": -0.12,
-      "volume_relatif": 1.7,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.82,
-      "mouvement_5_seances_en_atr": 0.84,
-      "ecart_au_plus_haut_20_seances_pct": -9.83,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Vente de munitions guidées de 3,2 Md$ à Israël impliquant Boeing."
-     },
-     "RIVN": {
-      "societe": "Rivian Automotive, Inc. Class A Common Stock",
-      "famille": "Industrie & Transport",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 69,
-      "variation_5_seances_pct": 15.31,
-      "variation_20_seances_pct": 21.74,
-      "volume_relatif": 2.5,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.8,
-      "mouvement_5_seances_en_atr": 1.25,
-      "ecart_au_plus_haut_20_seances_pct": 7.22,
-      "deja_beaucoup_monte": true
-     },
-     "F": {
-      "societe": "Ford Motor Company",
-      "famille": "inconnue",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 51,
-      "variation_5_seances_pct": 7.17,
-      "variation_20_seances_pct": 10.41,
-      "volume_relatif": 2.02,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.33,
-      "mouvement_5_seances_en_atr": 0.9,
-      "ecart_au_plus_haut_20_seances_pct": 0.24,
-      "deja_beaucoup_monte": false
-     },
-     "HOOD": {
-      "societe": "Robinhood Markets, Inc. Class A Common Stock",
-      "famille": "Finance",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 25,
-      "variation_5_seances_pct": 12.35,
-      "variation_20_seances_pct": 9.57,
-      "volume_relatif": 1.33,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.49,
-      "mouvement_5_seances_en_atr": 0.88,
-      "ecart_au_plus_haut_20_seances_pct": -0.86,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Un administrateur achète 222 000 actions, signal de confiance, malgré une baisse d'objectif de Mizuho."
-     },
-     "SUPN": {
-      "societe": "Supernus, Inc. Common Stock",
-      "famille": "Santé",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 68,
-      "variation_5_seances_pct": 13.8,
-      "variation_20_seances_pct": 17.5,
-      "volume_relatif": 2.14,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.08,
-      "mouvement_5_seances_en_atr": 1.4,
-      "ecart_au_plus_haut_20_seances_pct": 2.87,
-      "deja_beaucoup_monte": false
-     },
-     "NUVB": {
-      "societe": "Nuvation Bio Inc.",
-      "famille": "inconnue",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 26,
-      "variation_5_seances_pct": 0.73,
-      "variation_20_seances_pct": 44.09,
-      "volume_relatif": 2.02,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.39,
-      "mouvement_5_seances_en_atr": 0.06,
-      "ecart_au_plus_haut_20_seances_pct": -2.49,
-      "deja_beaucoup_monte": false
-     }
-    },
-    "actions_examinees": 1943,
-    "finalistes": 326,
-    "retenues": 24
+    "resume": "Réunion crypto hors séance. Achetables : HYPE/USD, PEPE/USD, SOL/USD, ETH/USD, AAVE/USD.",
+    "snapshots": {},
+    "news": []
    },
    "analyse_claude": {
-    "these": "Le SPY est à +0,54 % mais plat depuis l'ouverture, après environ +5,5 % en trois séances, tandis que le compartiment à fort bêta s'envole (une dizaine de titres de la sélection entre +8 % et +17 %) et que les cryptos perdent 5 % sur la tension Iran/États-Unis. Nos statistiques, encore exploratoires, pénalisent la poursuite des hausses de 8 % et plus avec news (-3,3 % à J+1) et favorisent les hausses de 3 à 8 % avec news fraîche (+1,5 %). Je recycle donc KMX, dont le catalyseur est épuisé, et le SGOV vers deux titres de ce second groupe dans deux familles différentes (VST, HOOD), sans courir après ASTS, RBLX, AGLT ou RIVN, et sans crypto (aucune baisse de 10 %, aucune hype identifiée).",
-    "propositions": [
-     {
-      "action": "vendre",
-      "symbol": "KMX",
-      "poids_pct": 0.0,
-      "raison": "Le titre perd 1,7 % depuis l'ouverture dans un marché plat et une séance porteuse pour l'auto (F +4,9 %), deux séances après le double relèvement : le catalyseur est épuisé et le cours revient vers le comblement du gap (58,4 $), à 1,1 % du filet. L'exécution à 59,18 $ dépassait déjà la limite impérative de 57,95 $ ; je libère la place pour un catalyseur plus frais.",
-      "horizon_jours": 0,
-      "confiance": 6,
-      "categorie": "autre"
-     },
-     {
-      "action": "vendre",
-      "symbol": "SGOV",
-      "poids_pct": 0.0,
-      "raison": "Vente du refuge monétaire en premier, comme prévu au mandat, pour financer les deux achats ; le cash reste vers 17-18 % après opérations.",
-      "horizon_jours": 0,
-      "confiance": 8,
-      "categorie": "autre"
-     },
-     {
-      "action": "acheter",
-      "symbol": "VST",
-      "poids_pct": 11.7,
-      "raison": "Accord de développement nucléaire de 1 GW avec Amazon et X-energy publié ce matin : le titre tient son plus haut du jour (+1,9 % depuis l'ouverture, volume 3x) alors que XE reflue, et il est le véhicule liquide de la thèse. Il a déjà pris 17 % en 5 séances, mais une contrepartie hyperscaler peut entraîner des relèvements d'objectifs dans les jours suivants ; ne pas payer au-delà de 151 $, stop à 7 %.",
-      "horizon_jours": 5,
-      "confiance": 5,
-      "categorie": "momentum_news"
-     },
-     {
-      "action": "acheter",
-      "symbol": "HOOD",
-      "poids_pct": 11.7,
-      "raison": "Un administrateur achète 222 000 actions (environ 16 M$) et le titre monte de 3 % alors que le bitcoin perd 4,6 % : force relative nette, à moins de 1 % du plus haut de 20 séances, sans extension excessive. Cela diversifie vers la Finance ; ne pas payer au-delà de 76,5 $, stop à 7 % (titre volatil, sortie rapide si la crypto décroche encore).",
-      "horizon_jours": 5,
-      "confiance": 5,
-      "categorie": "momentum_news"
-     },
-     {
-      "action": "garder",
-      "symbol": "TSLA",
-      "poids_pct": 0.0,
-      "raison": "Gain de 8 % protégé par le filet à 389,95 $, à 1,1 % du cours. Le titre fait moins bien que le SPY aujourd'hui : c'est la première séance de sous-performance, je sors à la seconde ou si le filet est touché.",
-      "horizon_jours": 3,
-      "confiance": 5,
-      "categorie": "autre"
-     },
-     {
-      "action": "garder",
-      "symbol": "CTRI",
-      "poids_pct": 0.0,
-      "raison": "Le titre est au plus haut du jour (+2,5 %), au-dessus de la cassure, avec un filet à 24,84 $ qui verrouille le gain ; aucune raison de couper.",
-      "horizon_jours": 3,
-      "confiance": 6,
-      "categorie": "cassure_volume"
-     },
-     {
-      "action": "garder",
-      "symbol": "ALM",
-      "poids_pct": 0.0,
-      "raison": "Position ouverte ce matin sur l'annonce du régime stabilisé de l'usine de Sangdong ; la thèse est intacte, avec un stop à 7,72 $.",
-      "horizon_jours": 6,
-      "confiance": 5,
-      "categorie": "momentum_news"
-     },
-     {
-      "action": "garder",
-      "symbol": "SPY",
-      "poids_pct": 0.0,
-      "raison": "Refuge actions conservé à environ 21 % : le marché reste porteur et la semaine de Noël est saisonnièrement favorable, mais je ne renforce pas après +5,5 % en trois séances.",
-      "horizon_jours": 7,
-      "confiance": 6,
-      "categorie": "autre"
-     },
-     {
-      "action": "garder",
-      "symbol": "GLD",
-      "poids_pct": 0.0,
-      "raison": "Petite couverture géopolitique (Iran) conservée à 3 %.",
-      "horizon_jours": 7,
-      "confiance": 5,
-      "categorie": "autre"
-     },
-     {
-      "action": "garder",
-      "symbol": "IEF",
-      "poids_pct": 0.0,
-      "raison": "Ligne obligataire achetée aujourd'hui (2,6 %) : la revendre une heure plus tard serait de la rotation inutile.",
-      "horizon_jours": 7,
-      "confiance": 5,
-      "categorie": "autre"
-     }
-    ],
-    "previsions": {
-     "ASTS": {
-      "hausse_demain": 47,
-      "hausse_7_seances": 52,
-      "plus5_avant_stop": 50
-     },
-     "AGLT": {
-      "hausse_demain": 48,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 50
-     },
-     "XE": {
-      "hausse_demain": 46,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 47
-     },
-     "MLYS": {
-      "hausse_demain": 42,
-      "hausse_7_seances": 46,
-      "plus5_avant_stop": 42
-     },
-     "TDOC": {
-      "hausse_demain": 48,
-      "hausse_7_seances": 48,
-      "plus5_avant_stop": 45
-     },
-     "ANIP": {
-      "hausse_demain": 52,
-      "hausse_7_seances": 54,
-      "plus5_avant_stop": 33
-     },
-     "ESLT": {
-      "hausse_demain": 53,
-      "hausse_7_seances": 56,
-      "plus5_avant_stop": 32
-     },
-     "VST": {
-      "hausse_demain": 56,
-      "hausse_7_seances": 58,
-      "plus5_avant_stop": 45
-     },
-     "RKLB": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 53,
-      "plus5_avant_stop": 48
-     },
-     "PS": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 54,
-      "plus5_avant_stop": 44
-     },
-     "U": {
-      "hausse_demain": 48,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 45
-     },
-     "HRMY": {
-      "hausse_demain": 53,
-      "hausse_7_seances": 55,
-      "plus5_avant_stop": 38
-     },
-     "KRMN": {
-      "hausse_demain": 49,
-      "hausse_7_seances": 53,
-      "plus5_avant_stop": 45
-     },
-     "RDDT": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 52,
-      "plus5_avant_stop": 44
-     },
-     "BB": {
-      "hausse_demain": 48,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 46
-     },
-     "THO": {
-      "hausse_demain": 51,
-      "hausse_7_seances": 53,
-      "plus5_avant_stop": 30
-     },
-     "RBLX": {
-      "hausse_demain": 49,
-      "hausse_7_seances": 51,
-      "plus5_avant_stop": 45
-     },
-     "QMCO": {
-      "hausse_demain": 49,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 47
-     },
-     "BA": {
-      "hausse_demain": 55,
-      "hausse_7_seances": 57,
-      "plus5_avant_stop": 36
-     },
-     "RIVN": {
-      "hausse_demain": 47,
-      "hausse_7_seances": 49,
-      "plus5_avant_stop": 46
-     },
-     "F": {
-      "hausse_demain": 51,
-      "hausse_7_seances": 53,
-      "plus5_avant_stop": 33
-     },
-     "HOOD": {
-      "hausse_demain": 55,
-      "hausse_7_seances": 57,
-      "plus5_avant_stop": 46
-     },
-     "SUPN": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 52,
-      "plus5_avant_stop": 40
-     },
-     "NUVB": {
-      "hausse_demain": 49,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 44
-     },
-     "ALM": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 52,
-      "plus5_avant_stop": 42
-     },
-     "CTRI": {
-      "hausse_demain": 54,
-      "hausse_7_seances": 56,
-      "plus5_avant_stop": 33
-     },
-     "KMX": {
-      "hausse_demain": 46,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 28
-     },
-     "TSLA": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 52,
-      "plus5_avant_stop": 40
-     }
-    }
+    "these": "Aucune des cinq cryptos ne présente un signal exploitable : pas de baisse d'au moins 10% en 24 h (donc pas de rebond statistique à jouer), et pas de hype avec cause identifiée. Ce sont des replis modestes (-1% à -4%) après une semaine de hausse (+4% à +14%), et les titres du jour (sécurité quantique d'Ethereum, évaluation de risque des fonds Solana, réglementation) n'expliquent aucun de ces mouvements. Acheter ici reviendrait à courir après une hausse hebdomadaire de cause inconnue, sans surveillance pendant la nuit, dans un marché de fond baissier : je ne prends aucune position crypto.",
+    "propositions": [],
+    "previsions": {}
    },
    "decision_commune": {
-    "resume": "[Mode dégradé — une seule IA disponible, achats suspendus] Le SPY est à +0,54 % mais plat depuis l'ouverture, après environ +5,5 % en trois séances, tandis que le compartiment à fort bêta s'envole (une dizaine de titres de la sélection entre +8 % et +17 %) et que les cryptos perdent 5 % sur la tension Iran/États-Unis. Nos statistiques, encore exploratoires, pénalisent la poursuite des hausses de 8 % et plus avec news (-3,3 % à J+1) et favorisent les hausses de 3 à 8 % avec news fraîche (+1,5 %). Je recycle donc KMX, dont le catalyseur est épuisé, et le SGOV vers deux titres de ce second groupe dans deux familles différentes (VST, HOOD), sans courir après ASTS, RBLX, AGLT ou RIVN, et sans crypto (aucune baisse de 10 %, aucune hype identifiée).",
-    "ordres": [
-     {
-      "action": "vendre",
-      "symbol": "KMX",
-      "poids_pct": 0.0,
-      "raison": "Le titre perd 1,7 % depuis l'ouverture dans un marché plat et une séance porteuse pour l'auto (F +4,9 %), deux séances après le double relèvement : le catalyseur est épuisé et le cours revient vers le comblement du gap (58,4 $), à 1,1 % du filet. L'exécution à 59,18 $ dépassait déjà la limite impérative de 57,95 $ ; je libère la place pour un catalyseur plus frais.",
-      "horizon_jours": 0,
-      "confiance": 6,
-      "categorie": "autre"
-     },
-     {
-      "action": "vendre",
-      "symbol": "SGOV",
-      "poids_pct": 0.0,
-      "raison": "Vente du refuge monétaire en premier, comme prévu au mandat, pour financer les deux achats ; le cash reste vers 17-18 % après opérations.",
-      "horizon_jours": 0,
-      "confiance": 8,
-      "categorie": "autre"
-     }
-    ]
+    "resume": "Aucune des cinq cryptos ne présente un signal exploitable : pas de baisse d'au moins 10% en 24 h (donc pas de rebond statistique à jouer), et pas de hype avec cause identifiée. Ce sont des replis modestes (-1% à -4%) après une semaine de hausse (+4% à +14%), et les titres du jour (sécurité quantique d'Ethereum, évaluation de risque des fonds Solana, réglementation) n'expliquent aucun de ces mouvements. Acheter ici reviendrait à courir après une hausse hebdomadaire de cause inconnue, sans surveillance pendant la nuit, dans un marché de fond baissier : je ne prends aucune position crypto.",
+    "ordres": []
    },
    "risk_manager": {
     "par": null,
-    "verdict": "Risk manager indisponible — par prudence, aucun ordre n'est approuvé et aucune prolongation n'est accordée ce cycle.",
+    "verdict": "Hors séance, Fable décide seul : seuls les garde-fous du code s'appliquent.",
     "approuves": [],
-    "prolongations_accordees": [],
-    "rejetes": [
-     {
-      "ordre": {
-       "action": "vendre",
-       "symbol": "KMX",
-       "poids_pct": 0.0,
-       "raison": "Le titre perd 1,7 % depuis l'ouverture dans un marché plat et une séance porteuse pour l'auto (F +4,9 %), deux séances après le double relèvement : le catalyseur est épuisé et le cours revient vers le comblement du gap (58,4 $), à 1,1 % du filet. L'exécution à 59,18 $ dépassait déjà la limite impérative de 57,95 $ ; je libère la place pour un catalyseur plus frais.",
-       "horizon_jours": 0,
-       "confiance": 6,
-       "categorie": "autre"
-      },
-      "raison": "risk manager indisponible"
-     },
-     {
-      "ordre": {
-       "action": "vendre",
-       "symbol": "SGOV",
-       "poids_pct": 0.0,
-       "raison": "Vente du refuge monétaire en premier, comme prévu au mandat, pour financer les deux achats ; le cash reste vers 17-18 % après opérations.",
-       "horizon_jours": 0,
-       "confiance": 8,
-       "categorie": "autre"
-      },
-      "raison": "risk manager indisponible"
-     }
-    ]
-   },
-   "verification": {
-    "par": null,
-    "ok": false,
-    "problemes": [
-     "vérificateur indisponible — exécution bloquée par prudence"
-    ],
-    "commentaire": ""
+    "rejetes": []
    },
    "execution": []
   },
-  "modeles": {
-   "claude": "claude-fable-5-2",
-   "gpt": "gpt-6.3-astra"
-  },
+  "declencheur": "réunion d'urgence : ONDO/USD -19.2 % en 24 h (seuil crypto : 10 %), Bourse fermée",
+  "hors_seance": true,
   "univers": [
-   "ASTS",
-   "AGLT",
-   "XE",
-   "MLYS",
-   "TDOC",
-   "ANIP",
-   "ESLT",
-   "VST",
-   "RKLB",
-   "PS",
-   "U",
-   "HRMY",
-   "KRMN",
-   "RDDT",
-   "BB",
-   "THO",
-   "RBLX",
-   "QMCO",
-   "BA",
-   "RIVN",
-   "F",
-   "HOOD",
-   "SUPN",
-   "NUVB",
-   "BTC/USD",
+   "HYPE/USD",
+   "PEPE/USD",
    "SOL/USD",
    "ETH/USD",
-   "XRP/USD",
-   "HYPE/USD"
+   "AAVE/USD"
   ],
   "compte": {
    "cash": 2009.13,
-   "equity": 10328.76
+   "equity": 10309.34
   },
-  "mode_degrade": "Claude seul (l'autre IA est indisponible) — achats suspendus, ventes permises"
+  "decideur": "Fable seul (hors séance) : pas de débat ni de risk manager IA, garde-fous du code"
  }
 };
