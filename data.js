@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-22T18:10:49.574012+00:00",
+ "genere_le": "2026-12-22T18:25:46.617553+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10252.57,
+ "equity": 10254.49,
  "cash": 3066.61,
  "positions": [
   {
    "symbol": "CTRI",
    "qty": 42.0,
    "prix_entree": 23.92,
-   "prix_actuel": 25.09,
-   "valeur": 1053.78,
-   "pl_usd": 49.14,
-   "pl_pct": 4.89,
+   "prix_actuel": 25.1,
+   "valeur": 1054.2,
+   "pl_usd": 49.56,
+   "pl_pct": 4.93,
    "ouverte_le": "2026-12-16T19:01:37.306722+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 2.0,
    "prix_entree": 330.77,
-   "prix_actuel": 328.53,
-   "valeur": 657.06,
-   "pl_usd": -4.48,
-   "pl_pct": -0.68,
+   "prix_actuel": 328.725,
+   "valeur": 657.45,
+   "pl_usd": -4.09,
+   "pl_pct": -0.62,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 12.0,
    "prix_entree": 90.765,
-   "prix_actuel": 90.795,
-   "valeur": 1089.54,
-   "pl_usd": 0.36,
-   "pl_pct": 0.03,
+   "prix_actuel": 90.7801,
+   "valeur": 1089.3612,
+   "pl_usd": 0.1812,
+   "pl_pct": 0.02,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 3.0,
    "prix_entree": 692.843333,
-   "prix_actuel": 726.29,
-   "valeur": 2178.87,
-   "pl_usd": 100.340001,
-   "pl_pct": 4.83,
+   "prix_actuel": 726.72,
+   "valeur": 2180.16,
+   "pl_usd": 101.630001,
+   "pl_pct": 4.89,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -1201,6 +1201,12 @@ window.TRADING_DATA = {
    "t": "2026-12-22T18:10:49.562466+00:00",
    "portefeuille": 10252.57,
    "benchmark": 10534.58,
+   "note": "garde"
+  },
+  {
+   "t": "2026-12-22T18:25:46.605030+00:00",
+   "portefeuille": 10254.49,
+   "benchmark": 10541.03,
    "note": "garde"
   }
  ],
@@ -2740,7 +2746,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10114.44,
+   "equity": 10119.03,
    "cash": 5116.1,
    "n_positions": 6,
    "positions": [
@@ -3471,11 +3477,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-22T18:10:36.584929+00:00",
      "equity": 10114.44
+    },
+    {
+     "t": "2026-12-22T18:25:31.373886+00:00",
+     "equity": 10119.03
     }
    ]
   },
   "gpt": {
-   "equity": 10303.59,
+   "equity": 10306.66,
    "cash": 4283.11,
    "n_positions": 6,
    "positions": [
@@ -4206,11 +4216,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-22T18:10:36.585017+00:00",
      "equity": 10303.59
+    },
+    {
+     "t": "2026-12-22T18:25:31.373969+00:00",
+     "equity": 10306.66
     }
    ]
   },
   "temoin": {
-   "equity": 10091.61,
+   "equity": 10098.5,
    "cash": 5360.6,
    "n_positions": 6,
    "positions": [
@@ -4941,6 +4955,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-22T18:10:36.585092+00:00",
      "equity": 10091.61
+    },
+    {
+     "t": "2026-12-22T18:25:31.373993+00:00",
+     "equity": 10098.5
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -5111,12 +5129,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-22T18:00:00Z",
-     "c": 25.135
+     "c": 25.1
+    },
+    {
+     "t": "2026-12-22T18:15:00Z",
+     "c": 25.09
     }
    ],
    "entree": 23.92,
    "stop": 24.843925,
-   "pl_pct": 4.89
+   "pl_pct": 4.93
   },
   "GLD": {
    "points": [
@@ -5286,12 +5308,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-22T18:00:00Z",
-     "c": 328.445
+     "c": 328.61
+    },
+    {
+     "t": "2026-12-22T18:15:00Z",
+     "c": 328.75
     }
    ],
    "entree": 330.77,
    "stop": 308.72,
-   "pl_pct": -0.68
+   "pl_pct": -0.62
   },
   "IEF": {
    "points": [
@@ -5457,12 +5483,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-22T18:00:00Z",
-     "c": 90.8
+     "c": 90.79
+    },
+    {
+     "t": "2026-12-22T18:15:00Z",
+     "c": 90.78
     }
    ],
    "entree": 90.765,
    "stop": 84.37,
-   "pl_pct": 0.03
+   "pl_pct": 0.02
   },
   "SGOV": {
    "points": [
@@ -5576,6 +5606,10 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-22T18:00:00Z",
+     "c": 100.31
+    },
+    {
+     "t": "2026-12-22T18:15:00Z",
      "c": 100.31
     }
    ],
@@ -5751,12 +5785,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-22T18:00:00Z",
-     "c": 726.14
+     "c": 726.305
+    },
+    {
+     "t": "2026-12-22T18:15:00Z",
+     "c": 726.72
     }
    ],
    "entree": 692.843333,
    "stop": 644.37,
-   "pl_pct": 4.83
+   "pl_pct": 4.89
   }
  },
  "decisions": [
@@ -10897,6 +10935,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "SIF +45,6 % sur le rachat par Arcline est à +0,03 % depuis l'ouverture : le gain s'est fait avant l'ouverture et n'est plus accessible (cours collé au prix d'offre). Aucune position ne bouge de ±3 % (SPY -0,74 %, CTRI -1,22 %, GLD -0,85 %), aucun résultat imminent, aucune consigne du comité déclenchée (pas de dégradation, vente d'initié ni placement sur CTRI, cours sous 26,30 $). Les mouvements d'ASTS, INTC et VOYG concernent des titres non portés."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-22T18:25:45.984565+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "Candidats scanner: SIF +45,5% (rachat par Arcline annoncé) et WYY +26,6% (couverture HC Wainwright, Buy). Titres suivis: MP +13,7%, ASTS -7,8%, VOYG -6,4%, INTC -5,6%, NAT +5,9%."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position du portefeuille ne bouge de ±3 % depuis la dernière réunion (il y a 45 min) et aucune consigne du comité sur CTRI n'est remplie. SIF (+45 %) est un rachat à prix fixe : le gain s'est fait avant l'ouverture (0,0 % depuis l'ouverture). WYY est à -6 % depuis l'ouverture et sa news date du 27/11. MP n'a pas de catalyseur clair (simple élection au conseil)."
    },
    "note": ""
   }
