@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-23T14:16:01.044797+00:00",
+ "genere_le": "2026-12-23T14:41:09.347128+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10266.55,
- "cash": 3066.53,
+ "equity": 10272.51,
+ "cash": 2493.5,
  "positions": [
   {
    "symbol": "CTRI",
    "qty": 42.0,
    "prix_entree": 23.92,
-   "prix_actuel": 25.29,
-   "valeur": 1062.18,
-   "pl_usd": 57.54,
-   "pl_pct": 5.73,
+   "prix_actuel": 25.31,
+   "valeur": 1063.02,
+   "pl_usd": 58.38,
+   "pl_pct": 5.81,
    "ouverte_le": "2026-12-16T19:01:37.306722+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,32 +112,32 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 2.0,
    "prix_entree": 330.77,
-   "prix_actuel": 328.12,
-   "valeur": 656.24,
-   "pl_usd": -5.3,
-   "pl_pct": -0.8,
+   "prix_actuel": 328.3199,
+   "valeur": 656.6398,
+   "pl_usd": -4.9002,
+   "pl_pct": -0.74,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
   {
    "symbol": "IEF",
-   "qty": 12.0,
-   "prix_entree": 90.765,
-   "prix_actuel": 90.69,
-   "valeur": 1088.28,
-   "pl_usd": -0.9,
+   "qty": 15.0,
+   "prix_entree": 90.75,
+   "prix_actuel": 90.68,
+   "valeur": 1360.2,
+   "pl_usd": -1.05,
    "pl_pct": -0.08,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
   {
    "symbol": "SGOV",
-   "qty": 22.0,
-   "prix_entree": 100.305,
-   "prix_actuel": 100.32,
-   "valeur": 2207.04,
-   "pl_usd": 0.33,
-   "pl_pct": 0.01,
+   "qty": 25.0,
+   "prix_entree": 100.3068,
+   "prix_actuel": 100.31,
+   "valeur": 2507.75,
+   "pl_usd": 0.08,
+   "pl_pct": 0.0,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
   },
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 3.0,
    "prix_entree": 692.843333,
-   "prix_actuel": 728.76,
-   "valeur": 2186.28,
-   "pl_usd": 107.750001,
-   "pl_pct": 5.18,
+   "prix_actuel": 730.43,
+   "valeur": 2191.29,
+   "pl_usd": 112.760001,
+   "pl_pct": 5.42,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -1296,6 +1296,12 @@ window.TRADING_DATA = {
    "t": "2026-12-23T14:10:37.300733+00:00",
    "portefeuille": 10266.55,
    "benchmark": 10572.37
+  },
+  {
+   "t": "2026-12-23T14:41:09.336618+00:00",
+   "portefeuille": 10272.51,
+   "benchmark": 10594.99,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -2536,8 +2542,8 @@ window.TRADING_DATA = {
    },
    {
     "symbol": "SGOV",
-    "qty": 22,
-    "prix_entree": 100.305,
+    "qty": 25,
+    "prix_entree": 100.3068,
     "backers": [
      "claude",
      "gpt"
@@ -2551,8 +2557,8 @@ window.TRADING_DATA = {
    },
    {
     "symbol": "IEF",
-    "qty": 12,
-    "prix_entree": 90.765,
+    "qty": 15,
+    "prix_entree": 90.75,
     "backers": [],
     "stop_price": 84.37,
     "cycle_entree": "placement-20261221",
@@ -2904,7 +2910,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10144.81,
+   "equity": 10192.98,
    "cash": 5116.1,
    "n_positions": 6,
    "positions": [
@@ -3695,11 +3701,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-23T14:16:00.477089+00:00",
      "equity": 10144.81
+    },
+    {
+     "t": "2026-12-23T14:40:38.998637+00:00",
+     "equity": 10192.98
     }
    ]
   },
   "gpt": {
-   "equity": 10322.95,
+   "equity": 10342.7,
    "cash": 4283.11,
    "n_positions": 6,
    "positions": [
@@ -4490,11 +4500,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-23T14:16:00.477164+00:00",
      "equity": 10322.95
+    },
+    {
+     "t": "2026-12-23T14:40:38.998703+00:00",
+     "equity": 10342.7
     }
    ]
   },
   "temoin": {
-   "equity": 10095.19,
+   "equity": 10139.99,
    "cash": 5319.02,
    "n_positions": 6,
    "positions": [
@@ -5285,6 +5299,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-23T14:16:00.477210+00:00",
      "equity": 10095.19
+    },
+    {
+     "t": "2026-12-23T14:40:38.998740+00:00",
+     "equity": 10139.99
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -5293,10 +5311,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "CTRI": {
    "points": [
-    {
-     "t": "2026-12-21T14:30:00Z",
-     "c": 25.215
-    },
     {
      "t": "2026-12-21T14:45:00Z",
      "c": 25.14
@@ -5504,14 +5518,10 @@ window.TRADING_DATA = {
    ],
    "entree": 23.92,
    "stop": 24.843925,
-   "pl_pct": 5.73
+   "pl_pct": 5.81
   },
   "GLD": {
    "points": [
-    {
-     "t": "2026-12-21T14:30:00Z",
-     "c": 332.01
-    },
     {
      "t": "2026-12-21T14:45:00Z",
      "c": 331.99
@@ -5719,18 +5729,18 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-23T13:45:00Z",
      "c": 327.98
+    },
+    {
+     "t": "2026-12-23T14:30:00Z",
+     "c": 328.265
     }
    ],
    "entree": 330.77,
    "stop": 308.72,
-   "pl_pct": -0.8
+   "pl_pct": -0.74
   },
   "IEF": {
    "points": [
-    {
-     "t": "2026-12-21T14:30:00Z",
-     "c": 90.71
-    },
     {
      "t": "2026-12-21T14:45:00Z",
      "c": 90.74
@@ -5942,18 +5952,18 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-22T21:15:00Z",
      "c": 90.76
+    },
+    {
+     "t": "2026-12-23T14:30:00Z",
+     "c": 90.73
     }
    ],
-   "entree": 90.765,
+   "entree": 90.75,
    "stop": 84.37,
    "pl_pct": -0.08
   },
   "SGOV": {
    "points": [
-    {
-     "t": "2026-12-21T14:30:00Z",
-     "c": 100.295
-    },
     {
      "t": "2026-12-21T14:45:00Z",
      "c": 100.295
@@ -6105,18 +6115,18 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-22T21:00:00Z",
      "c": 100.31
+    },
+    {
+     "t": "2026-12-23T14:30:00Z",
+     "c": 100.32
     }
    ],
-   "entree": 100.305,
+   "entree": 100.3068,
    "stop": 93.27,
-   "pl_pct": 0.01
+   "pl_pct": 0.0
   },
   "SPY": {
    "points": [
-    {
-     "t": "2026-12-21T14:30:00Z",
-     "c": 730.385
-    },
     {
      "t": "2026-12-21T14:45:00Z",
      "c": 729.675
@@ -6328,11 +6338,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-23T14:00:00Z",
      "c": 728.88
+    },
+    {
+     "t": "2026-12-23T14:30:00Z",
+     "c": 730.25
     }
    ],
    "entree": 692.843333,
    "stop": 644.37,
-   "pl_pct": 5.18
+   "pl_pct": 5.42
   }
  },
  "decisions": [
@@ -11419,6 +11433,38 @@ window.TRADING_DATA = {
     "raison": "Aucune position du portefeuille ne bouge de ±3 % (CTRI -0,85 %, SPY -0,4 %), aucun résultat imminent et aucune consigne du comité n'est remplie. SIF (+0,09 % depuis l'ouverture) a fait son gap pendant la nuit et reste collé au prix du rachat. BAND (+16,6 % depuis l'ouverture) n'a pas de catalyseur clair (news de 3 jours, sur une injonction réglementaire) et son volume est faible. MP n'a qu'une nomination au conseil comme news. La réunion date de 31 minutes, on dort."
    },
    "note": ""
+  },
+  {
+   "t": "2026-12-23T14:40:56.973456+00:00",
+   "haiku": null,
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position ne bouge de ±3 % depuis la dernière réunion (il y a 30 min) : CTRI 25,28 $ (+5,8 % sur l'entrée, 0 % sur le jour), SPY +0,18 %, GLD, IEF et SGOV stables. Aucun résultat imminent et aucune consigne du comité déclenchée (pas de dégradation, de vente d'initié ou de placement sur CTRI, prix sous 26,3 $). Les mouvements du scanner (NUAI, USAR, UUUU, ALM) ont surtout eu lieu avant l'ouverture, ou n'ont qu'une faible variation depuis l'ouverture, donc ne sont plus accessibles."
+   },
+   "note": "ronde horaire"
+  },
+  {
+   "t": "2026-12-23T14:41:08.802964+00:00",
+   "haiku": null,
+   "sonnet": null,
+   "note": "",
+   "placement": {
+    "achats": [
+     {
+      "symbol": "SGOV",
+      "qty": 3,
+      "notional": 300.96,
+      "statut": "exécuté"
+     },
+     {
+      "symbol": "IEF",
+      "qty": 3,
+      "notional": 272.19,
+      "statut": "exécuté"
+     }
+    ],
+    "raison": "Le marché est calme et légèrement haussier, donc je donne un peu plus à SPY, mais le portefeuille a déjà 31,6% en actions (SPY et CTRI), donc je ne force pas. Le reste va à SGOV (qui reste proche de son plafond, pour que le comité puisse la vendre en premier), à IEF et à GLD, sans dépasser aucun plafond."
+   }
   }
  ],
  "autopsies": [
