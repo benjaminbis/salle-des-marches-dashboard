@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-23T18:25:53.375603+00:00",
+ "genere_le": "2026-12-23T18:41:01.945950+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10278.77,
+ "equity": 10283.13,
  "cash": 2493.5,
  "positions": [
   {
    "symbol": "CTRI",
    "qty": 42.0,
    "prix_entree": 23.92,
-   "prix_actuel": 25.27,
-   "valeur": 1061.34,
-   "pl_usd": 56.7,
-   "pl_pct": 5.64,
+   "prix_actuel": 25.34,
+   "valeur": 1064.28,
+   "pl_usd": 59.64,
+   "pl_pct": 5.94,
    "ouverte_le": "2026-12-16T19:01:37.306722+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,9 +112,9 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 2.0,
    "prix_entree": 330.77,
-   "prix_actuel": 329.98,
-   "valeur": 659.96,
-   "pl_usd": -1.58,
+   "prix_actuel": 329.99,
+   "valeur": 659.98,
+   "pl_usd": -1.56,
    "pl_pct": -0.24,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
@@ -123,9 +123,9 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 15.0,
    "prix_entree": 90.75,
-   "prix_actuel": 90.649,
-   "valeur": 1359.735,
-   "pl_usd": -1.515,
+   "prix_actuel": 90.65,
+   "valeur": 1359.75,
+   "pl_usd": -1.5,
    "pl_pct": -0.11,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
@@ -134,9 +134,9 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.315,
-   "valeur": 2507.875,
-   "pl_usd": 0.205,
+   "prix_actuel": 100.3139,
+   "valeur": 2507.8475,
+   "pl_usd": 0.1775,
    "pl_pct": 0.01,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 3.0,
    "prix_entree": 692.843333,
-   "prix_actuel": 732.12,
-   "valeur": 2196.36,
-   "pl_usd": 117.830001,
-   "pl_pct": 5.67,
+   "prix_actuel": 732.59,
+   "valeur": 2197.77,
+   "pl_usd": 119.240001,
+   "pl_pct": 5.74,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -1396,6 +1396,12 @@ window.TRADING_DATA = {
    "t": "2026-12-23T18:25:53.367279+00:00",
    "portefeuille": 10278.77,
    "benchmark": 10619.51,
+   "note": "garde"
+  },
+  {
+   "t": "2026-12-23T18:41:01.934862+00:00",
+   "portefeuille": 10283.13,
+   "benchmark": 10626.18,
    "note": "garde"
   }
  ],
@@ -3008,7 +3014,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10221.67,
+   "equity": 10228.5,
    "cash": 5116.1,
    "n_positions": 6,
    "positions": [
@@ -3056,10 +3062,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-16T15:55:24.285220+00:00",
-     "equity": 9959.16
-    },
     {
      "t": "2026-12-16T16:10:25.302287+00:00",
      "equity": 9935.02
@@ -3855,11 +3857,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-23T18:25:29.527611+00:00",
      "equity": 10221.67
+    },
+    {
+     "t": "2026-12-23T18:40:36.583209+00:00",
+     "equity": 10228.5
     }
    ]
   },
   "gpt": {
-   "equity": 10407.26,
+   "equity": 10407.76,
    "cash": 4283.11,
    "n_positions": 6,
    "positions": [
@@ -3907,10 +3913,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-16T15:55:24.285253+00:00",
-     "equity": 9950.18
-    },
     {
      "t": "2026-12-16T16:10:25.302334+00:00",
      "equity": 9909.0
@@ -4706,11 +4708,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-23T18:25:29.527665+00:00",
      "equity": 10407.26
+    },
+    {
+     "t": "2026-12-23T18:40:36.583276+00:00",
+     "equity": 10407.76
     }
    ]
   },
   "temoin": {
-   "equity": 10169.87,
+   "equity": 10175.86,
    "cash": 5319.02,
    "n_positions": 6,
    "positions": [
@@ -4758,10 +4764,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-16T15:55:24.285220+00:00",
-     "equity": 9959.16
-    },
     {
      "t": "2026-12-16T16:10:25.302287+00:00",
      "equity": 9935.02
@@ -5557,6 +5559,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-23T18:25:29.527692+00:00",
      "equity": 10169.87
+    },
+    {
+     "t": "2026-12-23T18:40:36.583320+00:00",
+     "equity": 10175.86
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -5565,10 +5571,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "CTRI": {
    "points": [
-    {
-     "t": "2026-12-21T18:30:00Z",
-     "c": 25.73
-    },
     {
      "t": "2026-12-21T18:45:00Z",
      "c": 25.68
@@ -5767,19 +5769,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-23T18:15:00Z",
-     "c": 25.255
+     "c": 25.27
+    },
+    {
+     "t": "2026-12-23T18:30:00Z",
+     "c": 25.33
     }
    ],
    "entree": 23.92,
    "stop": 24.843925,
-   "pl_pct": 5.64
+   "pl_pct": 5.94
   },
   "GLD": {
    "points": [
-    {
-     "t": "2026-12-21T18:30:00Z",
-     "c": 332.06
-    },
     {
      "t": "2026-12-21T18:45:00Z",
      "c": 331.54
@@ -5986,7 +5988,11 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-23T18:15:00Z",
-     "c": 329.94
+     "c": 329.84
+    },
+    {
+     "t": "2026-12-23T18:30:00Z",
+     "c": 330.03
     }
    ],
    "entree": 330.77,
@@ -5995,10 +6001,6 @@ window.TRADING_DATA = {
   },
   "IEF": {
    "points": [
-    {
-     "t": "2026-12-21T18:30:00Z",
-     "c": 90.725
-    },
     {
      "t": "2026-12-21T18:45:00Z",
      "c": 90.74
@@ -6414,10 +6416,6 @@ window.TRADING_DATA = {
   "SPY": {
    "points": [
     {
-     "t": "2026-12-21T18:30:00Z",
-     "c": 730.75
-    },
-    {
      "t": "2026-12-21T18:45:00Z",
      "c": 730.52
     },
@@ -6627,12 +6625,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-23T18:15:00Z",
-     "c": 732.09
+     "c": 732.43
+    },
+    {
+     "t": "2026-12-23T18:30:00Z",
+     "c": 732.57
     }
    ],
    "entree": 692.843333,
    "stop": 644.37,
-   "pl_pct": 5.67
+   "pl_pct": 5.74
   }
  },
  "decisions": [
@@ -11850,6 +11852,15 @@ window.TRADING_DATA = {
     "raison": "Aucune position ne bouge de ±3 % (CTRI -0,1 % sur le jour, SPY +0,48 %, le reste est stable), aucun résultat n'est imminent et la consigne du comité sur CTRI n'est pas remplie (pas de dégradation, de vente d'initié ni de placement, cours sous 26,3). Les hausses du scanner (USAR, ALM, UUUU, MP, ANT) reposent sur des news anciennes ou mineures et relèvent d'un mouvement sectoriel sur les terres rares, déjà vu à la réunion d'il y a 54 minutes ; le comité les verra à la prochaine réunion fixe."
    },
    "note": ""
+  },
+  {
+   "t": "2026-12-23T18:41:00.660341+00:00",
+   "haiku": null,
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position ne bouge de ±3 % (CTRI +0,2 %, SPY +0,55 %, GLD, IEF et SGOV stables) et aucun résultat n'est imminent. La consigne CTRI n'est pas remplie : pas de dégradation, de vente d'initié ni de placement dans les news, et le cours (25,33) reste sous 26,3. Parmi les candidats du scanner, CLRO a déjà fait son mouvement (+0,36 % depuis l'ouverture) et RETO est un artefact de regroupement d'actions. USAR, ALM, UUUU, MP et ANT suivent un mouvement sectoriel sur les terres rares, avec des news vieilles ou mineures et sans catalyseur clair, et ALOY n'a aucune news : le comité les verra à la ré"
+   },
+   "note": "ronde horaire"
   }
  ],
  "autopsies": [
