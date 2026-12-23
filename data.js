@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-23T17:35:58.216272+00:00",
+ "genere_le": "2026-12-23T17:41:03.427104+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -40,8 +40,8 @@ window.TRADING_DATA = {
   ],
   "capital_initial": 10000,
   "models": {
-   "claude": "claude-opus-5-5",
-   "gpt": "gpt-6.2-sol"
+   "claude": "claude-fable-5-2",
+   "gpt": "gpt-6.3-astra"
   },
   "profils_disponibles": {
    "prudent": {
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10273.85,
+ "equity": 10277.9,
  "cash": 2493.5,
  "positions": [
   {
    "symbol": "CTRI",
    "qty": 42.0,
    "prix_entree": 23.92,
-   "prix_actuel": 25.26,
-   "valeur": 1060.92,
-   "pl_usd": 56.28,
-   "pl_pct": 5.6,
+   "prix_actuel": 25.29,
+   "valeur": 1062.18,
+   "pl_usd": 57.54,
+   "pl_pct": 5.73,
    "ouverte_le": "2026-12-16T19:01:37.306722+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 2.0,
    "prix_entree": 330.77,
-   "prix_actuel": 329.7047,
-   "valeur": 659.4094,
-   "pl_usd": -2.1306,
-   "pl_pct": -0.32,
+   "prix_actuel": 330.055,
+   "valeur": 660.11,
+   "pl_usd": -1.43,
+   "pl_pct": -0.22,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 15.0,
    "prix_entree": 90.75,
-   "prix_actuel": 90.695,
-   "valeur": 1360.425,
-   "pl_usd": -0.825,
-   "pl_pct": -0.06,
+   "prix_actuel": 90.7033,
+   "valeur": 1360.5495,
+   "pl_usd": -0.7005,
+   "pl_pct": -0.05,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -134,9 +134,9 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.315,
-   "valeur": 2507.875,
-   "pl_usd": 0.205,
+   "prix_actuel": 100.32,
+   "valeur": 2508.0,
+   "pl_usd": 0.33,
    "pl_pct": 0.01,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 3.0,
    "prix_entree": 692.843333,
-   "prix_actuel": 730.58,
-   "valeur": 2191.74,
-   "pl_usd": 113.210001,
-   "pl_pct": 5.45,
+   "prix_actuel": 731.2301,
+   "valeur": 2193.6903,
+   "pl_usd": 115.160301,
+   "pl_pct": 5.54,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -1373,6 +1373,12 @@ window.TRADING_DATA = {
    "t": "2026-12-23T17:31:43.622916+00:00",
    "portefeuille": 10273.85,
    "benchmark": 10597.02
+  },
+  {
+   "t": "2026-12-23T17:41:03.415965+00:00",
+   "portefeuille": 10277.9,
+   "benchmark": 10605.44,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -2984,7 +2990,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10198.31,
+   "equity": 10206.43,
    "cash": 5116.1,
    "n_positions": 6,
    "positions": [
@@ -3827,11 +3833,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-23T17:35:57.329133+00:00",
      "equity": 10198.31
+    },
+    {
+     "t": "2026-12-23T17:40:42.169010+00:00",
+     "equity": 10206.43
     }
    ]
   },
   "gpt": {
-   "equity": 10395.16,
+   "equity": 10399.3,
    "cash": 4283.11,
    "n_positions": 6,
    "positions": [
@@ -4674,11 +4684,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-23T17:35:57.329211+00:00",
      "equity": 10395.16
+    },
+    {
+     "t": "2026-12-23T17:40:42.169072+00:00",
+     "equity": 10399.3
     }
    ]
   },
   "temoin": {
-   "equity": 10154.88,
+   "equity": 10156.82,
    "cash": 5319.02,
    "n_positions": 6,
    "positions": [
@@ -5521,6 +5535,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-23T17:35:57.329254+00:00",
      "equity": 10154.88
+    },
+    {
+     "t": "2026-12-23T17:40:42.169122+00:00",
+     "equity": 10156.82
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -5731,12 +5749,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-23T17:30:00Z",
-     "c": 25.27
+     "c": 25.29
     }
    ],
    "entree": 23.92,
    "stop": 24.843925,
-   "pl_pct": 5.6
+   "pl_pct": 5.73
   },
   "GLD": {
    "points": [
@@ -5950,12 +5968,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-23T17:30:00Z",
-     "c": 329.645
+     "c": 329.995
     }
    ],
    "entree": 330.77,
    "stop": 308.72,
-   "pl_pct": -0.32
+   "pl_pct": -0.22
   },
   "IEF": {
    "points": [
@@ -6173,12 +6191,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-23T17:30:00Z",
-     "c": 90.7
+     "c": 90.695
     }
    ],
    "entree": 90.75,
    "stop": 84.37,
-   "pl_pct": -0.06
+   "pl_pct": -0.05
   },
   "SGOV": {
    "points": [
@@ -6587,12 +6605,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-23T17:30:00Z",
-     "c": 730.6
+     "c": 731.16
     }
    ],
    "entree": 692.843333,
    "stop": 644.37,
-   "pl_pct": 5.45
+   "pl_pct": 5.54
   }
  },
  "decisions": [
@@ -11765,6 +11783,15 @@ window.TRADING_DATA = {
     "raison": "Aucune position du portefeuille (CTRI -0,12%, SPY +0,27%, GLD, IEF, SGOV) ne bouge de ±3%, et aucune consigne du comité n'est remplie : pas de dégradation, de vente d'initié ni de placement sur CTRI, et le cours de 25,25 reste sous le prix haut de 26,3. Les gros mouvements du scanner sont soit déjà faits pendant la nuit (CLRO -4,8% et RETO -18% depuis l'ouverture, NUAI -9,6%), soit portés par des news anciennes ou minces (ALM, UUUU, USAR, MP) ; FLO, AGLT et KBR ne sont pas en portefeuille et une réunion a eu lieu il y a 195 minutes."
    },
    "note": ""
+  },
+  {
+   "t": "2026-12-23T17:41:02.530442+00:00",
+   "haiku": null,
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position ne bouge de ±3% depuis la dernière réunion (il y a 9 min), aucune news majeure sur CTRI, GLD, IEF, SGOV ou SPY, pas de résultats imminents et la consigne CTRI n'est pas remplie (CTRI à 25,29 sous 26,3, aucune dégradation, vente d'initié ou placement). Les gros mouvements du scanner (USAR, ALM, MP, UUUU, ANT) sont soit sans catalyseur nouveau, soit déjà joués à l'ouverture ; CLRO, RETO et NUAI sont en baisse depuis l'ouverture, donc inaccessibles."
+   },
+   "note": "ronde horaire"
   }
  ],
  "autopsies": [
