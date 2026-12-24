@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-24T16:10:47.493378+00:00",
+ "genere_le": "2026-12-24T16:25:49.356049+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10328.45,
+ "equity": 10323.45,
  "cash": 2493.49,
  "positions": [
   {
    "symbol": "CTRI",
    "qty": 42.0,
    "prix_entree": 23.92,
-   "prix_actuel": 25.7,
-   "valeur": 1079.4,
-   "pl_usd": 74.76,
-   "pl_pct": 7.44,
+   "prix_actuel": 25.56,
+   "valeur": 1073.52,
+   "pl_usd": 68.88,
+   "pl_pct": 6.86,
    "ouverte_le": "2026-12-16T19:01:37.306722+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 2.0,
    "prix_entree": 330.77,
-   "prix_actuel": 332.7892,
-   "valeur": 665.5784,
-   "pl_usd": 4.0384,
-   "pl_pct": 0.61,
+   "prix_actuel": 332.74,
+   "valeur": 665.48,
+   "pl_usd": 3.94,
+   "pl_pct": 0.6,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 15.0,
    "prix_entree": 90.75,
-   "prix_actuel": 90.75,
-   "valeur": 1361.25,
-   "pl_usd": 0.0,
-   "pl_pct": 0.0,
+   "prix_actuel": 90.725,
+   "valeur": 1360.875,
+   "pl_usd": -0.375,
+   "pl_pct": -0.03,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -134,9 +134,9 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.366,
-   "valeur": 2509.15,
-   "pl_usd": 1.48,
+   "prix_actuel": 100.365,
+   "valeur": 2509.125,
+   "pl_usd": 1.455,
    "pl_pct": 0.06,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 3.0,
    "prix_entree": 692.843333,
-   "prix_actuel": 739.86,
-   "valeur": 2219.58,
-   "pl_usd": 141.050001,
-   "pl_pct": 6.79,
+   "prix_actuel": 740.32,
+   "valeur": 2220.96,
+   "pl_usd": 142.430001,
+   "pl_pct": 6.85,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -1513,6 +1513,12 @@ window.TRADING_DATA = {
    "t": "2026-12-24T16:10:47.485085+00:00",
    "portefeuille": 10328.45,
    "benchmark": 10731.7,
+   "note": "garde"
+  },
+  {
+   "t": "2026-12-24T16:25:49.344937+00:00",
+   "portefeuille": 10323.45,
+   "benchmark": 10738.52,
    "note": "garde"
   }
  ],
@@ -3122,7 +3128,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10278.73,
+   "equity": 10288.94,
    "cash": 5116.1,
    "n_positions": 6,
    "positions": [
@@ -3170,10 +3176,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-16T19:23:43.082478+00:00",
-     "equity": 10047.82
-    },
     {
      "t": "2026-12-16T19:24:20.090150+00:00",
      "equity": 10051.54
@@ -3969,11 +3971,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-24T16:10:35.325918+00:00",
      "equity": 10278.73
+    },
+    {
+     "t": "2026-12-24T16:25:34.544124+00:00",
+     "equity": 10288.94
     }
    ]
   },
   "gpt": {
-   "equity": 10493.7,
+   "equity": 10495.21,
    "cash": 4283.11,
    "n_positions": 6,
    "positions": [
@@ -4021,10 +4027,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-16T19:23:43.082502+00:00",
-     "equity": 10064.11
-    },
     {
      "t": "2026-12-16T19:24:20.090193+00:00",
      "equity": 10068.39
@@ -4820,11 +4822,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-24T16:10:35.325980+00:00",
      "equity": 10493.7
+    },
+    {
+     "t": "2026-12-24T16:25:34.544193+00:00",
+     "equity": 10495.21
     }
    ]
   },
   "temoin": {
-   "equity": 10252.05,
+   "equity": 10254.52,
    "cash": 5319.02,
    "n_positions": 6,
    "positions": [
@@ -4872,10 +4878,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-16T19:23:43.082514+00:00",
-     "equity": 10047.82
-    },
     {
      "t": "2026-12-16T19:24:20.090208+00:00",
      "equity": 10051.54
@@ -5671,6 +5673,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-24T16:10:35.326017+00:00",
      "equity": 10252.05
+    },
+    {
+     "t": "2026-12-24T16:25:34.544236+00:00",
+     "equity": 10254.52
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -5679,10 +5685,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "CTRI": {
    "points": [
-    {
-     "t": "2026-12-22T16:15:00Z",
-     "c": 25.12
-    },
     {
      "t": "2026-12-22T16:30:00Z",
      "c": 25.15
@@ -5881,19 +5883,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-24T16:00:00Z",
-     "c": 25.665
+     "c": 25.675
+    },
+    {
+     "t": "2026-12-24T16:15:00Z",
+     "c": 25.57
     }
    ],
    "entree": 23.92,
    "stop": 24.843925,
-   "pl_pct": 7.44
+   "pl_pct": 6.86
   },
   "GLD": {
    "points": [
-    {
-     "t": "2026-12-22T16:15:00Z",
-     "c": 329.11
-    },
     {
      "t": "2026-12-22T16:30:00Z",
      "c": 329.345
@@ -6100,19 +6102,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-24T16:00:00Z",
-     "c": 332.84
+     "c": 332.76
+    },
+    {
+     "t": "2026-12-24T16:15:00Z",
+     "c": 332.72
     }
    ],
    "entree": 330.77,
    "stop": 308.72,
-   "pl_pct": 0.61
+   "pl_pct": 0.6
   },
   "IEF": {
    "points": [
-    {
-     "t": "2026-12-22T16:15:00Z",
-     "c": 90.745
-    },
     {
      "t": "2026-12-22T16:30:00Z",
      "c": 90.71
@@ -6323,19 +6325,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-24T16:00:00Z",
-     "c": 90.765
+     "c": 90.725
+    },
+    {
+     "t": "2026-12-24T16:15:00Z",
+     "c": 90.725
     }
    ],
    "entree": 90.75,
    "stop": 84.37,
-   "pl_pct": 0.0
+   "pl_pct": -0.03
   },
   "SGOV": {
    "points": [
-    {
-     "t": "2026-12-22T16:15:00Z",
-     "c": 100.305
-    },
     {
      "t": "2026-12-22T16:30:00Z",
      "c": 100.31
@@ -6511,10 +6513,6 @@ window.TRADING_DATA = {
   },
   "SPY": {
    "points": [
-    {
-     "t": "2026-12-22T16:15:00Z",
-     "c": 726.32
-    },
     {
      "t": "2026-12-22T16:30:00Z",
      "c": 726.74
@@ -6721,12 +6719,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-24T16:00:00Z",
-     "c": 739.58
+     "c": 740.15
+    },
+    {
+     "t": "2026-12-24T16:15:00Z",
+     "c": 740.235
     }
    ],
    "entree": 692.843333,
    "stop": 644.37,
-   "pl_pct": 6.79
+   "pl_pct": 6.85
   }
  },
  "decisions": [
@@ -9347,18 +9349,6 @@ window.TRADING_DATA = {
  },
  "veille": [
   {
-   "t": "2026-12-16T16:40:40.922773+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "Opportunités scanner : XENE (+23,6 %, résultats Phase 3 positifs) et ALKS (+22,2 %, résultats Phase 2 positifs) ont des raisons identifiées dans les news. Signal aussi sur AMD (+5,03 %, titre suivi)."
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": "TSLA (-0,86 % depuis l'entrée) et le marché (SPY +0,31 %) sont calmes, et aucun résultat n'est imminent. XENE a fait son mouvement de +23,6 % avant l'ouverture et recule de 2,15 % depuis, donc le gain n'est plus accessible. ALKS ne gagne que 6,13 % depuis l'ouverture, sous le seuil de 8 %, et l'essentiel de sa hausse est déjà passé : le comité la verra à sa prochaine réunion fixe."
-   },
-   "note": ""
-  },
-  {
    "t": "2026-12-16T16:55:40.024089+00:00",
    "haiku": {
     "suspect": true,
@@ -11584,6 +11574,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "XIFR (+96%) est une fusion en cash à 11 $ par part : depuis l'ouverture le titre est à -0,37 %, tout le gain s'est fait avant l'ouverture et il reste seulement un spread d'arbitrage. AGLT (+20,78 % sur le jour, +14,67 % depuis l'ouverture) n'a aucun catalyseur (seulement une vente d'initié) et le desk ne le porte pas. Aucune position ne bouge de ±3 % (CTRI +0,49 %, SPY +0,73 %), aucun résultat imminent et aucune consigne du comité n'est remplie (CTRI à 25,68 $ sous les 26,3 $, sans news négative)."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-24T16:25:48.247294+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "Opportunité scanner : XIFR +96,7 % sur une fusion annoncée (accord avec Ares), et d'autres titres suivis bougent fortement (AGLT +23,4 %, CYPH +14,7 %, ASST +9,7 %)."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "XIFR (+96,7 %) est une OPA cash à 11 $ par Ares : le titre est à 10,84 et à -0,14 % depuis l'ouverture, donc le gain s'est fait avant l'ouverture et il ne reste qu'un maigre écart d'arbitrage. AGLT (+17 % depuis l'ouverture) n'a aucun catalyseur réel (seulement une vente d'initié), ASST et CYPH ne présentent rien d'exceptionnel. Aucune position ne bouge de ±3 %, aucun résultat n'est imminent, la consigne CTRI n'est pas remplie (25,57 sous 26,3, pas de news négative) et le marché est calme."
    },
    "note": ""
   }
