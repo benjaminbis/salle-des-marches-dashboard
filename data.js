@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-25T20:25:33.666785+00:00",
+ "genere_le": "2026-12-25T20:29:26.297389+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -1743,6 +1743,12 @@ window.TRADING_DATA = {
   },
   {
    "t": "2026-12-25T20:25:33.658740+00:00",
+   "portefeuille": 10316.94,
+   "benchmark": 10723.0,
+   "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2026-12-25T20:29:26.291721+00:00",
    "portefeuille": 10316.94,
    "benchmark": 10723.0,
    "note": "garde crypto hors séance"
@@ -6568,7 +6574,7 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-25T20:15:00Z",
-     "c": 49366.6235
+     "c": 49349.2
     }
    ],
    "entree": 50340.2,
