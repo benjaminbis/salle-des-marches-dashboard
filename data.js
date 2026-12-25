@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-25T15:10:34.753314+00:00",
+ "genere_le": "2026-12-25T15:25:31.206843+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10317.02,
+ "equity": 10316.75,
  "cash": 2189.78,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 49300.0,
-   "valeur": 296.694056,
-   "pl_usd": -6.260064,
-   "pl_pct": -2.07,
+   "prix_actuel": 49254.992,
+   "valeur": 296.423191,
+   "pl_usd": -6.530929,
+   "pl_pct": -2.16,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -1606,6 +1606,12 @@ window.TRADING_DATA = {
   {
    "t": "2026-12-25T15:10:34.735838+00:00",
    "portefeuille": 10317.02,
+   "benchmark": 10723.0,
+   "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2026-12-25T15:25:31.197568+00:00",
+   "portefeuille": 10316.75,
    "benchmark": 10723.0,
    "note": "garde crypto hors séance"
   }
@@ -5811,10 +5817,6 @@ window.TRADING_DATA = {
   "BTC/USD": {
    "points": [
     {
-     "t": "2026-12-23T15:15:00Z",
-     "c": 46293.0755
-    },
-    {
      "t": "2026-12-23T15:30:00Z",
      "c": 46329.324
     },
@@ -6576,19 +6578,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-25T15:00:00Z",
-     "c": 49272.6
+     "c": 49181.48
+    },
+    {
+     "t": "2026-12-25T15:15:00Z",
+     "c": 49328.6615
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -2.07
+   "pl_pct": -2.16
   },
   "CTRI": {
    "points": [
-    {
-     "t": "2026-12-23T15:15:00Z",
-     "c": 25.27
-    },
     {
      "t": "2026-12-23T15:30:00Z",
      "c": 25.425
@@ -6741,10 +6743,6 @@ window.TRADING_DATA = {
   "GLD": {
    "points": [
     {
-     "t": "2026-12-23T15:15:00Z",
-     "c": 327.49
-    },
-    {
      "t": "2026-12-23T15:30:00Z",
      "c": 328.01
     },
@@ -6895,10 +6893,6 @@ window.TRADING_DATA = {
   },
   "IEF": {
    "points": [
-    {
-     "t": "2026-12-23T15:15:00Z",
-     "c": 90.71
-    },
     {
      "t": "2026-12-23T15:30:00Z",
      "c": 90.715
@@ -7051,10 +7045,6 @@ window.TRADING_DATA = {
   "SGOV": {
    "points": [
     {
-     "t": "2026-12-23T15:15:00Z",
-     "c": 100.32
-    },
-    {
      "t": "2026-12-23T15:30:00Z",
      "c": 100.32
     },
@@ -7141,10 +7131,6 @@ window.TRADING_DATA = {
   },
   "SPY": {
    "points": [
-    {
-     "t": "2026-12-23T15:15:00Z",
-     "c": 728.87
-    },
     {
      "t": "2026-12-23T15:30:00Z",
      "c": 729.57
