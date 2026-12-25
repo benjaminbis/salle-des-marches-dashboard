@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-25T17:55:34.133305+00:00",
+ "genere_le": "2026-12-25T18:14:06.962463+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10316.9,
+ "equity": 10317.51,
  "cash": 2189.78,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 49279.711,
-   "valeur": 296.571954,
-   "pl_usd": -6.382166,
-   "pl_pct": -2.11,
+   "prix_actuel": 49380.834,
+   "valeur": 297.180525,
+   "pl_usd": -5.773595,
+   "pl_pct": -1.91,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -1674,6 +1674,12 @@ window.TRADING_DATA = {
    "portefeuille": 10316.9,
    "benchmark": 10723.0,
    "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2026-12-25T18:14:06.951805+00:00",
+   "portefeuille": 10317.51,
+   "benchmark": 10723.0,
+   "note": "bilan du soir"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -2128,6 +2134,26 @@ window.TRADING_DATA = {
    "t": "2026-12-22T21:15:46.170739+00:00",
    "de": "claude",
    "lecon": "Sur grande capitalisation, le gap absorbe la news de pré-ouverture : GILD vue à 155,65 $, ouverte à 160,63 $, +0,56 % ensuite ; AMRZ -0,45 % après la cloche. Ne pas relever une limite non servie sans fait nouveau (GILD : 159,50 $ puis 162,70 $ puis 162,75 $). Une bonne nouvelle avec un cours en baisse est un signal d'évitement : INTC -5 %, ASTS -8,5 %, VOYG -6 %, BIOA -26,7 %."
+  },
+  {
+   "t": "2026-12-25T18:13:51.337000+00:00",
+   "de": "claude",
+   "lecon": "Crypto hors séance du 25/12 : l'alerte portait sur BAT (+13,2 %, sans cause) et le desk a acheté BTC à 50 340,20 $, à 0,13 % du plus haut de 24 h, après +13,16 % sur 7 jours, sur des news du 24/12, à confiance 5 ; portefeuille -6,32 $ en six heures. Une alerte sur un titre n'est pas un motif pour en acheter un autre. À confiance 5, s'abstenir : confiance 6 = 4 gagnants sur 8 (+0,67 %), confiance 7"
+  },
+  {
+   "t": "2026-12-25T18:13:51.337015+00:00",
+   "de": "claude",
+   "lecon": "Le verdict ALM du 22/12 s'est inversé : sortie par le filet à 8,22 $ (+0,37 %), puis +12,79 % à J+2 (plus haut +17,19 %) ; MP tient à +8,6 % à J+2. À l'inverse RGTI -10,17 %, QBTS -7,84 %, IONQ -13,84 % à J+4 et CLRO -16,86 % à J+1. Ce qui tient avait une cause identifiée (usine de tungstène, restrictions chinoises sur les terres rares) ; les paniers sans news se sont retournés."
+  },
+  {
+   "t": "2026-12-25T18:13:51.337019+00:00",
+   "de": "claude",
+   "lecon": "L'avantage du desk dure une séance, pas cinq : la nouvelle sélection fait +5,63 contre -0,87 à 1 jour (mais ne gagne que 11 réunions sur 23) et -1,90 contre -0,86 à 5 jours (2 sur 7). « +3 à 8 % avec news » fait +0,36 point à J+1 puis -0,73 à J+3 ; « +8 % avec news » fait -3,79 puis -7,08 (13 cas). Sur un achat momentum, prévoir la sortie à J+1 par défaut."
+  },
+  {
+   "t": "2026-12-25T18:13:51.337022+00:00",
+   "de": "claude",
+   "lecon": "Traçabilité du 25/12 à corriger lundi avant l'ouverture : BTC enregistré « autre » et confiance nulle au lieu de « momentum_news » et 5 ; la sortie « si 50 000 $ ne tient pas » absente de la consigne de garde ; aucune prévision saisie ; passages de la garde non journalisés ; CTRI toujours en portefeuille (42 titres, stop 24,84 $) alors que l'autopsie du 24/12 parle d'une vente à l'échéance."
   }
  ],
  "regles": [
@@ -2412,23 +2438,23 @@ window.TRADING_DATA = {
   "depuis": "2026-12-16",
   "tout_le_marche": {
    "cas": 58,
-   "mesures": 39,
-   "moyenne_j1_pct": -3.0,
-   "moyenne_j3_pct": -2.3,
-   "moyenne_j7_pct": 1.2,
-   "gagnants_j3_pct": 46,
-   "stop_touche_pct": 62,
-   "resultat_moyen_3j_avec_stop_pct": -2.1
+   "mesures": 41,
+   "moyenne_j1_pct": -2.8,
+   "moyenne_j3_pct": -3.0,
+   "moyenne_j7_pct": -2.6,
+   "gagnants_j3_pct": 44,
+   "stop_touche_pct": 63,
+   "resultat_moyen_3j_avec_stop_pct": -2.5
   },
   "hors_alpaca": {
    "cas": 57,
-   "mesures": 38,
-   "moyenne_j1_pct": -2.8,
-   "moyenne_j3_pct": -2.2,
-   "moyenne_j7_pct": 1.6,
-   "gagnants_j3_pct": 47,
-   "stop_touche_pct": 63,
-   "resultat_moyen_3j_avec_stop_pct": -2.0
+   "mesures": 40,
+   "moyenne_j1_pct": -2.6,
+   "moyenne_j3_pct": -2.9,
+   "moyenne_j7_pct": -2.5,
+   "gagnants_j3_pct": 45,
+   "stop_touche_pct": 65,
+   "resultat_moyen_3j_avec_stop_pct": -2.5
   },
   "chez_alpaca": {
    "cas": 1,
@@ -2637,7 +2663,13 @@ window.TRADING_DATA = {
     "rang": 210,
     "chez_alpaca": false,
     "jour": "2026-12-22",
-    "t": "2026-12-22T14:10:50.386236+00:00"
+    "t": "2026-12-22T14:10:50.386236+00:00",
+    "suite": {
+     "j1": 10.5,
+     "j3": -21.5,
+     "stop_touche_avant_j3": true,
+     "resultat_3j_avec_stop": -12.0
+    }
    },
    {
     "id": "edgex",
@@ -2648,7 +2680,13 @@ window.TRADING_DATA = {
     "rang": 250,
     "chez_alpaca": false,
     "jour": "2026-12-22",
-    "t": "2026-12-22T05:09:07.863832+00:00"
+    "t": "2026-12-22T05:09:07.863832+00:00",
+    "suite": {
+     "j1": -8.3,
+     "j3": -12.2,
+     "stop_touche_avant_j3": true,
+     "resultat_3j_avec_stop": -12.0
+    }
    },
    {
     "id": "aioz-network",
@@ -2670,204 +2708,26 @@ window.TRADING_DATA = {
   ]
  },
  "dernier_bilan": {
-  "t": "2026-12-22T21:16:10.201117+00:00",
+  "t": "2026-12-25T18:14:06.780421+00:00",
   "avis": [
    {
     "par": "claude",
-    "analyse": "Le desk finit à 10 266,02 $ contre 10 309,38 $ au premier relevé (-0,42 %), exactement comme le benchmark (-0,42 %, 10 571,20 $), avec un retard cumulé d'environ 305 $. Le fait dominant est opérationnel : GPT était sans crédits (erreur 429) de 14h10 à 20h24 UTC, donc quatre réunions n'ont exécuté aucun ordre, ni achat ni vente, et il n'y a eu aucun débat Claude/GPT à arbitrer. PLUS GROSSE OCCASION RATÉE : MP, signalée par le scanner avant l'ouverture à 37,39 $ (priorité 55, 0,96 ATR), jamais proposée. Un achat à l'ouverture à 38,30 $ donnait +6,63 % au bilan, +10,78 % au mieux, un creux de -1,8 % et l'objectif +8 % touché. Le diagnostic est précis : aucune news propre (une simple nomination au conseil), Claude ne l'a citée à 14h10 que comme soutien d'ALM, puis l'a écartée à 15h10 comme « trop volatile », alors qu'elle était déjà à +14,14 % pour une clôture à +13,9 % ; seule l'ouverture était jouable, et le mode dégradé aurait de toute façon bloqué l'achat. Biais symétrique : cette occasion ne justifie aucune règle plus agressive, car les titres déjà à +8 % sans news font -0,16 point à J+1 et -1,35 à J+3 sur 20 cas, et les paniers sans news « ratés » les 17-18/12 se sont retournés (RGTI de +10,25 % à -5,08 % à J+2, QBTS -5,78 %, MRVL -4,12 %, WOLF -5,2 %). PLUS GROSSE ERREUR : ALM, une erreur de gestion et non de thèse ; réveillé à raison par la garde à 15h10 UTC, au pic (+5,8 %, sommet +6,57 % à 10h15 NY), Claude a gardé sur une news vieille de 24 h en lisant la force de MP comme une confirmation. Le filet suiveur de 7 % a sorti la ligne à 8,22 $ (+0,37 %), soit environ 56 $ rendus (0,55 point) ; une vente aurait été rejetée elle aussi, ce qui condamne surtout un mode dégradé qui bloque les sorties. Les ventes de TSLA et KMX proposées à 14h10 étaient justes mais ont été refusées : les stops ont sorti TSLA à 386,28 $ (+5,9 % contre +5,3 % pour le marché) et KMX à 58,58 $ (-1,02 %, pire trade clôturé, acheté au-dessus de sa limite de 57,95 $), pour un coût d'environ 11 $ par rapport aux ouvertures simulées. Les achats empêchés n'ont presque rien coûté : AMRZ -0,45 % depuis l'ouverture, GILD +0,56 % (la limite de 159,50 $ n'aurait jamais été servie, le gap ayant absorbé l'approbation FDA), PBF +1,86 %, NAT +1,37 %, VIST sans enjeu ; l'abstention forcée était donc neutre. Deux défauts de méthode chez Claude : la limite de GILD est passée de 159,50 $ à 162,75 $ en trois réunions sans fait nouveau, et NAT a été écartée à 20h24 comme « sans news » alors que l'achat d'initié était au dossier. Bonnes abstentions : VOYG (-6 %), ASTS (-8,5 %) et INTC (-5 %), trois titres à bonne nouvelle fraîche déjà sous leur clôture de la veille ; WYY (stop à -7 %), FLO (-2,56 %), BIOA, AXTI, COHR et SIF (OPA en numéraire, 0 % depuis l'ouverture) ; aucune crypto, ONDO poursuivant sa chute. Garde : Sonnet a bien filtré plus de vingt alertes répétées de Haiku sur SIF et son unique réveil était opportun ; ses refus sur MP sont défendables au vu des -2,56 points à J+1 des 58 détections de garde. Suite des jours précédents : les ventes d'ALKS (J+4 -0,69 %), FRVO, HAE, MRK, CTAS et PEP sont validées ; CBRS retombe de +17,26 % à +5,28 % (+0,03 point face au marché) et ANT de +16,79 % à +3,61 %, tandis qu'AGLT (+26,85 % à J+3), QMCO et META tiennent. Statistiques et calibration : nos 8 achats font -1,63 point à J+1, moins bien que les 196 titres jamais proposés (-1,14) ; seule la catégorie « +3 à 8 % avec news » est positive à J+1 (+0,39 sur 32 cas) et redevient négative à J+3. Mes 232 prévisions annoncent 51 % de hausses quand 58 % se réalisent, avec un Brier de 0,249, pire que la constante (0,243) : je dois partir de 58 % et ne m'en écarter que sur un fait. Règles : R1 est cohérente avec la journée (BAND +0,72 %, AMRX, KMPR, COLL autour de +0,5 % après 15h24 NY) ; R2 est fragilisée par FLO et par les -3,88 points à J+1 des 11 cas « +8 % avec news », mais je la laisse en test faute de mesure propre ; R3 à R6 n'ont pas de mesure, donc aucun retrait.",
+    "analyse": "Bourse fermée le 25/12 : une seule réunion, crypto, à 12h00 UTC, où Claude a décidé seul, sans GPT ni risk manager, et aucun trade n'a été clôturé. Le portefeuille passe de 10 323,22 $ à 10 316,90 $ (-6,32 $, -0,06 %) contre un benchmark figé à 10 723 $, soit 406 $ de retard. Depuis le 22/12 le desk fait +0,56 % quand le benchmark fait +1,44 %, avec environ 30 % seulement en actions au prix d'entrée (SPY et CTRI). PLUS GROSSE OCCASION RATÉE : impossible à établir, car le dossier ne contient ni « occasions_non_prises_et_leur_verdict » ni « autopsies_du_jour », et aucun cours de clôture pour BAT, XTZ, XRP ou SOL. Je ne peux donc pas dire si l'abstention sur BAT (+13,2 % sur 24 h, au plus haut, cause inconnue, écart de cotation 0,3 %) était bonne. Elle était en revanche cohérente avec les statistiques : les titres à +8 % sans news font -0,55 point à J+1 et -3,61 à J+3 (22 cas), les détections de garde -3,27 à J+1 (82 cas). PLUS GROSSE ERREUR, et seule décision du jour : BTC acheté à 50 340,20 $ pour 3 % du portefeuille. C'est une erreur de timing et de processus plus que de thèse : entrée à 0,13 % du plus haut de 24 h, après +13,16 % sur 7 jours, sur un seuil rond, avec des news datant du 24/12 (poussée vers 50 000 $ dès 13h17 UTC) et une seule journée d'entrées ETF. La réunion était déclenchée par BAT, pas par BTC, et l'avocat du diable de Claude énumérait lui-même toutes ces objections avant d'acheter quand même, à confiance 5 : c'est un biais d'action. La taille de 3 % était le bon garde-fou (perte maximale d'environ 36 $ au stop de 12 %). Les -6,32 $ en six heures représenteraient environ -2 % sur la ligne s'ils lui sont entièrement imputables, frais et écart inclus, ce que le dossier ne permet pas de vérifier ; le verdict reste ouvert sur l'horizon de 3 jours. Défauts d'exécution : la position est enregistrée en catégorie « autre » avec confiance nulle au lieu de « momentum_news » et 5, la sortie « lundi si 50 000 $ ne tient pas » n'existe qu'en commentaire, et aucune prévision n'a été saisie. CTRI figure toujours en portefeuille (42 titres) alors que l'autopsie du 24/12 parle d'une vente à l'échéance : à vérifier lundi. Garde : 17 relevés entre 13h24 et 17h55 UTC, valeur entre 10 316,62 $ et 10 319,92 $, aucun réveil nécessaire, mais « passages_de_la_garde » est vide, donc le travail de Haiku et Sonnet n'est pas auditable. Suite des jours précédents, plusieurs verdicts s'inversent : ALM, sortie par le filet à 8,22 $ le 22/12, fait +12,79 % à J+2 (plus haut +17,19 %), MP tient à +8,6 % à J+2, ANT du 16/12 est à +18,32 % à J+6 et CBRS remonte à +8,21 %. À l'inverse, le panier quantique « raté » du 18/12 est à -10,17 % (RGTI), -7,84 % (QBTS) et -13,84 % (IONQ) à J+4, et CLRO perd 16,86 % à J+1. Les ventes d'ALKS, HAE, MRK, CTAS et PEP restent validées (1,3 à 6,4 points sous le marché), CORZ (-3,84 %) et RKLB (-10,13 %) confirment de mauvaises entrées. Statistiques : toutes les catégories sont sous le marché, sauf « +3 à 8 % avec news » à J+1 (+0,36 point, 38 cas), qui repasse à -0,73 à J+3 ; nos 8 achats font -1,63 point à J+1. Calibration : j'annonce 51 % de hausses quand 60 % se réalisent, avec un Brier de 0,248 contre 0,24 pour la constante, donc je dois partir de 60 % et ne m'en écarter que sur un fait. Règles : R1 est solidement soutenue (54 cas, +2,06 ± 0,36), R3 et R4 sont cohérentes avec les statistiques, R5 à R7 n'ont aucune mesure. R2 est contredite : sa mesure propre est nulle et sa catégorie est la pire du desk, d'où le retrait proposé. Je ne propose aucune règle nouvelle : un seul achat crypto, non dénoué, ne prouve rien.",
     "lecons": [
-     "Mode dégradé du 22/12 : GPT sans crédits de 14h10 à 20h24 UTC, 4 réunions, 0 ordre exécuté, y compris les ventes de TSLA, KMX et SGOV rejetées pour « risk manager indisponible ». Coût faible ce jour (environ 11 $ sur les deux stops ; achats manqués AMRZ -0,45 %, GILD +0,56 %, PBF +1,86 %), mais une sortie ne doit jamais dépendre de la seconde IA. Vérifier les crédits avant 14h UTC.",
-     "ALM : réveil à 15h10 UTC à +5,8 % (pic +6,57 % à 10h15 NY) sur une news de la veille, position gardée, sortie par le filet de 7 % à 8,22 $ (+0,37 %), environ 56 $ rendus. Quand une ligne atteint +5 % à J+1 sans fait nouveau, encaisser au moins la moitié ou resserrer le filet à 3 % : un filet de 7 % posé au sommet ne protège que le prix d'entrée. La force d'un pair (MP) n'est pas un motif de garde.",
-     "MP (+6,63 % depuis l'ouverture à 38,30 $, max +10,78 %, creux -1,8 %) n'était jouable qu'à la cloche : à 10h10 NY elle était à +14,14 % et a clôturé à +13,9 %. Pas de règle sur ce cas : les « +8 % sans news » font -0,16 point à J+1 et -1,35 à J+3 (20 cas), et RGTI, QBTS, MRVL, WOLF, ratés des 17-18/12, sont repassés entre -4 % et -6 %. Revérifier MP à J+2.",
-     "Sur grande capitalisation, le gap absorbe la news de pré-ouverture : GILD vue à 155,65 $, ouverte à 160,63 $, +0,56 % ensuite ; AMRZ -0,45 % après la cloche. Ne pas relever une limite non servie sans fait nouveau (GILD : 159,50 $ puis 162,70 $ puis 162,75 $). Une bonne nouvelle avec un cours en baisse est un signal d'évitement : INTC -5 %, ASTS -8,5 %, VOYG -6 %, BIOA -26,7 %."
+     "Crypto hors séance du 25/12 : l'alerte portait sur BAT (+13,2 %, sans cause) et le desk a acheté BTC à 50 340,20 $, à 0,13 % du plus haut de 24 h, après +13,16 % sur 7 jours, sur des news du 24/12, à confiance 5 ; portefeuille -6,32 $ en six heures. Une alerte sur un titre n'est pas un motif pour en acheter un autre. À confiance 5, s'abstenir : confiance 6 = 4 gagnants sur 8 (+0,67 %), confiance 7",
+     "Le verdict ALM du 22/12 s'est inversé : sortie par le filet à 8,22 $ (+0,37 %), puis +12,79 % à J+2 (plus haut +17,19 %) ; MP tient à +8,6 % à J+2. À l'inverse RGTI -10,17 %, QBTS -7,84 %, IONQ -13,84 % à J+4 et CLRO -16,86 % à J+1. Ce qui tient avait une cause identifiée (usine de tungstène, restrictions chinoises sur les terres rares) ; les paniers sans news se sont retournés.",
+     "L'avantage du desk dure une séance, pas cinq : la nouvelle sélection fait +5,63 contre -0,87 à 1 jour (mais ne gagne que 11 réunions sur 23) et -1,90 contre -0,86 à 5 jours (2 sur 7). « +3 à 8 % avec news » fait +0,36 point à J+1 puis -0,73 à J+3 ; « +8 % avec news » fait -3,79 puis -7,08 (13 cas). Sur un achat momentum, prévoir la sortie à J+1 par défaut.",
+     "Traçabilité du 25/12 à corriger lundi avant l'ouverture : BTC enregistré « autre » et confiance nulle au lieu de « momentum_news » et 5 ; la sortie « si 50 000 $ ne tient pas » absente de la consigne de garde ; aucune prévision saisie ; passages de la garde non journalisés ; CTRI toujours en portefeuille (42 titres, stop 24,84 $) alors que l'autopsie du 24/12 parle d'une vente à l'échéance."
     ],
-    "regles_a_ajouter": [
-     "[éviter] En réunion, ne pas acheter un titre dont le cours est sous la clôture de la séance précédente alors qu'une actualité positive propre à l'émetteur (contrat, partenariat, approbation, résultat clinique positif) a été publiée dans les 24 h précédentes. Cas du 22/12 : INTC, ASTS, VOYG, BIOA."
-    ],
-    "regles_a_retirer": []
+    "regles_a_ajouter": [],
+    "regles_a_retirer": [
+     "R2 : mesure propre nulle (+0,04 % ± 14,29 sur 3 cas) et catégorie « déjà +8 % avec news de moins de 24 h » la pire du desk, -3,79 points à J+1 et -7,08 à J+3 sur 13 cas en 5 jours (NUAI au stop -7 %, CSBR -40 %, FLO -4,94 %). Une règle d'achat ne doit pas rester candidate à l'activation dans cette zone."
+    ]
    }
   ],
   "arbitre": "claude",
-  "regles_mises_en_test": [
-   "R7 [éviter] En réunion, éviter d'acheter un titre dont le cours perd au moins 1 % par rapport à la clôture de la séance précédente, si une actualité positive propre à l'émetteur (contrat, partenariat, approbation réglementaire, résultat clinique positif, résultats ou prévisions supérieurs aux attentes) a été publiée dans les 24 h précédant la réunion."
-  ],
-  "occasions": [
-   {
-    "symbol": "MP",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 37.39,
-    "prix_en_cloture": 40.84,
-    "variation_depuis_pct": 9.23
-   },
-   {
-    "symbol": "KBR",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 35.78,
-    "prix_en_cloture": 37.87,
-    "variation_depuis_pct": 5.84
-   },
-   {
-    "symbol": "VSNT",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 39.32,
-    "prix_en_cloture": 41.51,
-    "variation_depuis_pct": 5.57
-   },
-   {
-    "symbol": "GILD",
-    "statut": "proposé par un analyste puis écarté au débat (abstention ou désaccord)",
-    "prix_quand_vu": 155.65,
-    "prix_en_cloture": 161.52,
-    "variation_depuis_pct": 3.77
-   },
-   {
-    "symbol": "VIST",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 50.405,
-    "prix_en_cloture": 52.08,
-    "variation_depuis_pct": 3.32
-   },
-   {
-    "symbol": "PBF",
-    "statut": "proposé par un analyste puis écarté au débat (abstention ou désaccord)",
-    "prix_quand_vu": 60.35,
-    "prix_en_cloture": 62.145,
-    "variation_depuis_pct": 2.97
-   },
-   {
-    "symbol": "TRMD",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 37.075,
-    "prix_en_cloture": 38.08,
-    "variation_depuis_pct": 2.71
-   },
-   {
-    "symbol": "CVX",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 204.35,
-    "prix_en_cloture": 208.305,
-    "variation_depuis_pct": 1.94
-   },
-   {
-    "symbol": "BAND",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 46.63,
-    "prix_en_cloture": 47.4,
-    "variation_depuis_pct": 1.65
-   },
-   {
-    "symbol": "FRO",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 49.715,
-    "prix_en_cloture": 50.44,
-    "variation_depuis_pct": 1.46
-   },
-   {
-    "symbol": "NAT",
-    "statut": "proposé par un analyste puis écarté au débat (abstention ou désaccord)",
-    "prix_quand_vu": 7.275,
-    "prix_en_cloture": 7.38,
-    "variation_depuis_pct": 1.44
-   },
-   {
-    "symbol": "AVEX",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 20.83,
-    "prix_en_cloture": 21.13,
-    "variation_depuis_pct": 1.44
-   },
-   {
-    "symbol": "ZIM",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 33.135,
-    "prix_en_cloture": 33.6,
-    "variation_depuis_pct": 1.4
-   },
-   {
-    "symbol": "MIAX",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 38.66,
-    "prix_en_cloture": 39.15,
-    "variation_depuis_pct": 1.27
-   },
-   {
-    "symbol": "UUUU",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 6.015,
-    "prix_en_cloture": 6.09,
-    "variation_depuis_pct": 1.25
-   },
-   {
-    "symbol": "SFBS",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 34.81,
-    "prix_en_cloture": 35.15,
-    "variation_depuis_pct": 0.98
-   },
-   {
-    "symbol": "CALX",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 36.005,
-    "prix_en_cloture": 36.355,
-    "variation_depuis_pct": 0.97
-   },
-   {
-    "symbol": "AMRX",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 22.84,
-    "prix_en_cloture": 22.96,
-    "variation_depuis_pct": 0.53
-   },
-   {
-    "symbol": "KMPR",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 29.34,
-    "prix_en_cloture": 29.49,
-    "variation_depuis_pct": 0.51
-   },
-   {
-    "symbol": "COLL",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 26.98,
-    "prix_en_cloture": 27.11,
-    "variation_depuis_pct": 0.48
-   },
-   {
-    "symbol": "BJ",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 95.795,
-    "prix_en_cloture": 96.15,
-    "variation_depuis_pct": 0.37
-   },
-   {
-    "symbol": "DHT",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 23.395,
-    "prix_en_cloture": 23.475,
-    "variation_depuis_pct": 0.34
-   },
-   {
-    "symbol": "CRGY",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 10.07,
-    "prix_en_cloture": 10.1,
-    "variation_depuis_pct": 0.3
-   },
-   {
-    "symbol": "SAN",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 11.26,
-    "prix_en_cloture": 11.29,
-    "variation_depuis_pct": 0.27
-   },
-   {
-    "symbol": "LOAR",
-    "statut": "signalé par le scanner, non proposé par les analystes",
-    "prix_quand_vu": 80.76,
-    "prix_en_cloture": 80.955,
-    "variation_depuis_pct": 0.24
-   }
-  ]
+  "regles_mises_en_test": [],
+  "occasions": []
  },
  "score": {
   "stats": {
@@ -5877,10 +5737,6 @@ window.TRADING_DATA = {
   "BTC/USD": {
    "points": [
     {
-     "t": "2026-12-23T18:00:00Z",
-     "c": 46820.0775
-    },
-    {
      "t": "2026-12-23T18:15:00Z",
      "c": 46917.898
     },
@@ -6642,19 +6498,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-25T17:45:00Z",
-     "c": 49334.756
+     "c": 49378.5895
+    },
+    {
+     "t": "2026-12-25T18:00:00Z",
+     "c": 49352.295
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -2.11
+   "pl_pct": -1.91
   },
   "CTRI": {
    "points": [
-    {
-     "t": "2026-12-23T18:00:00Z",
-     "c": 25.25
-    },
     {
      "t": "2026-12-23T18:15:00Z",
      "c": 25.27
@@ -6763,10 +6619,6 @@ window.TRADING_DATA = {
   "GLD": {
    "points": [
     {
-     "t": "2026-12-23T18:00:00Z",
-     "c": 329.82
-    },
-    {
      "t": "2026-12-23T18:15:00Z",
      "c": 329.84
     },
@@ -6873,10 +6725,6 @@ window.TRADING_DATA = {
   },
   "IEF": {
    "points": [
-    {
-     "t": "2026-12-23T18:00:00Z",
-     "c": 90.65
-    },
     {
      "t": "2026-12-23T18:15:00Z",
      "c": 90.64
@@ -6985,10 +6833,6 @@ window.TRADING_DATA = {
   "SGOV": {
    "points": [
     {
-     "t": "2026-12-23T18:00:00Z",
-     "c": 100.32
-    },
-    {
      "t": "2026-12-23T18:15:00Z",
      "c": 100.32
     },
@@ -7031,10 +6875,6 @@ window.TRADING_DATA = {
   },
   "SPY": {
    "points": [
-    {
-     "t": "2026-12-23T18:00:00Z",
-     "c": 731.9
-    },
     {
      "t": "2026-12-23T18:15:00Z",
      "c": 732.43
