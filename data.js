@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-26T12:00:47.163918+00:00",
+ "genere_le": "2026-12-26T12:23:04.038119+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10316.58,
+ "equity": 10316.42,
  "cash": 2189.78,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 49225.4,
-   "valeur": 296.245103,
-   "pl_usd": -6.709017,
-   "pl_pct": -2.21,
+   "prix_actuel": 49200.0,
+   "valeur": 296.092242,
+   "pl_usd": -6.861878,
+   "pl_pct": -2.27,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -1852,6 +1852,12 @@ window.TRADING_DATA = {
   {
    "t": "2026-12-26T12:00:47.155971+00:00",
    "portefeuille": 10316.58,
+   "benchmark": 10723.0,
+   "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2026-12-26T12:23:04.028837+00:00",
+   "portefeuille": 10316.42,
    "benchmark": 10723.0,
    "note": "garde crypto hors séance"
   }
@@ -5911,10 +5917,6 @@ window.TRADING_DATA = {
   "BTC/USD": {
    "points": [
     {
-     "t": "2026-12-24T12:15:00Z",
-     "c": 48328.15
-    },
-    {
      "t": "2026-12-24T12:30:00Z",
      "c": 48435.1905
     },
@@ -6673,11 +6675,19 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-26T11:45:00Z",
      "c": 49244.794
+    },
+    {
+     "t": "2026-12-26T12:00:00Z",
+     "c": 49180.38
+    },
+    {
+     "t": "2026-12-26T12:15:00Z",
+     "c": 49215.53
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -2.21
+   "pl_pct": -2.27
   },
   "CTRI": {
    "points": [
