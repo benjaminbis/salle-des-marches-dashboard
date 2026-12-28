@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-28T16:55:51.898954+00:00",
+ "genere_le": "2026-12-28T17:10:47.896924+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10278.54,
+ "equity": 10278.22,
  "cash": 2090.27,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 48485.23,
-   "valeur": 291.79066,
-   "pl_usd": -11.16346,
-   "pl_pct": -3.69,
+   "prix_actuel": 48567.3,
+   "valeur": 292.284568,
+   "pl_usd": -10.669552,
+   "pl_pct": -3.52,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 90.735,
-   "valeur": 1451.76,
-   "pl_usd": -0.34,
-   "pl_pct": -0.02,
+   "prix_actuel": 90.73,
+   "valeur": 1451.68,
+   "pl_usd": -0.42,
+   "pl_pct": -0.03,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -134,9 +134,9 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.3795,
-   "valeur": 2509.4875,
-   "pl_usd": 1.8175,
+   "prix_actuel": 100.377,
+   "valeur": 2509.425,
+   "pl_usd": 1.755,
    "pl_pct": 0.07,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 737.2688,
-   "valeur": 2949.0752,
-   "pl_usd": 135.1652,
-   "pl_pct": 4.8,
+   "prix_actuel": 737.1,
+   "valeur": 2948.4,
+   "pl_usd": 134.49,
+   "pl_pct": 4.78,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2062,6 +2062,12 @@ window.TRADING_DATA = {
    "portefeuille": 10278.54,
    "benchmark": 10693.7,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-28T17:10:47.886638+00:00",
+   "portefeuille": 10278.22,
+   "benchmark": 10691.38,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -3548,7 +3554,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10172.9,
+   "equity": 10178.79,
    "cash": 4048.14,
    "n_positions": 6,
    "positions": [
@@ -3596,10 +3602,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-17T15:06:47.915996+00:00",
-     "equity": 10150.07
-    },
     {
      "t": "2026-12-17T15:09:53.401393+00:00",
      "equity": 10145.51
@@ -4395,11 +4397,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T16:55:36.714240+00:00",
      "equity": 10172.9
+    },
+    {
+     "t": "2026-12-28T17:10:36.779151+00:00",
+     "equity": 10178.79
     }
    ]
   },
   "gpt": {
-   "equity": 10476.32,
+   "equity": 10478.22,
    "cash": 9321.31,
    "n_positions": 1,
    "positions": [
@@ -4412,10 +4418,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-17T15:06:47.916039+00:00",
-     "equity": 10164.65
-    },
     {
      "t": "2026-12-17T15:09:53.401428+00:00",
      "equity": 10158.55
@@ -5211,11 +5213,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T16:55:36.714293+00:00",
      "equity": 10476.32
+    },
+    {
+     "t": "2026-12-28T17:10:36.779212+00:00",
+     "equity": 10478.22
     }
    ]
   },
   "temoin": {
-   "equity": 10215.12,
+   "equity": 10221.5,
    "cash": 3945.97,
    "n_positions": 6,
    "positions": [
@@ -5263,10 +5269,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-17T15:06:47.916059+00:00",
-     "equity": 10150.07
-    },
     {
      "t": "2026-12-17T15:09:53.401445+00:00",
      "equity": 10145.51
@@ -6062,6 +6064,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T16:55:36.714313+00:00",
      "equity": 10215.12
+    },
+    {
+     "t": "2026-12-28T17:10:36.779230+00:00",
+     "equity": 10221.5
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -6070,10 +6076,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "BTC/USD": {
    "points": [
-    {
-     "t": "2026-12-26T17:00:00Z",
-     "c": 49389.953
-    },
     {
      "t": "2026-12-26T17:15:00Z",
      "c": 49394.5535
@@ -6836,12 +6838,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T16:45:00Z",
-     "c": 48464.4695
+     "c": 48598.59
+    },
+    {
+     "t": "2026-12-28T17:00:00Z",
+     "c": 48571.03
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -3.69
+   "pl_pct": -3.52
   },
   "GLD": {
    "points": [
@@ -6883,7 +6889,11 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T16:45:00Z",
-     "c": 328.825
+     "c": 328.73
+    },
+    {
+     "t": "2026-12-28T17:00:00Z",
+     "c": 328.715
     }
    ],
    "entree": 329.953333,
@@ -6930,12 +6940,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T16:45:00Z",
-     "c": 90.73
+     "c": 90.74
+    },
+    {
+     "t": "2026-12-28T17:00:00Z",
+     "c": 90.74
     }
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -0.02
+   "pl_pct": -0.03
   },
   "SGOV": {
    "points": [
@@ -7028,12 +7042,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T16:45:00Z",
-     "c": 737.155
+     "c": 737.65
+    },
+    {
+     "t": "2026-12-28T17:00:00Z",
+     "c": 737.23
     }
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 4.8
+   "pl_pct": 4.78
   }
  },
  "decisions": [
@@ -9611,19 +9629,6 @@ window.TRADING_DATA = {
  },
  "veille": [
   {
-   "t": "2026-12-16T19:31:16.813591+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "ALKS (+27,08 % du jour) et FRVO (+24,16 %) sont des positions qui varient de plus de 3 %, et ALKS suit une accélération exceptionnelle que le comité a demandé à être signalée. Les deux positions ont aussi déjà des gains latents importants."
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": "Les +27 % d'ALKS et +24 % de FRVO datent d'avant l'entrée du desk : les positions ne gagnent que +3,6 % et +4,4 % depuis l'achat, et rien n'a bougé depuis le dernier passage. Les consignes du comité ne sont pas remplies : pas de nouvelle publication négative, ALKS à 67,85 pour un seuil de 73,5, FRVO à 16,78 pour 18,5, TSLA dans sa fourchette. Les résultats de MU et MB concernent des titres non portés, et le scanner n'offre pas d'opportunité exceptionnelle avec catalyseur clair (MB n'a qu'une news de conseil sans lien évident avec le mouvement)."
-   },
-   "note": "",
-   "rapprochee": true
-  },
-  {
    "t": "2026-12-16T19:32:19.007696+00:00",
    "haiku": {
     "suspect": true,
@@ -11817,6 +11822,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "Aucune position ne bouge de ±3 % depuis la réunion d'il y a 60 min : le SPY est à -0,39 % sur le jour, et le BTC à -1,5 % sur 24 h, loin du seuil crypto de 10 %. BOOT à +5,7 % n'est pas porté, et la news citée concerne Henry Boot PLC, une autre société. MRNA est en baisse malgré de bons résultats publiés le 24/12, avec seulement -4,65 % depuis l'ouverture, ce qui est un signal d'évitement et non une opportunité exceptionnelle. Aucun résultat imminent, aucune consigne du comité remplie."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-28T17:10:47.658951+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "Plusieurs signaux possibles : USAR (candidat scanner) +8,46 % avec une raison dans les news (Lutnick, financement gouvernemental) ; PWP en discussions de fusion ; enquêtes sur CARS (acquisition) ; BOOT +5,72 % sur un titre suivi. Les news USAR (baisse après trêve commerciale) contredisent le sens du mouvement, à vérifier."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position ne bouge de ±3 % depuis la dernière réunion (BTC -1,41 % sur 24 h, SPY +0,07 % depuis l'ouverture), aucun résultat imminent ni consigne du comité. USAR (+8,46 % sur le jour) est à -1,86 % depuis l'ouverture : le mouvement s'est fait avant l'ouverture, la news disponible va dans le sens inverse (baisse après la trêve commerciale) et le gain n'est plus accessible. PWP, CARS et BOOT ne sont pas portés par le desk et n'ont pas de news majeure."
    },
    "note": ""
   }
