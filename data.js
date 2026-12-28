@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-28T20:25:39.695461+00:00",
+ "genere_le": "2026-12-28T20:40:41.742225+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10286.57,
+ "equity": 10285.16,
  "cash": 2090.27,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 48647.347,
-   "valeur": 292.766302,
-   "pl_usd": -10.187818,
-   "pl_pct": -3.36,
+   "prix_actuel": 48606.4,
+   "valeur": 292.519877,
+   "pl_usd": -10.434243,
+   "pl_pct": -3.44,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 329.04,
-   "valeur": 987.12,
-   "pl_usd": -2.739999,
-   "pl_pct": -0.28,
+   "prix_actuel": 328.901,
+   "valeur": 986.703,
+   "pl_usd": -3.156999,
+   "pl_pct": -0.32,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 90.69,
-   "valeur": 1451.04,
-   "pl_usd": -1.06,
-   "pl_pct": -0.07,
+   "prix_actuel": 90.7,
+   "valeur": 1451.2,
+   "pl_usd": -0.9,
+   "pl_pct": -0.06,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -134,9 +134,9 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.375,
-   "valeur": 2509.375,
-   "pl_usd": 1.705,
+   "prix_actuel": 100.3771,
+   "valeur": 2509.4275,
+   "pl_usd": 1.7575,
    "pl_pct": 0.07,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 739.0,
-   "valeur": 2956.0,
-   "pl_usd": 142.09,
-   "pl_pct": 5.05,
+   "prix_actuel": 738.78,
+   "valeur": 2955.12,
+   "pl_usd": 141.21,
+   "pl_pct": 5.02,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2156,6 +2156,12 @@ window.TRADING_DATA = {
    "portefeuille": 10286.57,
    "benchmark": 10719.08,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-28T20:40:41.733239+00:00",
+   "portefeuille": 10285.16,
+   "benchmark": 10716.04,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -3660,7 +3666,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10194.41,
+   "equity": 10180.17,
    "cash": 4048.14,
    "n_positions": 6,
    "positions": [
@@ -3708,10 +3714,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-17T16:55:23.106500+00:00",
-     "equity": 10163.26
-    },
     {
      "t": "2026-12-17T17:10:25.471623+00:00",
      "equity": 10161.43
@@ -4507,11 +4509,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T20:25:27.233164+00:00",
      "equity": 10194.41
+    },
+    {
+     "t": "2026-12-28T20:40:34.063757+00:00",
+     "equity": 10180.17
     }
    ]
   },
   "gpt": {
-   "equity": 10476.8,
+   "equity": 10477.36,
    "cash": 9321.31,
    "n_positions": 1,
    "positions": [
@@ -4524,10 +4530,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-17T16:55:23.106545+00:00",
-     "equity": 10165.85
-    },
     {
      "t": "2026-12-17T17:10:25.471690+00:00",
      "equity": 10163.64
@@ -5323,11 +5325,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T20:25:27.233197+00:00",
      "equity": 10476.8
+    },
+    {
+     "t": "2026-12-28T20:40:34.063807+00:00",
+     "equity": 10477.36
     }
    ]
   },
   "temoin": {
-   "equity": 10227.23,
+   "equity": 10214.66,
    "cash": 3945.97,
    "n_positions": 6,
    "positions": [
@@ -5375,10 +5381,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-17T16:55:23.106595+00:00",
-     "equity": 10163.26
-    },
     {
      "t": "2026-12-17T17:10:25.471710+00:00",
      "equity": 10161.43
@@ -6174,6 +6176,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T20:25:27.233208+00:00",
      "equity": 10227.23
+    },
+    {
+     "t": "2026-12-28T20:40:34.063824+00:00",
+     "equity": 10214.66
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -6182,10 +6188,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "BTC/USD": {
    "points": [
-    {
-     "t": "2026-12-26T20:30:00Z",
-     "c": 49415.01
-    },
     {
      "t": "2026-12-26T20:45:00Z",
      "c": 49410.881
@@ -6948,12 +6950,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T20:15:00Z",
-     "c": 48729.081
+     "c": 48674.125
+    },
+    {
+     "t": "2026-12-28T20:30:00Z",
+     "c": 48573.95
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -3.36
+   "pl_pct": -3.44
   },
   "GLD": {
    "points": [
@@ -7051,12 +7057,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T20:15:00Z",
-     "c": 328.94
+     "c": 328.87
+    },
+    {
+     "t": "2026-12-28T20:30:00Z",
+     "c": 328.87
     }
    ],
    "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -0.28
+   "pl_pct": -0.32
   },
   "IEF": {
    "points": [
@@ -7154,12 +7164,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T20:15:00Z",
-     "c": 90.68
+     "c": 90.695
+    },
+    {
+     "t": "2026-12-28T20:30:00Z",
+     "c": 90.7
     }
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -0.07
+   "pl_pct": -0.06
   },
   "SGOV": {
    "points": [
@@ -7238,6 +7252,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T20:15:00Z",
      "c": 100.375
+    },
+    {
+     "t": "2026-12-28T20:30:00Z",
+     "c": 100.38
     }
    ],
    "entree": 100.3068,
@@ -7344,12 +7362,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T20:15:00Z",
-     "c": 739.06
+     "c": 738.56
+    },
+    {
+     "t": "2026-12-28T20:30:00Z",
+     "c": 738.85
     }
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 5.05
+   "pl_pct": 5.02
   }
  },
  "decisions": [
@@ -9950,19 +9972,6 @@ window.TRADING_DATA = {
  },
  "veille": [
   {
-   "t": "2026-12-17T15:10:04.246816+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "TSLA varie de +4,31 % sur la journée (seuil ±3 % pour une position). La news sur l'incident du Cybercab à Miami Beach touche aussi le robotaxi visé par la consigne du comité."
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": "Le comité s'est réuni il y a 11 minutes, il a donc déjà vu le +4,3 % de TSLA. L'incident du Cybercab est une erreur de navigation, pas une suspension ni une enquête, et le cours (379) reste loin des 395 de la consigne. Aucune autre consigne n'est remplie : ALKS est sous 72, CTRI, HAE et MRK sont au-dessus de leurs seuils bas. Côté opportunités, BNAI, OCC et CIFR n'ont pas de catalyseur clair dans les news, et MRNA, WOLF et WULF sont stables depuis l'ouverture."
-   },
-   "note": "",
-   "rapprochee": true
-  },
-  {
    "t": "2026-12-17T15:13:18.620605+00:00",
    "haiku": {
     "suspect": true,
@@ -12155,6 +12164,15 @@ window.TRADING_DATA = {
     "raison": "Aucune position ne bouge de façon notable : BTC est à -1 % sur 24 h (seuil crypto 10 %), SPY et GLD sont calmes, et aucun résultat n'est imminent. USAR (+16 % sur le jour, seulement +5 % depuis l'ouverture) n'a pas de catalyseur clair, sa news dit même « décline », et l'essentiel du mouvement s'est fait avant l'ouverture. L'enquête sur CARS concerne un rachat à prix fixe que le desk ne porte pas, et la réunion date de 8 minutes."
    },
    "note": ""
+  },
+  {
+   "t": "2026-12-28T20:40:41.381609+00:00",
+   "haiku": null,
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position ne bouge de ±3% depuis la dernière réunion (il y a 23 min) : BTC -1,4% sur 24h (seuil crypto 10%), SPY +0,3% depuis l'ouverture, GLD, IEF et SGOV stables. Aucun résultat imminent ni consigne du comité. USAR (+13%) ne vaut rien : +2,45% depuis l'ouverture, donc le mouvement s'est fait de nuit, et la news associée est négative."
+   },
+   "note": "ronde horaire"
   }
  ],
  "autopsies": [
