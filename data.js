@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-28T14:56:03.754409+00:00",
+ "genere_le": "2026-12-28T15:10:59.663374+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10272.03,
+ "equity": 10276.84,
  "cash": 2090.27,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 48451.141,
-   "valeur": 291.585507,
-   "pl_usd": -11.368613,
-   "pl_pct": -3.75,
+   "prix_actuel": 48429.66,
+   "valeur": 291.456232,
+   "pl_usd": -11.497888,
+   "pl_pct": -3.79,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 328.305,
-   "valeur": 984.915,
-   "pl_usd": -4.944999,
-   "pl_pct": -0.5,
+   "prix_actuel": 328.8687,
+   "valeur": 986.6061,
+   "pl_usd": -3.253899,
+   "pl_pct": -0.33,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 90.75,
-   "valeur": 1452.0,
-   "pl_usd": -0.1,
-   "pl_pct": -0.01,
+   "prix_actuel": 90.7629,
+   "valeur": 1452.2064,
+   "pl_usd": 0.1064,
+   "pl_pct": 0.01,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -134,9 +134,9 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.38,
-   "valeur": 2509.5,
-   "pl_usd": 1.83,
+   "prix_actuel": 100.3737,
+   "valeur": 2509.3425,
+   "pl_usd": 1.6725,
    "pl_pct": 0.07,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 735.96,
-   "valeur": 2943.84,
-   "pl_usd": 129.93,
-   "pl_pct": 4.62,
+   "prix_actuel": 736.735,
+   "valeur": 2946.94,
+   "pl_usd": 133.03,
+   "pl_pct": 4.73,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2009,6 +2009,12 @@ window.TRADING_DATA = {
    "portefeuille": 10272.03,
    "benchmark": 10674.92,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-28T15:10:59.652409+00:00",
+   "portefeuille": 10276.84,
+   "benchmark": 10686.08,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -3486,7 +3492,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10155.6,
+   "equity": 10176.3,
    "cash": 6122.53,
    "n_positions": 4,
    "positions": [
@@ -3520,10 +3526,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-16T20:40:27.154720+00:00",
-     "equity": 10047.03
-    },
     {
      "t": "2026-12-16T20:48:44.995573+00:00",
      "equity": 10026.79
@@ -4319,11 +4321,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T14:55:33.306161+00:00",
      "equity": 10155.6
+    },
+    {
+     "t": "2026-12-28T15:10:35.646468+00:00",
+     "equity": 10176.3
     }
    ]
   },
   "gpt": {
-   "equity": 10470.43,
+   "equity": 10473.85,
    "cash": 9321.31,
    "n_positions": 1,
    "positions": [
@@ -4336,10 +4342,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-16T20:40:27.154751+00:00",
-     "equity": 10055.64
-    },
     {
      "t": "2026-12-16T20:48:44.995621+00:00",
      "equity": 10033.88
@@ -5135,11 +5137,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T14:55:33.306217+00:00",
      "equity": 10470.43
+    },
+    {
+     "t": "2026-12-28T15:10:35.646547+00:00",
+     "equity": 10473.85
     }
    ]
   },
   "temoin": {
-   "equity": 10179.4,
+   "equity": 10203.01,
    "cash": 3945.97,
    "n_positions": 6,
    "positions": [
@@ -5187,10 +5193,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-16T20:40:27.154766+00:00",
-     "equity": 10047.03
-    },
     {
      "t": "2026-12-16T20:48:44.995645+00:00",
      "equity": 10026.79
@@ -5986,6 +5988,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T14:55:33.306236+00:00",
      "equity": 10179.4
+    },
+    {
+     "t": "2026-12-28T15:10:35.646573+00:00",
+     "equity": 10203.01
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -5994,10 +6000,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "BTC/USD": {
    "points": [
-    {
-     "t": "2026-12-26T15:00:00Z",
-     "c": 49339.965
-    },
     {
      "t": "2026-12-26T15:15:00Z",
      "c": 49391.795
@@ -6760,12 +6762,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T14:45:00Z",
-     "c": 48402
+     "c": 48478.335
+    },
+    {
+     "t": "2026-12-28T15:00:00Z",
+     "c": 48424.48
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -3.75
+   "pl_pct": -3.79
   },
   "GLD": {
    "points": [
@@ -6775,12 +6781,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T14:45:00Z",
-     "c": 328.33
+     "c": 328.58
+    },
+    {
+     "t": "2026-12-28T15:00:00Z",
+     "c": 328.8
     }
    ],
    "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -0.5
+   "pl_pct": -0.33
   },
   "IEF": {
    "points": [
@@ -6790,12 +6800,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T14:45:00Z",
-     "c": 90.74
+     "c": 90.725
+    },
+    {
+     "t": "2026-12-28T15:00:00Z",
+     "c": 90.75
     }
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -0.01
+   "pl_pct": 0.01
   },
   "SGOV": {
    "points": [
@@ -6805,6 +6819,10 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T14:45:00Z",
+     "c": 100.38
+    },
+    {
+     "t": "2026-12-28T15:00:00Z",
      "c": 100.375
     }
    ],
@@ -6824,12 +6842,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T14:45:00Z",
-     "c": 736.02
+     "c": 735.95
+    },
+    {
+     "t": "2026-12-28T15:00:00Z",
+     "c": 736.25
     }
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 4.62
+   "pl_pct": 4.73
   }
  },
  "decisions": [
@@ -9315,18 +9337,6 @@ window.TRADING_DATA = {
  },
  "veille": [
   {
-   "t": "2026-12-16T18:40:47.145265+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "FRVO (position) +23,79 % sur la journée, avec un engagement de 4,8 Md$ du DoE ; ALKS (position) +24,39 % sur des résultats Phase 2 positifs. Les deux dépassent largement le seuil de ±3 % sur une position."
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": "Les +24 % de ALKS et FRVO sont des variations sur la journée, déjà faites avant l'entrée du desk : les news datent de 14h02 et 14h32 UTC, les positions ont été ouvertes à 16h46 avec ces news sous les yeux. Depuis l'entrée, ALKS fait +1,5 % et FRVO +3,5 % (marginal, bruit pour un petit titre volatil, proche de son plus haut et loin de son filet). Pas de résultat imminent, pas de décrochage du marché, et aucune opportunité exceptionnelle encore accessible."
-   },
-   "note": ""
-  },
-  {
    "t": "2026-12-16T19:10:50.475712+00:00",
    "haiku": {
     "suspect": true,
@@ -11537,6 +11547,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "Aucune position ne bouge de ±3% depuis la réunion d'il y a 45 min : BTC est à -1,73% sur 24 h, loin du seuil crypto de 10%, et SPY est à -0,55%. UUUU et USAR sont à -1,3% et -4,9% depuis l'ouverture, leur hausse s'est donc faite hors séance. EHGO (+15% depuis l'ouverture) n'a aucune news qui l'explique. Aucun résultat imminent ni consigne du comité n'est en jeu."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-28T15:10:59.041562+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "News de fusion sur PWP (discussions avec Piper Sandler), titre suivi ; enquêtes cabinets d'avocats sur CARS (acquisition). Aucun mouvement de position ≥3% ni de titre suivi ≥5%."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position ne bouge de ±3 % (SPY -0,48 %, GLD -0,34 %, BTC -3,8 % depuis l'entrée mais -1,6 % sur 24 h, loin du seuil crypto de 10 %), et le marché est calme. Les news PWP et CARS portent sur des titres suivis mais non détenus, sans mouvement notable (CARS est calé sur le prix d'offre de 17 $). Aucun candidat du scanner n'offre d'opportunité accessible, car tous sont stables ou en baisse depuis l'ouverture. Aucun résultat imminent n'est annoncé."
    },
    "note": ""
   }
