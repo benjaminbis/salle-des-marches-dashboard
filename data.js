@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-28T20:22:34.098653+00:00",
+ "genere_le": "2026-12-28T20:25:39.695461+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,7 +93,7 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10285.93,
+ "equity": 10286.57,
  "cash": 2090.27,
  "positions": [
   {
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 328.9998,
-   "valeur": 986.9994,
-   "pl_usd": -2.860599,
-   "pl_pct": -0.29,
+   "prix_actuel": 329.04,
+   "valeur": 987.12,
+   "pl_usd": -2.739999,
+   "pl_pct": -0.28,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 90.685,
-   "valeur": 1450.96,
-   "pl_usd": -1.14,
-   "pl_pct": -0.08,
+   "prix_actuel": 90.69,
+   "valeur": 1451.04,
+   "pl_usd": -1.06,
+   "pl_pct": -0.07,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 738.89,
-   "valeur": 2955.56,
-   "pl_usd": 141.65,
-   "pl_pct": 5.03,
+   "prix_actuel": 739.0,
+   "valeur": 2956.0,
+   "pl_usd": 142.09,
+   "pl_pct": 5.05,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2150,6 +2150,12 @@ window.TRADING_DATA = {
    "t": "2026-12-28T20:17:32.370269+00:00",
    "portefeuille": 10285.93,
    "benchmark": 10717.41
+  },
+  {
+   "t": "2026-12-28T20:25:39.689706+00:00",
+   "portefeuille": 10286.57,
+   "benchmark": 10719.08,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -3654,7 +3660,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10183.96,
+   "equity": 10194.41,
    "cash": 4048.14,
    "n_positions": 6,
    "positions": [
@@ -3702,10 +3708,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-17T16:47:02.094361+00:00",
-     "equity": 10161.33
-    },
     {
      "t": "2026-12-17T16:55:23.106500+00:00",
      "equity": 10163.26
@@ -4501,11 +4503,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T20:22:33.774671+00:00",
      "equity": 10183.96
+    },
+    {
+     "t": "2026-12-28T20:25:27.233164+00:00",
+     "equity": 10194.41
     }
    ]
   },
   "gpt": {
-   "equity": 10475.65,
+   "equity": 10476.8,
    "cash": 9321.31,
    "n_positions": 1,
    "positions": [
@@ -4518,10 +4524,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-17T16:47:02.094395+00:00",
-     "equity": 10160.05
-    },
     {
      "t": "2026-12-17T16:55:23.106545+00:00",
      "equity": 10165.85
@@ -5317,11 +5319,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T20:22:33.774741+00:00",
      "equity": 10475.65
+    },
+    {
+     "t": "2026-12-28T20:25:27.233197+00:00",
+     "equity": 10476.8
     }
    ]
   },
   "temoin": {
-   "equity": 10221.16,
+   "equity": 10227.23,
    "cash": 3945.97,
    "n_positions": 6,
    "positions": [
@@ -5369,10 +5375,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-17T16:47:02.094409+00:00",
-     "equity": 10161.33
-    },
     {
      "t": "2026-12-17T16:55:23.106595+00:00",
      "equity": 10163.26
@@ -6168,6 +6170,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T20:22:33.774761+00:00",
      "equity": 10221.16
+    },
+    {
+     "t": "2026-12-28T20:25:27.233208+00:00",
+     "equity": 10227.23
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -6942,7 +6948,7 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T20:15:00Z",
-     "c": 48635.8
+     "c": 48729.081
     }
    ],
    "entree": 50340.2,
@@ -7045,12 +7051,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T20:15:00Z",
-     "c": 328.91
+     "c": 328.94
     }
    ],
    "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -0.29
+   "pl_pct": -0.28
   },
   "IEF": {
    "points": [
@@ -7148,12 +7154,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T20:15:00Z",
-     "c": 90.69
+     "c": 90.68
     }
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -0.08
+   "pl_pct": -0.07
   },
   "SGOV": {
    "points": [
@@ -7338,12 +7344,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T20:15:00Z",
-     "c": 738.87
+     "c": 739.06
     }
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 5.03
+   "pl_pct": 5.05
   }
  },
  "decisions": [
@@ -9944,12 +9950,6 @@ window.TRADING_DATA = {
  },
  "veille": [
   {
-   "t": "2026-12-17T14:58:45.584506+00:00",
-   "haiku": null,
-   "sonnet": null,
-   "note": "réveil crypto : AAVE/USD +10.2 % en 24 h"
-  },
-  {
    "t": "2026-12-17T15:10:04.246816+00:00",
    "haiku": {
     "suspect": true,
@@ -12141,6 +12141,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "USAR est à +13,22 % sur la journée mais seulement +2,45 % depuis l'ouverture : l'essentiel du mouvement s'est fait avant l'ouverture et n'est plus accessible. La news Lutnick date du 18/12, et celle du 24/12 est négative (repli après la prolongation de la trêve commerciale), donc il n'y a pas de catalyseur clair et frais. Aucune position ne bouge de ±3 % depuis la dernière réunion (BTC -1,24 % sur 24 h, loin du seuil crypto de 10 %), aucun résultat n'est imminent, le marché est calme et aucune consigne du comité n'est remplie."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-28T20:25:39.430872+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "Mouvements de +5% ou plus sur des titres suivis (USAR +16,3%, BOOT +7,2%, UUUU +6,0%). Enquête visée sur CARS (cabinets d'avocats, investigations sur l'acquisition). USAR : la news évoque une baisse alors que le cours monte, à vérifier."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position ne bouge de façon notable : BTC est à -1 % sur 24 h (seuil crypto 10 %), SPY et GLD sont calmes, et aucun résultat n'est imminent. USAR (+16 % sur le jour, seulement +5 % depuis l'ouverture) n'a pas de catalyseur clair, sa news dit même « décline », et l'essentiel du mouvement s'est fait avant l'ouverture. L'enquête sur CARS concerne un rachat à prix fixe que le desk ne porte pas, et la réunion date de 8 minutes."
    },
    "note": ""
   }
