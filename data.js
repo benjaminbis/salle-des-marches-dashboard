@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-28T14:25:31.877839+00:00",
+ "genere_le": "2026-12-28T14:41:08.106019+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,52 +93,40 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10269.61,
- "cash": 2189.78,
+ "equity": 10270.03,
+ "cash": 2090.27,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 48444.849,
-   "valeur": 291.547641,
-   "pl_usd": -11.406479,
-   "pl_pct": -3.77,
+   "prix_actuel": 48340.9,
+   "valeur": 290.922062,
+   "pl_usd": -12.032058,
+   "pl_pct": -3.97,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
   },
   {
-   "symbol": "CTRI",
-   "qty": 42.0,
-   "prix_entree": 23.92,
-   "prix_actuel": 24.96,
-   "valeur": 1048.32,
-   "pl_usd": 43.68,
-   "pl_pct": 4.35,
-   "ouverte_le": "2026-12-16T19:01:37.307281+00:00",
-   "prolongations": 0,
-   "echeance_jours": 7
-  },
-  {
    "symbol": "GLD",
-   "qty": 2.0,
-   "prix_entree": 330.77,
-   "prix_actuel": 329.12,
-   "valeur": 658.24,
-   "pl_usd": -3.3,
-   "pl_pct": -0.5,
+   "qty": 3.0,
+   "prix_entree": 329.953333,
+   "prix_actuel": 328.2616,
+   "valeur": 984.7848,
+   "pl_usd": -5.075199,
+   "pl_pct": -0.51,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
   {
    "symbol": "IEF",
-   "qty": 15.0,
-   "prix_entree": 90.75,
-   "prix_actuel": 90.8,
-   "valeur": 1362.0,
-   "pl_usd": 0.75,
-   "pl_pct": 0.06,
+   "qty": 16.0,
+   "prix_entree": 90.75625,
+   "prix_actuel": 90.845,
+   "valeur": 1453.52,
+   "pl_usd": 1.42,
+   "pl_pct": 0.1,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -146,21 +134,21 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.38,
-   "valeur": 2509.5,
-   "pl_usd": 1.83,
+   "prix_actuel": 100.3799,
+   "valeur": 2509.4975,
+   "pl_usd": 1.8275,
    "pl_pct": 0.07,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
   },
   {
    "symbol": "SPY",
-   "qty": 3.0,
-   "prix_entree": 692.843333,
-   "prix_actuel": 736.74,
-   "valeur": 2210.22,
-   "pl_usd": 131.690001,
-   "pl_pct": 6.34,
+   "qty": 4.0,
+   "prix_entree": 703.4775,
+   "prix_actuel": 735.26,
+   "valeur": 2941.04,
+   "pl_usd": 127.13,
+   "pl_pct": 4.52,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2009,6 +1997,12 @@ window.TRADING_DATA = {
    "portefeuille": 10269.61,
    "benchmark": 10687.82,
    "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2026-12-28T14:41:08.095134+00:00",
+   "portefeuille": 10270.03,
+   "benchmark": 10664.76,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -3073,8 +3067,8 @@ window.TRADING_DATA = {
   "trades_ouverts": [
    {
     "symbol": "SPY",
-    "qty": 3,
-    "prix_entree": 692.8433,
+    "qty": 4,
+    "prix_entree": 703.4775,
     "backers": [],
     "stop_price": 644.37,
     "cycle_entree": "placement-20261216",
@@ -3085,8 +3079,8 @@ window.TRADING_DATA = {
    },
    {
     "symbol": "GLD",
-    "qty": 2,
-    "prix_entree": 330.77,
+    "qty": 3,
+    "prix_entree": 329.9533,
     "backers": [],
     "stop_price": 308.72,
     "cycle_entree": "placement-20261216",
@@ -3112,8 +3106,8 @@ window.TRADING_DATA = {
    },
    {
     "symbol": "IEF",
-    "qty": 15,
-    "prix_entree": 90.75,
+    "qty": 16,
+    "prix_entree": 90.7562,
     "backers": [],
     "stop_price": 84.37,
     "cycle_entree": "placement-20261221",
@@ -3133,7 +3127,8 @@ window.TRADING_DATA = {
     "cycle_entree": "2026-12-25_1200",
     "t_entree": "2026-12-25T12:01:37.459854+00:00",
     "categorie": "autre",
-    "confiance": null
+    "confiance": null,
+    "consigne_garde": null
    }
   ],
   "derniers_trades": [
@@ -3485,17 +3480,10 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10245.58,
-   "cash": 5067.08,
-   "n_positions": 5,
+   "equity": 10168.62,
+   "cash": 6122.53,
+   "n_positions": 4,
    "positions": [
-    {
-     "symbol": "RKLB",
-     "qty": 19,
-     "prix_entree": 59.735,
-     "stop": 55.55,
-     "ouverte_le": "2026-12-18T20:24:48.969829+00:00"
-    },
     {
      "symbol": "VST",
      "qty": 8,
@@ -3526,10 +3514,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-16T20:23:35.807623+00:00",
-     "equity": 10052.31
-    },
     {
      "t": "2026-12-16T20:25:27.465491+00:00",
      "equity": 10050.08
@@ -4325,11 +4309,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T14:15:51.007375+00:00",
      "equity": 10245.58
+    },
+    {
+     "t": "2026-12-28T14:40:38.008007+00:00",
+     "equity": 10168.62
     }
    ]
   },
   "gpt": {
-   "equity": 10474.04,
+   "equity": 10471.0,
    "cash": 9321.31,
    "n_positions": 1,
    "positions": [
@@ -4342,10 +4330,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-16T20:23:35.807664+00:00",
-     "equity": 10065.56
-    },
     {
      "t": "2026-12-16T20:25:27.465529+00:00",
      "equity": 10064.27
@@ -5141,11 +5125,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T14:15:51.007494+00:00",
      "equity": 10474.04
+    },
+    {
+     "t": "2026-12-28T14:40:38.008066+00:00",
+     "equity": 10471.0
     }
    ]
   },
   "temoin": {
-   "equity": 10224.42,
+   "equity": 10184.2,
    "cash": 3945.97,
    "n_positions": 6,
    "positions": [
@@ -5193,10 +5181,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-16T20:23:35.807692+00:00",
-     "equity": 10052.31
-    },
     {
      "t": "2026-12-16T20:25:27.465546+00:00",
      "equity": 10050.08
@@ -5992,6 +5976,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T14:15:51.007549+00:00",
      "equity": 10224.42
+    },
+    {
+     "t": "2026-12-28T14:40:38.008086+00:00",
+     "equity": 10184.2
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -6000,10 +5988,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "BTC/USD": {
    "points": [
-    {
-     "t": "2026-12-26T14:30:00Z",
-     "c": 49351.3485
-    },
     {
      "t": "2026-12-26T14:45:00Z",
      "c": 49291.443
@@ -6766,33 +6750,46 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T14:15:00Z",
-     "c": 48387.035
+     "c": 48383.015
+    },
+    {
+     "t": "2026-12-28T14:30:00Z",
+     "c": 48448.14
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -3.77
-  },
-  "CTRI": {
-   "points": [],
-   "entree": 23.92,
-   "stop": null,
-   "pl_pct": 4.35
+   "pl_pct": -3.97
   },
   "GLD": {
-   "points": [],
-   "entree": 330.77,
+   "points": [
+    {
+     "t": "2026-12-28T14:30:00Z",
+     "c": 328.35
+    }
+   ],
+   "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -0.5
+   "pl_pct": -0.51
   },
   "IEF": {
-   "points": [],
-   "entree": 90.75,
+   "points": [
+    {
+     "t": "2026-12-28T14:30:00Z",
+     "c": 90.84
+    }
+   ],
+   "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": 0.06
+   "pl_pct": 0.1
   },
   "SGOV": {
-   "points": [],
+   "points": [
+    {
+     "t": "2026-12-28T14:30:00Z",
+     "c": 100.38
+    }
+   ],
    "entree": 100.3068,
    "stop": 93.27,
    "pl_pct": 0.07
@@ -6802,11 +6799,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-28T14:00:00Z",
      "c": 736.84
+    },
+    {
+     "t": "2026-12-28T14:30:00Z",
+     "c": 735.34
     }
    ],
-   "entree": 692.843333,
+   "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 6.34
+   "pl_pct": 4.52
   }
  },
  "decisions": [
@@ -9259,12 +9260,12 @@ window.TRADING_DATA = {
  ],
  "societes": {
   "BTC/USD": "Monnaie numérique décentralisée, échangée sans banque centrale ni intermédiaire",
-  "CTRI": "Services d'infrastructure pour réseaux de gaz et d'électricité",
   "GLD": "Fonds qui détient de l'or physique et suit son cours",
   "IEF": "Fonds qui suit des obligations du Trésor américain à 7-10 ans",
   "SGOV": "Fonds qui suit des bons du Trésor américain à très court terme",
   "SPY": "Fonds qui suit les 500 plus grandes entreprises américaines",
   "CORZ": "Mine du bitcoin et loue des centres de calcul",
+  "CTRI": "Services d'infrastructure pour réseaux de gaz et d'électricité",
   "KMX": "Vend des voitures d'occasion dans des magasins et propose leur financement",
   "RKLB": "Lance des petites fusées et fabrique des satellites pour clients spatiaux",
   "TSLA": "Fabrique des voitures électriques, batteries et panneaux solaires",
@@ -9291,30 +9292,6 @@ window.TRADING_DATA = {
   "LHX": "Fabrique des systèmes électroniques de communication et de défense pour l'armée"
  },
  "veille": [
-  {
-   "t": "2026-12-16T17:55:40.997478+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "ALKS (+23,98 %) et FRVO (+22,97 %) sont des positions du portefeuille avec des variations journalières bien au-delà de ±3 %. Candidats hors portefeuille avec mouvement ≥8 % et news identifiables : XENE (+23,26 %, Phase 3 positive) et ABSI (+12,55 %, Phase 2a positive)."
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": "ALKS (+1,15 %) et FRVO (+2,78 %) ont fait leur mouvement avant l'entrée du desk à 16:46, donc moins de ±3 % depuis la dernière réunion, il y a 71 minutes. XENE est à -2,4 % depuis l'ouverture, son gain est déjà passé. ABSI a une news de la veille et MB n'a pas de catalyseur clair, donc rien d'exceptionnel à réveiller le comité."
-   },
-   "note": ""
-  },
-  {
-   "t": "2026-12-16T18:10:49.657781+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "ALKS (+24,4 %) et FRVO (+22,9 %) sont des positions du portefeuille dont la variation du jour dépasse largement ±3 %, avec des news identifiables (résultats Phase 2 positifs pour ALKS, engagement de 4,8 Md$ du DOE pour FRVO). Signaux aussi sur GLD (-2,37 %) et sur les candidats du scanner NWGL (+33,2 %) et XENE (+21,2 %)."
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": "Les gains du jour de ALKS (+24 %) et FRVO (+23 %) sont déjà passés : le desk est entré après ces mouvements (ALKS +1,5 % et FRVO +2,8 % depuis l'entrée, sous le seuil de ±3 %), et leurs news de 14h étaient connues à la dernière réunion, il y a 87 min. XENE est à -4 % depuis l'ouverture, donc le gain n'est plus accessible. NWGL n'a aucun catalyseur récent (news de novembre) et le reste est du bruit, sans résultats imminents ni décrochage du marché."
-   },
-   "note": ""
-  },
   {
    "t": "2026-12-16T18:25:45.969087+00:00",
    "haiku": null,
@@ -11499,6 +11476,44 @@ window.TRADING_DATA = {
    "haiku": null,
    "sonnet": null,
    "note": "réveil crypto : BAT/USD +13.2 % en 24 h"
+  },
+  {
+   "t": "2026-12-28T14:40:51.035431+00:00",
+   "haiku": null,
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position ne bouge de façon notable depuis la réunion d'il y a 30 min. BTC est à -1,67 % sur le jour, loin du seuil crypto de ±10 %. SPY est à -0,63 % et GLD à -1,24 % sur le jour, ce qui reste ordinaire. Aucun résultat imminent ni consigne du comité. EHGO (+16 % depuis l'ouverture) n'a aucune news qui explique son mouvement, donc pas de catalyseur clair."
+   },
+   "note": "ronde horaire"
+  },
+  {
+   "t": "2026-12-28T14:41:07.958797+00:00",
+   "haiku": null,
+   "sonnet": null,
+   "note": "",
+   "placement": {
+    "achats": [
+     {
+      "symbol": "SPY",
+      "qty": 1,
+      "notional": 735.3,
+      "statut": "exécuté"
+     },
+     {
+      "symbol": "IEF",
+      "qty": 1,
+      "notional": 90.84,
+      "statut": "exécuté"
+     },
+     {
+      "symbol": "GLD",
+      "qty": 1,
+      "notional": 328.35,
+      "statut": "exécuté"
+     }
+    ],
+    "raison": "Le marché est un peu nerveux (tech en baisse) et SPY pèse déjà 21,5 %, mais SGOV, IEF et GLD sont proches de leurs plafonds. Je les remplis donc au maximum (SGOV 0,6, IEF 1,7, GLD 3,6) et le reste, 10,7, va sur SPY, ce qui reste sous son plafond de 35 %."
+   }
   }
  ],
  "autopsies": [
