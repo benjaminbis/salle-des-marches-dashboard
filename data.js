@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-28T22:25:33.333143+00:00",
+ "genere_le": "2026-12-28T22:40:34.871217+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10286.8,
+ "equity": 10285.76,
  "cash": 2090.27,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 48573.943,
-   "valeur": 292.324546,
-   "pl_usd": -10.629574,
-   "pl_pct": -3.51,
+   "prix_actuel": 48434.74,
+   "valeur": 291.486804,
+   "pl_usd": -11.467316,
+   "pl_pct": -3.79,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 329.2098,
-   "valeur": 987.6294,
-   "pl_usd": -2.230599,
-   "pl_pct": -0.22,
+   "prix_actuel": 329.1016,
+   "valeur": 987.3048,
+   "pl_usd": -2.555199,
+   "pl_pct": -0.26,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 90.75,
-   "valeur": 1452.0,
-   "pl_usd": -0.1,
-   "pl_pct": -0.01,
+   "prix_actuel": 90.73,
+   "valeur": 1451.68,
+   "pl_usd": -0.42,
+   "pl_pct": -0.03,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -134,9 +134,9 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.375,
-   "valeur": 2509.375,
-   "pl_usd": 1.705,
+   "prix_actuel": 100.38,
+   "valeur": 2509.5,
+   "pl_usd": 1.83,
    "pl_pct": 0.07,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 738.8,
-   "valeur": 2955.2,
-   "pl_usd": 141.29,
-   "pl_pct": 5.02,
+   "prix_actuel": 738.88,
+   "valeur": 2955.52,
+   "pl_usd": 141.61,
+   "pl_pct": 5.03,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2190,6 +2190,12 @@ window.TRADING_DATA = {
   {
    "t": "2026-12-28T22:25:33.321603+00:00",
    "portefeuille": 10286.8,
+   "benchmark": 10711.54,
+   "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2026-12-28T22:40:34.859746+00:00",
+   "portefeuille": 10285.76,
    "benchmark": 10711.54,
    "note": "garde crypto hors séance"
   }
@@ -6323,10 +6329,6 @@ window.TRADING_DATA = {
   "BTC/USD": {
    "points": [
     {
-     "t": "2026-12-26T22:30:00Z",
-     "c": 49144.953
-    },
-    {
      "t": "2026-12-26T22:45:00Z",
      "c": 49219.516
     },
@@ -7088,12 +7090,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-28T22:15:00Z",
-     "c": 48571.595
+     "c": 48544.483
+    },
+    {
+     "t": "2026-12-28T22:30:00Z",
+     "c": 48596.4
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -3.51
+   "pl_pct": -3.79
   },
   "GLD": {
    "points": [
@@ -7204,7 +7210,7 @@ window.TRADING_DATA = {
    ],
    "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -0.22
+   "pl_pct": -0.26
   },
   "IEF": {
    "points": [
@@ -7315,7 +7321,7 @@ window.TRADING_DATA = {
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -0.01
+   "pl_pct": -0.03
   },
   "SGOV": {
    "points": [
@@ -7537,7 +7543,7 @@ window.TRADING_DATA = {
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 5.02
+   "pl_pct": 5.03
   }
  },
  "decisions": [
