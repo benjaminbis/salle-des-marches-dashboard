@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-29T19:40:48.728557+00:00",
+ "genere_le": "2026-12-29T19:55:52.389951+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10249.93,
+ "equity": 10252.25,
  "cash": 2090.23,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 47751.216,
-   "valeur": 287.373264,
-   "pl_usd": -15.580856,
-   "pl_pct": -5.14,
+   "prix_actuel": 47729.8,
+   "valeur": 287.24438,
+   "pl_usd": -15.70974,
+   "pl_pct": -5.19,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 324.06,
-   "valeur": 972.18,
-   "pl_usd": -17.679999,
-   "pl_pct": -1.79,
+   "prix_actuel": 324.42,
+   "valeur": 973.26,
+   "pl_usd": -16.599999,
+   "pl_pct": -1.68,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 90.555,
-   "valeur": 1448.88,
-   "pl_usd": -3.22,
-   "pl_pct": -0.22,
+   "prix_actuel": 90.525,
+   "valeur": 1448.4,
+   "pl_usd": -3.7,
+   "pl_pct": -0.26,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 735.38,
-   "valeur": 2941.52,
-   "pl_usd": 127.61,
-   "pl_pct": 4.54,
+   "prix_actuel": 735.8599,
+   "valeur": 2943.4396,
+   "pl_usd": 129.5296,
+   "pl_pct": 4.6,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2388,6 +2388,12 @@ window.TRADING_DATA = {
    "portefeuille": 10249.93,
    "benchmark": 10666.86,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-29T19:55:52.378740+00:00",
+   "portefeuille": 10252.25,
+   "benchmark": 10673.32,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -3984,7 +3990,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10152.18,
+   "equity": 10151.7,
    "cash": 4048.14,
    "n_positions": 6,
    "positions": [
@@ -4032,10 +4038,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-18T14:19:35.028487+00:00",
-     "equity": 10177.77
-    },
     {
      "t": "2026-12-18T14:40:36.880036+00:00",
      "equity": 10271.82
@@ -4831,6 +4833,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-29T19:40:33.370037+00:00",
      "equity": 10152.18
+    },
+    {
+     "t": "2026-12-29T19:55:32.975877+00:00",
+     "equity": 10151.7
     }
    ]
   },
@@ -4840,10 +4846,6 @@ window.TRADING_DATA = {
    "n_positions": 0,
    "positions": [],
    "history": [
-    {
-     "t": "2026-12-18T14:19:35.028565+00:00",
-     "equity": 10192.85
-    },
     {
      "t": "2026-12-18T14:40:36.880081+00:00",
      "equity": 10297.55
@@ -5639,11 +5641,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-29T19:40:33.370087+00:00",
      "equity": 10480.31
+    },
+    {
+     "t": "2026-12-29T19:55:32.975961+00:00",
+     "equity": 10480.31
     }
    ]
   },
   "temoin": {
-   "equity": 10197.92,
+   "equity": 10202.67,
    "cash": 3945.97,
    "n_positions": 6,
    "positions": [
@@ -5691,10 +5697,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-18T14:19:35.028610+00:00",
-     "equity": 10177.77
-    },
     {
      "t": "2026-12-18T14:40:36.880104+00:00",
      "equity": 10275.25
@@ -6490,6 +6492,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-29T19:40:33.370094+00:00",
      "equity": 10197.92
+    },
+    {
+     "t": "2026-12-29T19:55:32.975977+00:00",
+     "equity": 10202.67
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -6498,10 +6504,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "BTC/USD": {
    "points": [
-    {
-     "t": "2026-12-27T19:45:00Z",
-     "c": 50168.46
-    },
     {
      "t": "2026-12-27T20:00:00Z",
      "c": 50061.155
@@ -7264,12 +7266,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T19:30:00Z",
-     "c": 47738.46
+     "c": 47714.132
+    },
+    {
+     "t": "2026-12-29T19:45:00Z",
+     "c": 47772.063
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -5.14
+   "pl_pct": -5.19
   },
   "GLD": {
    "points": [
@@ -7459,12 +7465,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T19:30:00Z",
-     "c": 324.08
+     "c": 324.22
+    },
+    {
+     "t": "2026-12-29T19:45:00Z",
+     "c": 324.43
     }
    ],
    "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -1.79
+   "pl_pct": -1.68
   },
   "IEF": {
    "points": [
@@ -7654,12 +7664,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T19:30:00Z",
-     "c": 90.55
+     "c": 90.54
+    },
+    {
+     "t": "2026-12-29T19:45:00Z",
+     "c": 90.525
     }
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -0.22
+   "pl_pct": -0.26
   },
   "SGOV": {
    "points": [
@@ -7837,6 +7851,14 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T19:15:00Z",
+     "c": 100.39
+    },
+    {
+     "t": "2026-12-29T19:30:00Z",
+     "c": 100.39
+    },
+    {
+     "t": "2026-12-29T19:45:00Z",
      "c": 100.39
     }
    ],
@@ -8044,12 +8066,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T19:30:00Z",
-     "c": 735.31
+     "c": 735.76
+    },
+    {
+     "t": "2026-12-29T19:45:00Z",
+     "c": 735.87
     }
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 4.54
+   "pl_pct": 4.6
   }
  },
  "decisions": [
@@ -10538,18 +10564,6 @@ window.TRADING_DATA = {
  },
  "veille": [
   {
-   "t": "2026-12-17T18:10:42.854782+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "Plusieurs signaux réels : TSLA (+3,61 %) et SPY (+3,01 %) en position dépassent ±3 %, des titres suivis bougent de plus de 5 % (ONTO +11,32 %, AGLT +21,54 %, ARM +11,65 %), et des candidats du scanner dépassent ±8 % avec une raison dans les news (SKIL +42 % sur résultats trimestriels, WOLF +34 %). La news d'incident du robotaxi Tesla à Miami Beach peut aussi toucher la consigne du comité sur TSLA."
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": "Les hausses de TSLA (+3,6 %) et du SPY (+3 %) sont des variations du jour, faites surtout à l'ouverture, et la réunion d'il y a 37 minutes les avait déjà sous les yeux. Aucune consigne du comité n'est remplie : l'incident de navigation du Cybercab à Miami n'est ni une enquête ni une suspension, TSLA est à 376 $ (seuil 395 $) et ALKS à 68,5 $ (seuil 72 $). CTRI, HAE et MRK restent au-dessus de leurs seuils. Aucune position ne publie de résultats. Les candidats du scanner : SKIL s'appuie sur des résultats vieux du 10/12, OCC n'a pas de catalyseur clair, MEI a déjà pris +12 % depuis l'ouverture, "
-   },
-   "note": ""
-  },
-  {
    "t": "2026-12-17T18:25:44.109742+00:00",
    "haiku": {
     "suspect": true,
@@ -12715,6 +12729,18 @@ window.TRADING_DATA = {
     "raison": "Aucune position ne bouge de ±3 % depuis la réunion d'il y a 130 minutes : GLD -1,5 % sur le jour, SPY -0,4 %, IEF et SGOV stables. BTC est à -2,5 % sur 24 h, loin du seuil crypto de 10 %. Aucun résultat imminent ni consigne du comité. SGLY (+29 %) a fait son mouvement avant l'ouverture et est à -4,7 % depuis, et MRNA (+5,9 %) reste sous le seuil de 8 %."
    },
    "note": "ronde horaire"
+  },
+  {
+   "t": "2026-12-29T19:55:51.833354+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "MRNA +6,62 % sur un titre suivi, avec une décision de justice (brevet Covid) dans les news. SGLY +26,9 % au scanner, sans news identifiable."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position du portefeuille ne franchit ±3 % depuis la dernière réunion (il y a 145 min), et BTC (-2,4 % sur 24 h) reste loin du seuil crypto de 10 %. MRNA (+6,6 %, victoire en appel sur le brevet) n'est pas détenu et le gain est déjà pris, tandis que SGLY (+27 %) est à -6,35 % depuis l'ouverture sans news, donc son mouvement n'est plus accessible. Pas de résultat imminent, pas de consigne du comité remplie, et le marché reste calme (SPY -0,38 %)."
+   },
+   "note": ""
   }
  ],
  "autopsies": [
