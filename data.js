@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-29T15:55:55.981371+00:00",
+ "genere_le": "2026-12-29T16:12:03.251539+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10263.44,
+ "equity": 10262.39,
  "cash": 2090.23,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 48277.4,
-   "valeur": 290.539911,
-   "pl_usd": -12.414209,
-   "pl_pct": -4.1,
+   "prix_actuel": 48024.6,
+   "valeur": 289.018526,
+   "pl_usd": -13.935594,
+   "pl_pct": -4.6,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 90.525,
-   "valeur": 1448.4,
-   "pl_usd": -3.7,
-   "pl_pct": -0.26,
+   "prix_actuel": 90.58,
+   "valeur": 1449.28,
+   "pl_usd": -2.82,
+   "pl_pct": -0.19,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -134,9 +134,9 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.385,
-   "valeur": 2509.625,
-   "pl_usd": 1.955,
+   "prix_actuel": 100.3895,
+   "valeur": 2509.7375,
+   "pl_usd": 2.0675,
    "pl_pct": 0.08,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 736.45,
-   "valeur": 2945.8,
-   "pl_usd": 131.89,
-   "pl_pct": 4.69,
+   "prix_actuel": 736.35,
+   "valeur": 2945.4,
+   "pl_usd": 131.49,
+   "pl_pct": 4.67,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2293,6 +2293,12 @@ window.TRADING_DATA = {
    "portefeuille": 10263.44,
    "benchmark": 10682.24,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-29T16:12:03.240325+00:00",
+   "portefeuille": 10262.39,
+   "benchmark": 10680.79,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -3886,7 +3892,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10181.24,
+   "equity": 10182.76,
    "cash": 4048.14,
    "n_positions": 6,
    "positions": [
@@ -3934,10 +3940,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-17T18:10:24.356714+00:00",
-     "equity": 10161.21
-    },
     {
      "t": "2026-12-17T18:25:27.408151+00:00",
      "equity": 10167.04
@@ -4733,6 +4735,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-29T15:55:31.720844+00:00",
      "equity": 10181.24
+    },
+    {
+     "t": "2026-12-29T16:11:44.945289+00:00",
+     "equity": 10182.76
     }
    ]
   },
@@ -4742,10 +4748,6 @@ window.TRADING_DATA = {
    "n_positions": 0,
    "positions": [],
    "history": [
-    {
-     "t": "2026-12-17T18:10:24.356749+00:00",
-     "equity": 10175.39
-    },
     {
      "t": "2026-12-17T18:25:27.408190+00:00",
      "equity": 10181.42
@@ -5541,11 +5543,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-29T15:55:31.720955+00:00",
      "equity": 10480.31
+    },
+    {
+     "t": "2026-12-29T16:11:44.945358+00:00",
+     "equity": 10480.31
     }
    ]
   },
   "temoin": {
-   "equity": 10226.43,
+   "equity": 10225.42,
    "cash": 3945.97,
    "n_positions": 6,
    "positions": [
@@ -5593,10 +5599,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-17T18:10:24.356762+00:00",
-     "equity": 10161.21
-    },
     {
      "t": "2026-12-17T18:25:27.408210+00:00",
      "equity": 10167.04
@@ -6392,6 +6394,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-29T15:55:31.720968+00:00",
      "equity": 10226.43
+    },
+    {
+     "t": "2026-12-29T16:11:44.945369+00:00",
+     "equity": 10225.42
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -6400,10 +6406,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "BTC/USD": {
    "points": [
-    {
-     "t": "2026-12-27T16:00:00Z",
-     "c": 49974.925
-    },
     {
      "t": "2026-12-27T16:15:00Z",
      "c": 49821.64
@@ -7166,12 +7168,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T15:45:00Z",
-     "c": 48219.5695
+     "c": 48231.367
+    },
+    {
+     "t": "2026-12-29T16:00:00Z",
+     "c": 47962.185
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -4.1
+   "pl_pct": -4.6
   },
   "GLD": {
    "points": [
@@ -7301,7 +7307,11 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T15:45:00Z",
-     "c": 326.2
+     "c": 326.25
+    },
+    {
+     "t": "2026-12-29T16:00:00Z",
+     "c": 326.25
     }
    ],
    "entree": 329.953333,
@@ -7436,12 +7446,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T15:45:00Z",
-     "c": 90.53
+     "c": 90.54
+    },
+    {
+     "t": "2026-12-29T16:00:00Z",
+     "c": 90.58
     }
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -0.26
+   "pl_pct": -0.19
   },
   "SGOV": {
    "points": [
@@ -7563,6 +7577,10 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T15:45:00Z",
+     "c": 100.39
+    },
+    {
+     "t": "2026-12-29T16:00:00Z",
      "c": 100.39
     }
    ],
@@ -7710,12 +7728,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T15:45:00Z",
-     "c": 736.4
+     "c": 736.365
+    },
+    {
+     "t": "2026-12-29T16:00:00Z",
+     "c": 736.355
     }
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 4.69
+   "pl_pct": 4.67
   }
  },
  "decisions": [
@@ -10215,18 +10237,6 @@ window.TRADING_DATA = {
  },
  "veille": [
   {
-   "t": "2026-12-17T15:55:34.995123+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "TSLA varie de +3,33 % sur la journée (seuil ±3 % atteint) et la news sur l'incident du robotaxi à Miami Beach touche le sujet sécurité que le comité a demandé à suivre. Des candidats du scanner (MRNA +24,5 %, WOLF +32 %, CIFR +18 %) font aussi des mouvements au-delà de ±8 % avec une raison identifiable dans les news."
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": "TSLA est à +0,7 % depuis l'ouverture. La news Miami Beach décrit un robotaxi qui s'est égaré sur une promenade, sans suspension ni enquête, donc la consigne du comité n'est pas remplie, et le cours (375,7 $) reste loin des 395 $ et du filet. Les candidats ont bougé surtout avant l'ouverture (MRNA +5 % et WOLF +2 % depuis l'ouverture) ou sans catalyseur clair (CIFR, OCC). Aucune position ne publie de résultats, et la dernière réunion date de 57 minutes."
-   },
-   "note": ""
-  },
-  {
    "t": "2026-12-17T16:10:43.159993+00:00",
    "haiku": {
     "suspect": true,
@@ -12405,6 +12415,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "Aucune position du portefeuille ne bouge de ±3 % sur le jour (SPY -0,27 %, BTC -1,38 %, GLD -0,83 %), le BTC reste loin de son seuil crypto de 10 % et aucune news majeure ne touche une position. IONQ (+12 %) a un catalyseur clair (entrée au S&P MidCap 400), mais le gain depuis l'ouverture n'est que de +3,79 % : le mouvement s'est fait pendant la nuit et n'est plus accessible. Les autres mouvements (CYPH, USAR, UTI) n'ont pas de catalyseur majeur, et les « +8 % avec news » se retournent en moyenne à J+1/J+3."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-29T16:12:02.701687+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "IONQ (candidat scanner) +11,27 % sur la journée, expliqué par son entrée dans le S&P MidCap 400 ; CYPH +19,45 % sans news associée."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position du portefeuille ne bouge de ±3 % : SPY -0,31 %, GLD -0,83 %, IEF et SGOV stables, BTC -2 % sur 24 h, très loin du seuil crypto de 10 %. IONQ (+11,27 % sur le jour) n'a que +3,04 % depuis l'ouverture, donc le gain s'est fait pendant la nuit sur l'entrée dans le S&P MidCap 400, et l'actualité de ce titre est faible. CYPH (+19 %) n'a aucune news. SGLY (+33,7 %) est à -1,3 % depuis l'ouverture. Aucun résultat imminent et aucune consigne du comité n'est remplie."
    },
    "note": ""
   }
