@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-29T19:55:52.389951+00:00",
+ "genere_le": "2026-12-29T20:10:57.520286+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10252.25,
+ "equity": 10253.75,
  "cash": 2090.23,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 47729.8,
-   "valeur": 287.24438,
-   "pl_usd": -15.70974,
-   "pl_pct": -5.19,
+   "prix_actuel": 47869.02,
+   "valeur": 288.082225,
+   "pl_usd": -14.871895,
+   "pl_pct": -4.91,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 324.42,
-   "valeur": 973.26,
-   "pl_usd": -16.599999,
-   "pl_pct": -1.68,
+   "prix_actuel": 324.27,
+   "valeur": 972.81,
+   "pl_usd": -17.049999,
+   "pl_pct": -1.72,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 90.525,
-   "valeur": 1448.4,
-   "pl_usd": -3.7,
-   "pl_pct": -0.26,
+   "prix_actuel": 90.535,
+   "valeur": 1448.56,
+   "pl_usd": -3.54,
+   "pl_pct": -0.24,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 735.8599,
-   "valeur": 2943.4396,
-   "pl_usd": 129.5296,
-   "pl_pct": 4.6,
+   "prix_actuel": 736.08,
+   "valeur": 2944.32,
+   "pl_usd": 130.41,
+   "pl_pct": 4.63,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2394,6 +2394,12 @@ window.TRADING_DATA = {
    "portefeuille": 10252.25,
    "benchmark": 10673.32,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-29T20:10:57.511787+00:00",
+   "portefeuille": 10253.75,
+   "benchmark": 10676.66,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -3990,7 +3996,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10151.7,
+   "equity": 10157.7,
    "cash": 4048.14,
    "n_positions": 6,
    "positions": [
@@ -4038,10 +4044,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-18T14:40:36.880036+00:00",
-     "equity": 10271.82
-    },
     {
      "t": "2026-12-18T14:55:40.454449+00:00",
      "equity": 10311.51
@@ -4837,6 +4839,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-29T19:55:32.975877+00:00",
      "equity": 10151.7
+    },
+    {
+     "t": "2026-12-29T20:10:37.385642+00:00",
+     "equity": 10157.7
     }
    ]
   },
@@ -4846,10 +4852,6 @@ window.TRADING_DATA = {
    "n_positions": 0,
    "positions": [],
    "history": [
-    {
-     "t": "2026-12-18T14:40:36.880081+00:00",
-     "equity": 10297.55
-    },
     {
      "t": "2026-12-18T14:55:40.454491+00:00",
      "equity": 10343.43
@@ -5645,11 +5647,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-29T19:55:32.975961+00:00",
      "equity": 10480.31
+    },
+    {
+     "t": "2026-12-29T20:10:37.385693+00:00",
+     "equity": 10480.31
     }
    ]
   },
   "temoin": {
-   "equity": 10202.67,
+   "equity": 10211.45,
    "cash": 3945.97,
    "n_positions": 6,
    "positions": [
@@ -5697,10 +5703,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-18T14:40:36.880104+00:00",
-     "equity": 10275.25
-    },
     {
      "t": "2026-12-18T14:55:40.454505+00:00",
      "equity": 10316.13
@@ -6496,6 +6498,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-29T19:55:32.975977+00:00",
      "equity": 10202.67
+    },
+    {
+     "t": "2026-12-29T20:10:37.385704+00:00",
+     "equity": 10211.45
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -6504,10 +6510,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "BTC/USD": {
    "points": [
-    {
-     "t": "2026-12-27T20:00:00Z",
-     "c": 50061.155
-    },
     {
      "t": "2026-12-27T20:15:00Z",
      "c": 50241.6735
@@ -7270,12 +7272,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T19:45:00Z",
-     "c": 47772.063
+     "c": 47796.344
+    },
+    {
+     "t": "2026-12-29T20:00:00Z",
+     "c": 47857.95
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -5.19
+   "pl_pct": -4.91
   },
   "GLD": {
    "points": [
@@ -7469,12 +7475,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T19:45:00Z",
-     "c": 324.43
+     "c": 324.34
+    },
+    {
+     "t": "2026-12-29T20:00:00Z",
+     "c": 324.255
     }
    ],
    "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -1.68
+   "pl_pct": -1.72
   },
   "IEF": {
    "points": [
@@ -7668,12 +7678,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T19:45:00Z",
-     "c": 90.525
+     "c": 90.53
+    },
+    {
+     "t": "2026-12-29T20:00:00Z",
+     "c": 90.54
     }
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -0.26
+   "pl_pct": -0.24
   },
   "SGOV": {
    "points": [
@@ -7859,6 +7873,10 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T19:45:00Z",
+     "c": 100.385
+    },
+    {
+     "t": "2026-12-29T20:00:00Z",
      "c": 100.39
     }
    ],
@@ -8070,12 +8088,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T19:45:00Z",
-     "c": 735.87
+     "c": 735.69
+    },
+    {
+     "t": "2026-12-29T20:00:00Z",
+     "c": 736
     }
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 4.6
+   "pl_pct": 4.63
   }
  },
  "decisions": [
@@ -10564,19 +10586,6 @@ window.TRADING_DATA = {
  },
  "veille": [
   {
-   "t": "2026-12-17T18:25:44.109742+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "TSLA (position) +3,82 % ce jour, avec une news d'incident de robotaxi à Miami qui touche le seuil de sécurité du comité. Candidats du scanner à fort mouvement (OCC +63 %, SKIL +45 %, MEI +43 %, WOLF +34 %) avec news identifiables."
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": "Aucune consigne du comité n'est remplie : l'incident Cybercab à Miami Beach est une erreur de navigation, sans suspension ni enquête, et TSLA (377 $) reste loin des 395 $. Les autres positions sont calmes et loin de leurs seuils. Pour les candidats du scanner, le gros du mouvement s'est fait avant l'ouverture et le catalyseur est faible (OCC, SKIL) ou déjà intégré (MEI). La réunion date de 52 minutes et CTAS/OCC ne sont pas en portefeuille."
-   },
-   "note": "",
-   "rapprochee": true
-  },
-  {
    "t": "2026-12-17T18:29:02.448853+00:00",
    "haiku": {
     "suspect": true,
@@ -12739,6 +12748,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "Aucune position du portefeuille ne franchit ±3 % depuis la dernière réunion (il y a 145 min), et BTC (-2,4 % sur 24 h) reste loin du seuil crypto de 10 %. MRNA (+6,6 %, victoire en appel sur le brevet) n'est pas détenu et le gain est déjà pris, tandis que SGLY (+27 %) est à -6,35 % depuis l'ouverture sans news, donc son mouvement n'est plus accessible. Pas de résultat imminent, pas de consigne du comité remplie, et le marché reste calme (SPY -0,38 %)."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-29T20:10:56.963736+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "Mouvements de +6,83% sur MRNA et +7,78% sur IONQ, titres suivis, au-delà du seuil de ±5%."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position ne bouge de ±3 % : GLD -1,46 %, SPY -0,36 %, BTC -2,3 % (seuil crypto à 10 %). MRNA (+6,8 %, victoire en appel sur un brevet) et IONQ (+7,8 %, mais -0,19 % depuis l'ouverture, gain déjà pris) ne sont pas portés et n'atteignent pas l'opportunité exceptionnelle. SGLY (+27 %) est à -6 % depuis l'ouverture et sans news. Pas de résultats imminents ni de consigne du comité à vérifier."
    },
    "note": ""
   }
