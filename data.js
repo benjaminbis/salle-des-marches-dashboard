@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-29T22:46:13.228432+00:00",
+ "genere_le": "2026-12-29T22:55:27.152184+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10253.6,
+ "equity": 10253.79,
  "cash": 2090.23,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 48000.7,
-   "valeur": 288.874693,
-   "pl_usd": -14.079427,
-   "pl_pct": -4.65,
+   "prix_actuel": 48060.332,
+   "valeur": 289.233566,
+   "pl_usd": -13.720554,
+   "pl_pct": -4.53,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 324.45,
-   "valeur": 973.35,
-   "pl_usd": -16.509999,
-   "pl_pct": -1.67,
+   "prix_actuel": 324.54,
+   "valeur": 973.62,
+   "pl_usd": -16.239999,
+   "pl_pct": -1.64,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 735.77,
-   "valeur": 2943.08,
-   "pl_usd": 129.17,
-   "pl_pct": 4.59,
+   "prix_actuel": 735.66,
+   "valeur": 2942.64,
+   "pl_usd": 128.73,
+   "pl_pct": 4.58,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2468,6 +2468,12 @@ window.TRADING_DATA = {
   {
    "t": "2026-12-29T22:46:13.217476+00:00",
    "portefeuille": 10253.6,
+   "benchmark": 10678.54,
+   "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2026-12-29T22:55:27.145944+00:00",
+   "portefeuille": 10253.79,
    "benchmark": 10678.54,
    "note": "garde crypto hors séance"
   }
@@ -7382,12 +7388,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T22:45:00Z",
-     "c": 48121.617
+     "c": 48050.87
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -4.65
+   "pl_pct": -4.53
   },
   "GLD": {
    "points": [
@@ -7602,7 +7608,7 @@ window.TRADING_DATA = {
    ],
    "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -1.67
+   "pl_pct": -1.64
   },
   "IEF": {
    "points": [
@@ -8259,7 +8265,7 @@ window.TRADING_DATA = {
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 4.59
+   "pl_pct": 4.58
   }
  },
  "decisions": [
