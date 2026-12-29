@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-29T14:56:02.971807+00:00",
+ "genere_le": "2026-12-29T15:10:54.826478+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10275.2,
+ "equity": 10271.57,
  "cash": 2090.23,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 48373.3,
-   "valeur": 291.11705,
-   "pl_usd": -11.83707,
-   "pl_pct": -3.91,
+   "prix_actuel": 48264.21,
+   "valeur": 290.460531,
+   "pl_usd": -12.493589,
+   "pl_pct": -4.12,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 327.97,
-   "valeur": 983.91,
-   "pl_usd": -5.949999,
-   "pl_pct": -0.6,
+   "prix_actuel": 327.48,
+   "valeur": 982.44,
+   "pl_usd": -7.419999,
+   "pl_pct": -0.75,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 90.53,
-   "valeur": 1448.48,
-   "pl_usd": -3.62,
-   "pl_pct": -0.25,
+   "prix_actuel": 90.54,
+   "valeur": 1448.64,
+   "pl_usd": -3.46,
+   "pl_pct": -0.24,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 737.99,
-   "valeur": 2951.96,
-   "pl_usd": 138.05,
-   "pl_pct": 4.91,
+   "prix_actuel": 737.53,
+   "valeur": 2950.12,
+   "pl_usd": 136.21,
+   "pl_pct": 4.84,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2269,6 +2269,12 @@ window.TRADING_DATA = {
    "portefeuille": 10275.2,
    "benchmark": 10703.49,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-29T15:10:54.815268+00:00",
+   "portefeuille": 10271.57,
+   "benchmark": 10697.69,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -3862,7 +3868,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10198.45,
+   "equity": 10212.84,
    "cash": 4048.14,
    "n_positions": 6,
    "positions": [
@@ -3910,10 +3916,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-17T17:40:39.373506+00:00",
-     "equity": 10156.39
-    },
     {
      "t": "2026-12-17T17:43:49.594695+00:00",
      "equity": 10157.4
@@ -4709,6 +4711,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-29T14:55:35.365452+00:00",
      "equity": 10198.45
+    },
+    {
+     "t": "2026-12-29T15:10:35.545668+00:00",
+     "equity": 10212.84
     }
    ]
   },
@@ -4718,10 +4724,6 @@ window.TRADING_DATA = {
    "n_positions": 0,
    "positions": [],
    "history": [
-    {
-     "t": "2026-12-17T17:40:39.373557+00:00",
-     "equity": 10171.44
-    },
     {
      "t": "2026-12-17T17:43:49.594734+00:00",
      "equity": 10170.69
@@ -5517,11 +5519,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-29T14:55:35.365503+00:00",
      "equity": 10480.31
+    },
+    {
+     "t": "2026-12-29T15:10:35.545731+00:00",
+     "equity": 10480.31
     }
    ]
   },
   "temoin": {
-   "equity": 10238.7,
+   "equity": 10256.03,
    "cash": 3945.97,
    "n_positions": 6,
    "positions": [
@@ -5569,10 +5575,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-17T17:40:39.373579+00:00",
-     "equity": 10156.39
-    },
     {
      "t": "2026-12-17T17:43:49.594755+00:00",
      "equity": 10157.4
@@ -6368,6 +6370,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-29T14:55:35.365511+00:00",
      "equity": 10238.7
+    },
+    {
+     "t": "2026-12-29T15:10:35.545740+00:00",
+     "equity": 10256.03
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -6376,10 +6382,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "BTC/USD": {
    "points": [
-    {
-     "t": "2026-12-27T15:00:00Z",
-     "c": 49819.489
-    },
     {
      "t": "2026-12-27T15:15:00Z",
      "c": 49925.747
@@ -7142,12 +7144,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T14:45:00Z",
-     "c": 48347.2075
+     "c": 48325.5125
+    },
+    {
+     "t": "2026-12-29T15:00:00Z",
+     "c": 48195.3455
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -3.91
+   "pl_pct": -4.12
   },
   "GLD": {
    "points": [
@@ -7261,12 +7267,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T14:45:00Z",
-     "c": 327.86
+     "c": 327.34
+    },
+    {
+     "t": "2026-12-29T15:00:00Z",
+     "c": 327.39
     }
    ],
    "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -0.6
+   "pl_pct": -0.75
   },
   "IEF": {
    "points": [
@@ -7381,11 +7391,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-29T14:45:00Z",
      "c": 90.53
+    },
+    {
+     "t": "2026-12-29T15:00:00Z",
+     "c": 90.51
     }
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -0.25
+   "pl_pct": -0.24
   },
   "SGOV": {
    "points": [
@@ -7491,6 +7505,10 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T14:45:00Z",
+     "c": 100.39
+    },
+    {
+     "t": "2026-12-29T15:00:00Z",
      "c": 100.39
     }
    ],
@@ -7622,12 +7640,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T14:45:00Z",
-     "c": 737.92
+     "c": 738.35
+    },
+    {
+     "t": "2026-12-29T15:00:00Z",
+     "c": 737.72
     }
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 4.91
+   "pl_pct": 4.84
   }
  },
  "decisions": [
@@ -10127,19 +10149,6 @@ window.TRADING_DATA = {
  },
  "veille": [
   {
-   "t": "2026-12-17T15:24:03.199162+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "TSLA +4,08 % sur la journée (position ≥3 %) et news d'un incident du Cybercab robotaxi à Miami Beach, qui touche le réveil du comité. Candidats hors portefeuille à plus de 8 % avec news identifiables (WOLF, ASTS, BE, BMNR, OCC)."
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": "TSLA (+4 %) a déjà été vu par la réunion d'il y a 25 min et ne bouge plus (-0,03 % depuis le dernier passage). L'incident de navigation du Cybercab n'est ni une suspension ni une enquête, donc la consigne n'est pas remplie, et 378 $ reste loin des 395 $. Aucune autre position n'approche ses seuils. Parmi les candidats, OCC n'a qu'une simple annonce de conférence téléphonique, CIFR une révision d'objectif et BNAI un brevet. Les autres sont sous +8 % depuis l'ouverture ou ont fait leur mouvement avant l'ouverture, donc rien d'exceptionnel et accessible."
-   },
-   "note": "",
-   "rapprochee": true
-  },
-  {
    "t": "2026-12-17T15:27:22.462617+00:00",
    "haiku": {
     "suspect": true,
@@ -12319,6 +12328,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "Aucune position ne bouge de ±3 % depuis la réunion d'il y a 45 min (SPY -0,09 %, BTC -1,28 % sur 24 h, très loin du seuil crypto de 10 %), et aucun résultat ni consigne n'est en jeu. IONQ (entrée dans le S&P MidCap 400, annoncée hier soir, déjà largement intégrée au gap) et USAR (simple maintien de Buy) ne sont pas des catalyseurs exceptionnels, et les leçons montrent que les paniers à +8 % se retournent ; CYPH n'est pas en portefeuille."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-29T15:10:54.415703+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "Opportunités scanner avec mouvement ≥8% et news identifiées : IONQ +14,48% (entrée S&P MidCap 400), USAR +11,01% (relèvement d'objectif), RGTI +9,56% (contrat de production). Titres suivis à ±5% ou plus : CYPH +8,45%, MP +5,49%, YOU +5,15%."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position du portefeuille ne justifie un réveil : SPY est à -0,13 % sur le jour et BTC à -1,58 % sur 24 h, loin du seuil crypto de 10 %. Aucun résultat n'est imminent. Parmi les candidats, IONQ (inclusion à l'indice annoncée la veille au soir), USAR (simple maintien d'objectif) et RGTI (installation d'un système, pas un vrai contrat) ont fait l'essentiel de leur mouvement au gap, et les bilans montrent que ces paniers sans catalyseur solide se retournent. Le comité s'est réuni il y a 60 minutes : l'opportunité n'est pas exceptionnelle."
    },
    "note": ""
   }
