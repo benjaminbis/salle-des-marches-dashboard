@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-30T20:10:48.187912+00:00",
+ "genere_le": "2026-12-30T20:22:47.112270+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10217.9,
+ "equity": 10224.44,
  "cash": 2090.23,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 48363.384,
-   "valeur": 291.057374,
-   "pl_usd": -11.896746,
-   "pl_pct": -3.93,
+   "prix_actuel": 48345.1,
+   "valeur": 290.947338,
+   "pl_usd": -12.006782,
+   "pl_pct": -3.96,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 322.07,
-   "valeur": 966.21,
-   "pl_usd": -23.649999,
-   "pl_pct": -2.39,
+   "prix_actuel": 322.75,
+   "valeur": 968.25,
+   "pl_usd": -21.609999,
+   "pl_pct": -2.18,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 90.595,
-   "valeur": 1449.52,
-   "pl_usd": -2.58,
-   "pl_pct": -0.18,
+   "prix_actuel": 90.58,
+   "valeur": 1449.28,
+   "pl_usd": -2.82,
+   "pl_pct": -0.19,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -134,9 +134,9 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.405,
-   "valeur": 2510.125,
-   "pl_usd": 2.455,
+   "prix_actuel": 100.41,
+   "valeur": 2510.25,
+   "pl_usd": 2.58,
    "pl_pct": 0.1,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 727.69,
-   "valeur": 2910.76,
-   "pl_usd": 96.85,
-   "pl_pct": 3.44,
+   "prix_actuel": 728.87,
+   "valeur": 2915.48,
+   "pl_usd": 101.57,
+   "pl_pct": 3.61,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2665,6 +2665,11 @@ window.TRADING_DATA = {
    "portefeuille": 10217.9,
    "benchmark": 10555.39,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-30T20:16:46.561565+00:00",
+   "portefeuille": 10224.44,
+   "benchmark": 10572.51
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -3064,57 +3069,66 @@ window.TRADING_DATA = {
    "n_rejetes": 2,
    "n_erreurs": 3,
    "equity": 10233.75
+  },
+  {
+   "id": "2026-12-30_2016",
+   "t": "2026-12-30T20:16:46.561565+00:00",
+   "president": "claude",
+   "n_executes": 0,
+   "n_rejetes": 2,
+   "n_erreurs": 4,
+   "equity": 10224.44
   }
  ],
  "incidents": [
   {
-   "t": "2026-12-29T20:17:40.970730+00:00",
-   "cycle": "2026-12-29_2017",
+   "t": "2026-12-30T14:10:34.500200+00:00",
+   "cycle": "2026-12-30_1410",
    "detail": "analyse GPT : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
-  },
-  {
-   "t": "2026-12-29T20:17:40.970730+00:00",
-   "cycle": "2026-12-29_2017",
-   "detail": "risk manager : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
-  },
-  {
-   "t": "2026-12-29T20:17:40.970730+00:00",
-   "cycle": "2026-12-29_2017",
-   "detail": "vérificateur : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
   },
   {
    "t": "2026-12-30T14:10:34.500200+00:00",
    "cycle": "2026-12-30_1410",
+   "detail": "risk manager : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+  },
+  {
+   "t": "2026-12-30T14:10:34.500200+00:00",
+   "cycle": "2026-12-30_1410",
+   "detail": "vérificateur : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+  },
+  {
+   "t": "2026-12-30T17:31:12.377062+00:00",
+   "cycle": "2026-12-30_1731",
+   "detail": "analyse GPT : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+  },
+  {
+   "t": "2026-12-30T17:31:12.377062+00:00",
+   "cycle": "2026-12-30_1731",
+   "detail": "risk manager : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+  },
+  {
+   "t": "2026-12-30T17:31:12.377062+00:00",
+   "cycle": "2026-12-30_1731",
+   "detail": "vérificateur : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+  },
+  {
+   "t": "2026-12-30T20:16:46.561565+00:00",
+   "cycle": "2026-12-30_2016",
    "detail": "gestion des positions : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
   },
   {
-   "t": "2026-12-30T14:10:34.500200+00:00",
-   "cycle": "2026-12-30_1410",
+   "t": "2026-12-30T20:16:46.561565+00:00",
+   "cycle": "2026-12-30_2016",
    "detail": "analyse GPT : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
   },
   {
-   "t": "2026-12-30T14:10:34.500200+00:00",
-   "cycle": "2026-12-30_1410",
+   "t": "2026-12-30T20:16:46.561565+00:00",
+   "cycle": "2026-12-30_2016",
    "detail": "risk manager : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
   },
   {
-   "t": "2026-12-30T14:10:34.500200+00:00",
-   "cycle": "2026-12-30_1410",
-   "detail": "vérificateur : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
-  },
-  {
-   "t": "2026-12-30T17:31:12.377062+00:00",
-   "cycle": "2026-12-30_1731",
-   "detail": "analyse GPT : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
-  },
-  {
-   "t": "2026-12-30T17:31:12.377062+00:00",
-   "cycle": "2026-12-30_1731",
-   "detail": "risk manager : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
-  },
-  {
-   "t": "2026-12-30T17:31:12.377062+00:00",
-   "cycle": "2026-12-30_1731",
+   "t": "2026-12-30T20:16:46.561565+00:00",
+   "cycle": "2026-12-30_2016",
    "detail": "vérificateur : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
   }
  ],
@@ -3255,7 +3269,7 @@ window.TRADING_DATA = {
     "effet_moyen_pct": 1.61,
     "incertitude_pct": 0.35
    },
-   "cas_notes": 94
+   "cas_notes": 100
   },
   {
    "id": "R2",
@@ -3571,7 +3585,7 @@ window.TRADING_DATA = {
  "carnet_crypto": {
   "depuis": "2026-12-16",
   "tout_le_marche": {
-   "cas": 79,
+   "cas": 81,
    "mesures": 58,
    "moyenne_j1_pct": -2.8,
    "moyenne_j3_pct": -3.5,
@@ -3581,7 +3595,7 @@ window.TRADING_DATA = {
    "resultat_moyen_3j_avec_stop_pct": -1.8
   },
   "hors_alpaca": {
-   "cas": 78,
+   "cas": 80,
    "mesures": 57,
    "moyenne_j1_pct": -2.7,
    "moyenne_j3_pct": -3.5,
@@ -3601,6 +3615,28 @@ window.TRADING_DATA = {
    "resultat_moyen_3j_avec_stop_pct": -4.7
   },
   "dernieres": [
+   {
+    "id": "qanplatform",
+    "symbol": "QANX",
+    "nom": "QANplatform",
+    "prix": 0.02118614,
+    "variation_24h_pct": 33.2,
+    "rang": 455,
+    "chez_alpaca": false,
+    "jour": "2026-12-30",
+    "t": "2026-12-30T20:16:46.561565+00:00"
+   },
+   {
+    "id": "enjincoin",
+    "symbol": "ENJ",
+    "nom": "Enjin Coin",
+    "prix": 0.02152449,
+    "variation_24h_pct": 47.1,
+    "rang": 403,
+    "chez_alpaca": false,
+    "jour": "2026-12-30",
+    "t": "2026-12-30T20:16:46.561565+00:00"
+   },
    {
     "id": "victoria-vr",
     "symbol": "VR",
@@ -3798,28 +3834,6 @@ window.TRADING_DATA = {
     "chez_alpaca": false,
     "jour": "2026-12-28",
     "t": "2026-12-28T14:10:34.555487+00:00"
-   },
-   {
-    "id": "creditcoin-2",
-    "symbol": "CTC",
-    "nom": "CTC",
-    "prix": 0.093254,
-    "variation_24h_pct": 45.6,
-    "rang": 303,
-    "chez_alpaca": false,
-    "jour": "2026-12-28",
-    "t": "2026-12-28T14:10:34.555487+00:00"
-   },
-   {
-    "id": "magma-finance",
-    "symbol": "MAGMA",
-    "nom": "Magma Finance",
-    "prix": 0.66862,
-    "variation_24h_pct": 48.4,
-    "rang": 184,
-    "chez_alpaca": false,
-    "jour": "2026-12-28",
-    "t": "2026-12-28T14:10:34.555487+00:00"
    }
   ]
  },
@@ -3853,7 +3867,7 @@ window.TRADING_DATA = {
     "trades_gagnes": 9,
     "pl_usd_attribue": 161.82,
     "vetos_poses": 1,
-    "cycles_presides": 27,
+    "cycles_presides": 28,
     "taux_reussite_pct": 69.2
    },
    "gpt": {
@@ -4282,7 +4296,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10061.74,
+   "equity": 10067.11,
    "cash": 4209.35,
    "n_positions": 6,
    "positions": [
@@ -4330,10 +4344,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-21T14:18:09.995939+00:00",
-     "equity": 10367.1
-    },
     {
      "t": "2026-12-21T14:40:35.847195+00:00",
      "equity": 10408.84
@@ -5129,6 +5139,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-30T20:10:34.543519+00:00",
      "equity": 10061.74
+    },
+    {
+     "t": "2026-12-30T20:22:46.804169+00:00",
+     "equity": 10067.11
     }
    ]
   },
@@ -5138,10 +5152,6 @@ window.TRADING_DATA = {
    "n_positions": 0,
    "positions": [],
    "history": [
-    {
-     "t": "2026-12-21T14:18:09.996001+00:00",
-     "equity": 10446.55
-    },
     {
      "t": "2026-12-21T14:40:35.847257+00:00",
      "equity": 10446.31
@@ -5937,11 +5947,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-30T20:10:34.543636+00:00",
      "equity": 10480.31
+    },
+    {
+     "t": "2026-12-30T20:22:46.804252+00:00",
+     "equity": 10480.31
     }
    ]
   },
   "temoin": {
-   "equity": 10149.14,
+   "equity": 10152.42,
    "cash": 3945.97,
    "n_positions": 6,
    "positions": [
@@ -5989,10 +6003,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-21T14:18:09.996034+00:00",
-     "equity": 10371.78
-    },
     {
      "t": "2026-12-21T14:40:35.847294+00:00",
      "equity": 10383.62
@@ -6788,6 +6798,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-30T20:10:34.543648+00:00",
      "equity": 10149.14
+    },
+    {
+     "t": "2026-12-30T20:22:46.804264+00:00",
+     "equity": 10152.42
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -6796,10 +6810,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "BTC/USD": {
    "points": [
-    {
-     "t": "2026-12-28T20:15:00Z",
-     "c": 48674.125
-    },
     {
      "t": "2026-12-28T20:30:00Z",
      "c": 48587.549
@@ -7562,19 +7572,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-30T20:00:00Z",
-     "c": 48352.2535
+     "c": 48363.03
+    },
+    {
+     "t": "2026-12-30T20:15:00Z",
+     "c": 48361.55
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -3.93
+   "pl_pct": -3.96
   },
   "GLD": {
    "points": [
-    {
-     "t": "2026-12-28T20:15:00Z",
-     "c": 328.87
-    },
     {
      "t": "2026-12-28T20:30:00Z",
      "c": 329.045
@@ -7781,19 +7791,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-30T20:00:00Z",
-     "c": 322.03
+     "c": 321.91
+    },
+    {
+     "t": "2026-12-30T20:15:00Z",
+     "c": 322.59
     }
    ],
    "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -2.39
+   "pl_pct": -2.18
   },
   "IEF": {
    "points": [
-    {
-     "t": "2026-12-28T20:15:00Z",
-     "c": 90.695
-    },
     {
      "t": "2026-12-28T20:30:00Z",
      "c": 90.705
@@ -8008,19 +8018,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-30T20:00:00Z",
-     "c": 90.595
+     "c": 90.585
+    },
+    {
+     "t": "2026-12-30T20:15:00Z",
+     "c": 90.575
     }
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -0.18
+   "pl_pct": -0.19
   },
   "SGOV": {
    "points": [
-    {
-     "t": "2026-12-28T20:15:00Z",
-     "c": 100.375
-    },
     {
      "t": "2026-12-28T20:30:00Z",
      "c": 100.375
@@ -8188,10 +8198,6 @@ window.TRADING_DATA = {
   },
   "SPY": {
    "points": [
-    {
-     "t": "2026-12-28T20:15:00Z",
-     "c": 738.56
-    },
     {
      "t": "2026-12-28T20:30:00Z",
      "c": 738.31
@@ -8406,97 +8412,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-30T20:00:00Z",
-     "c": 727.555
+     "c": 727.81
+    },
+    {
+     "t": "2026-12-30T20:15:00Z",
+     "c": 728.72
     }
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 3.44
+   "pl_pct": 3.61
   }
  },
  "decisions": [
-  {
-   "id": "2026-12-22_1740",
-   "timestamp": "2026-12-22T17:40:31.055937+00:00",
-   "president": "claude",
-   "declencheur": null,
-   "modeles": {
-    "claude": "claude-opus-5-5",
-    "gpt": "gpt-6.2-sol"
-   },
-   "steps": {
-    "decision_commune": {
-     "resume": "[Mode dégradé — une seule IA disponible, achats suspendus] Le marché recule modérément (SPY -0,84 %), pénalisé par les semi-conducteurs (INTC -6 % malgré une news positive). L'argent tourne vers l'énergie et le transport maritime pétrolier (NAT, DHT, TRMD, SHEL et VIST en hausse ensemble) et vers les valeurs défensives à catalyseur propre (GILD, Santé). Le portefeuille n'a qu'une seule vraie position et près de 30 % de cash. Je déploie sur trois thèses décorrélées, chacune portée par une news datée : approbation FDA, prise de participation d'un activiste, achat d'initié dans un secteur en hausse en bloc. Je les finance en vendant du SGOV, sans rien acheter dans la tech en baisse.",
-     "ordres": [
-      {
-       "action": "vendre",
-       "symbol": "SGOV",
-       "poids_pct": 6.0,
-       "raison": "Vendre 16 parts, soit environ 1 605 $, pour financer les trois achats en gardant au moins 15 % de cash. SGOV est le refuge à céder en premier.",
-       "horizon_jours": 0,
-       "confiance": 7,
-       "categorie": "autre"
-      }
-     ]
-    },
-    "analyse_claude": {
-     "propositions": [
-      {
-       "action": "garder",
-       "symbol": "CTRI",
-       "poids_pct": 0.0,
-       "confiance": 6
-      },
-      {
-       "action": "vendre",
-       "symbol": "SGOV",
-       "poids_pct": 6.0,
-       "confiance": 7
-      },
-      {
-       "action": "acheter",
-       "symbol": "GILD",
-       "poids_pct": 10.0,
-       "confiance": 5
-      },
-      {
-       "action": "acheter",
-       "symbol": "AMRZ",
-       "poids_pct": 10.0,
-       "confiance": 5
-      },
-      {
-       "action": "acheter",
-       "symbol": "NAT",
-       "poids_pct": 10.0,
-       "confiance": 5
-      }
-     ]
-    },
-    "analyse_gpt": {
-     "propositions": []
-    },
-    "risk_manager": {
-     "rejetes": [
-      {
-       "ordre": {
-        "action": "vendre",
-        "symbol": "SGOV",
-        "poids_pct": 6.0,
-        "raison": "Vendre 16 parts, soit environ 1 605 $, pour financer les trois achats en gardant au moins 15 % de cash. SGOV est le refuge à céder en premier.",
-        "horizon_jours": 0,
-        "confiance": 7,
-        "categorie": "autre"
-       },
-       "raison": "risk manager indisponible"
-      }
-     ]
-    },
-    "verification": {
-     "ok": false
-    }
-   }
-  },
   {
    "id": "2026-12-22_2024",
    "timestamp": "2026-12-22T20:24:29.587900+00:00",
@@ -10696,6 +10624,121 @@ window.TRADING_DATA = {
      "ok": false
     }
    }
+  },
+  {
+   "id": "2026-12-30_2016",
+   "timestamp": "2026-12-30T20:16:46.561565+00:00",
+   "president": "claude",
+   "declencheur": null,
+   "modeles": {
+    "claude": "claude-fable-5-2",
+    "gpt": "gpt-6.3-astra"
+   },
+   "steps": {
+    "decision_commune": {
+     "resume": "[Mode dégradé — une seule IA disponible, achats suspendus] Séance nerveuse : SPY à -1,1 %, collé à son plus bas, sans cause fournie au dossier, à la veille du dernier jour de l'année. Je n'achète que deux titres qui ont à la fois une news datée du jour et un cours qui résiste à la baisse (CME, KTOS), financés par SGOV. J'écarte les bonnes nouvelles vendues par le marché (SHAZ -8,6 % et NRG -3,8 % depuis l'ouverture), les hausses sans cause (cybersécurité S/PANW/CVLT/GEN, pétroliers FRO/ECO/CMBT/TRMD, ABT, JBS, ULCC) et ASML, dont la commande SK Hynix n'a produit ni gap ni volume.",
+     "ordres": [
+      {
+       "action": "vendre",
+       "symbol": "BTC/USD",
+       "poids_pct": 0.0,
+       "raison": "La condition de sortie fixée à l'achat (« si 50 000 $ ne tient pas ») est remplie à 48 363 $. L'échéance tombe pendant le pont du 1er janvier, sans surveillance, et l'achat de crypto n'a plus d'avantage statistique à 7 jours.",
+       "horizon_jours": 0,
+       "confiance": 6,
+       "categorie": "autre"
+      },
+      {
+       "action": "vendre",
+       "symbol": "SGOV",
+       "poids_pct": 7.0,
+       "raison": "Vente PARTIELLE : 18 parts sur 25, pour ramener la ligne à environ 7 % et financer CME et KTOS. Le cash resterait vers 17-20 %, au-dessus du minimum de 15 %.",
+       "horizon_jours": 0,
+       "confiance": 8,
+       "categorie": "autre"
+      }
+     ]
+    },
+    "analyse_claude": {
+     "propositions": [
+      {
+       "action": "vendre",
+       "symbol": "BTC/USD",
+       "poids_pct": 0.0,
+       "confiance": 6
+      },
+      {
+       "action": "vendre",
+       "symbol": "SGOV",
+       "poids_pct": 7.0,
+       "confiance": 8
+      },
+      {
+       "action": "acheter",
+       "symbol": "CME",
+       "poids_pct": 11.0,
+       "confiance": 6
+      },
+      {
+       "action": "acheter",
+       "symbol": "KTOS",
+       "poids_pct": 10.0,
+       "confiance": 6
+      },
+      {
+       "action": "garder",
+       "symbol": "SPY",
+       "poids_pct": 28.5,
+       "confiance": 6
+      },
+      {
+       "action": "garder",
+       "symbol": "IEF",
+       "poids_pct": 14.0,
+       "confiance": 6
+      },
+      {
+       "action": "garder",
+       "symbol": "GLD",
+       "poids_pct": 9.5,
+       "confiance": 5
+      }
+     ]
+    },
+    "analyse_gpt": {
+     "propositions": []
+    },
+    "risk_manager": {
+     "rejetes": [
+      {
+       "ordre": {
+        "action": "vendre",
+        "symbol": "BTC/USD",
+        "poids_pct": 0.0,
+        "raison": "La condition de sortie fixée à l'achat (« si 50 000 $ ne tient pas ») est remplie à 48 363 $. L'échéance tombe pendant le pont du 1er janvier, sans surveillance, et l'achat de crypto n'a plus d'avantage statistique à 7 jours.",
+        "horizon_jours": 0,
+        "confiance": 6,
+        "categorie": "autre"
+       },
+       "raison": "risk manager indisponible"
+      },
+      {
+       "ordre": {
+        "action": "vendre",
+        "symbol": "SGOV",
+        "poids_pct": 7.0,
+        "raison": "Vente PARTIELLE : 18 parts sur 25, pour ramener la ligne à environ 7 % et financer CME et KTOS. Le cash resterait vers 17-20 %, au-dessus du minimum de 15 %.",
+        "horizon_jours": 0,
+        "confiance": 8,
+        "categorie": "autre"
+       },
+       "raison": "risk manager indisponible"
+      }
+     ]
+    },
+    "verification": {
+     "ok": false
+    }
+   }
   }
  ],
  "societes": {
@@ -10705,9 +10748,8 @@ window.TRADING_DATA = {
   "SGOV": "Fonds qui suit des bons du Trésor américain à très court terme",
   "SPY": "Fonds qui suit les 500 plus grandes entreprises américaines",
   "CTRI": "Services d'infrastructure pour réseaux de gaz et d'électricité",
-  "GILD": "Développe des médicaments contre le VIH, l'hépatite et le cancer",
   "AMRZ": "Fabrique du ciment et des matériaux de construction en Amérique du Nord",
-  "NAT": "Loue des navires-citernes qui transportent du pétrole brut",
+  "GILD": "Développe des médicaments contre le VIH, l'hépatite et le cancer",
   "VIST": "Exploite du pétrole et du gaz naturel, notamment en Argentine",
   "BA": "Fabrique des avions de ligne, des avions militaires et des satellites",
   "NVDA": "Conçoit des puces graphiques pour l'IA et les jeux vidéo",
@@ -10735,7 +10777,9 @@ window.TRADING_DATA = {
   "UTI": "Écoles privées formant des techniciens automobiles, diesel et motos",
   "ANT": "Entreprise d'intelligence artificielle, secteur technologique",
   "FRO": "Exploite une flotte de pétroliers transportant pétrole brut et produits raffinés",
-  "MRNA": "Développe des vaccins et traitements à base d'ARN messager"
+  "MRNA": "Développe des vaccins et traitements à base d'ARN messager",
+  "CME": "Exploite des bourses de produits dérivés et de matières premières",
+  "KTOS": "Fabrique des drones militaires, cibles aériennes et systèmes de défense"
  },
  "veille": [
   {
@@ -14627,7 +14671,7 @@ window.TRADING_DATA = {
   }
  ],
  "selection": {
-  "reunions_notees": 34,
+  "reunions_notees": 35,
   "horizons": {
    "1": {
     "reunions": 29,
@@ -14650,12 +14694,13 @@ window.TRADING_DATA = {
   }
  },
  "dernier_cycle": {
-  "id": "2026-12-30_1731",
-  "timestamp": "2026-12-30T17:31:12.377062+00:00",
+  "id": "2026-12-30_2016",
+  "timestamp": "2026-12-30T20:16:46.561565+00:00",
   "president": "claude",
   "risk_level": "equilibre",
   "style": "swing",
   "erreurs": [
+   "gestion des positions : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
    "analyse GPT : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
    "risk manager : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
    "vérificateur : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
@@ -14665,16 +14710,16 @@ window.TRADING_DATA = {
     "fiches": {
      "BTC/USD": {
       "nom": "Bitcoin",
-      "prix": 48605.020000000004,
-      "ecart_cotation_pct": 0.03,
-      "variation_24h_pct": 0.94,
-      "variation_7j_pct": 4.08,
-      "depuis_le_plus_haut_24h_pct": -0.95,
+      "prix": 48367.4105,
+      "ecart_cotation_pct": 0.02,
+      "variation_24h_pct": 1.19,
+      "variation_7j_pct": 2.83,
+      "depuis_le_plus_haut_24h_pct": -1.43,
       "en_portefeuille": true,
       "pourquoi_ici": [
        "tendance"
       ],
-      "rang_tendance": 10,
+      "rang_tendance": 9,
       "titres_qui_la_citent": [
        "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
        "Bitcoin price tests $49K as markets brace for Fed minutes",
@@ -14682,85 +14727,114 @@ window.TRADING_DATA = {
        "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto"
       ],
       "avis_sonnet": {
-       "note": 2,
-       "type": "hausse",
-       "resume": "Tendance rang 10, +0,9% sur 24 h, +4,1% sur 7 j. Test des 49 000 $ avant les minutes de la Fed."
+       "note": 3,
+       "type": "hype",
+       "resume": "En tendance (rang 9), +1,19% sur 24 h et +2,83% sur 7 j ; teste 49 000 $ avant les minutes de la Fed."
       }
      },
-     "WIF/USD": {
-      "nom": "dogwifhat",
-      "prix": 0.116525,
-      "ecart_cotation_pct": 0.39,
-      "variation_24h_pct": 5.79,
-      "variation_7j_pct": 6.76,
-      "depuis_le_plus_haut_24h_pct": -5.19,
+     "UNI/USD": {
+      "nom": "Uniswap",
+      "prix": 4.7481,
+      "ecart_cotation_pct": 0.21,
+      "variation_24h_pct": 5.04,
+      "variation_7j_pct": 8.67,
+      "depuis_le_plus_haut_24h_pct": -1.74,
+      "pourquoi_ici": [
+       "hausse",
+       "tendance"
+      ],
+      "rang_tendance": 12,
+      "avis_sonnet": {
+       "note": 3,
+       "type": "hype",
+       "resume": "En tendance (rang 12), +5,04% sur 24 h et +8,67% sur 7 j, près du plus haut ; aucun titre de presse."
+      }
+     },
+     "POL/USD": {
+      "nom": "Polygon",
+      "prix": 0.0561245,
+      "ecart_cotation_pct": 0.45,
+      "variation_24h_pct": 4.36,
+      "variation_7j_pct": -0.04,
+      "depuis_le_plus_haut_24h_pct": -0.05,
       "pourquoi_ici": [
        "hausse"
       ],
+      "titres_qui_la_citent": [
+       "Polygon’s $1T stablecoin year follows shift toward payments"
+      ],
       "avis_sonnet": {
-       "note": 1,
+       "note": 2,
        "type": "hausse",
-       "resume": "+5,8% sur 24 h et +6,8% sur 7 j, aucun titre. Environ 5% déjà rendus depuis le plus haut 24 h."
+       "resume": "+4,36% sur 24 h, au plus haut ; un titre sur l'année à 1 000 Md$ de stablecoins et le virage paiements."
       }
      },
-     "HYPE/USD": {
-      "nom": "Hype",
-      "prix": 65.21549999999999,
-      "ecart_cotation_pct": 0.45,
-      "variation_24h_pct": -4.28,
-      "variation_7j_pct": -2.53,
-      "depuis_le_plus_haut_24h_pct": -1.06,
+     "ETH/USD": {
+      "nom": "Ethereum",
+      "prix": 1561.2244999999998,
+      "ecart_cotation_pct": 0.02,
+      "variation_24h_pct": 2.07,
+      "variation_7j_pct": 3.16,
+      "depuis_le_plus_haut_24h_pct": -1.47,
       "pourquoi_ici": [
        "tendance"
       ],
-      "rang_tendance": 6,
+      "rang_tendance": 14,
+      "titres_qui_la_citent": [
+       "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+       "Ethereum to pause attester slashing amid AI security concerns"
+      ],
       "avis_sonnet": {
-       "note": 1,
-       "type": "rien",
-       "resume": "Tendance rang 6 mais -4,3% sur 24 h et -2,5% sur 7 j. Aucun titre ne la cite, cause inconnue."
+       "note": 2,
+       "type": "hausse",
+       "resume": "En tendance (rang 14), +2,07% sur 24 h et +3,16% sur 7 j ; titres sur sécurité et IA, sans piratage."
       }
      },
      "XTZ/USD": {
       "nom": "Tezos",
-      "prix": 0.1847815,
-      "ecart_cotation_pct": 0.56,
-      "variation_24h_pct": 4.25,
-      "variation_7j_pct": 1.57,
-      "depuis_le_plus_haut_24h_pct": -1.62,
+      "prix": 0.183824,
+      "ecart_cotation_pct": 0.63,
+      "variation_24h_pct": 4.39,
+      "variation_7j_pct": -0.08,
+      "depuis_le_plus_haut_24h_pct": -2.13,
       "pourquoi_ici": [
        "hausse"
       ],
       "avis_sonnet": {
        "note": 1,
        "type": "hausse",
-       "resume": "+4,3% sur 24 h, +1,6% sur 7 j, proche du plus haut. Cause inconnue, mouvement propre."
-      }
-     },
-     "BONK/USD": {
-      "nom": "Bonk",
-      "prix": 1.955e-06,
-      "ecart_cotation_pct": 0.51,
-      "variation_24h_pct": 3.99,
-      "variation_7j_pct": 2.62,
-      "depuis_le_plus_haut_24h_pct": -2.74,
-      "pourquoi_ici": [
-       "hausse"
-      ],
-      "avis_sonnet": {
-       "note": 1,
-       "type": "hausse",
-       "resume": "+4% sur 24 h, +2,6% sur 7 j, proche du plus haut. Cause inconnue, sans mauvaise nouvelle."
+       "resume": "+4,39% sur 24 h, 7 j stable, mouvement propre mais cause inconnue."
       }
      }
     },
     "achetables": [
+     "UNI/USD",
      "BTC/USD",
-     "WIF/USD",
-     "HYPE/USD",
-     "XTZ/USD",
-     "BONK/USD"
+     "POL/USD",
+     "ETH/USD",
+     "XTZ/USD"
     ],
     "news": [
+     {
+      "titre": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "source": "Cointelegraph",
+      "date": "2026-12-30T19:38:27+00:00"
+     },
+     {
+      "titre": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "source": "Cointelegraph",
+      "date": "2026-12-30T19:09:45+00:00"
+     },
+     {
+      "titre": "Bittensor co-founder pledges to repay users after $39M hack",
+      "source": "Cointelegraph",
+      "date": "2026-12-30T18:25:50+00:00"
+     },
+     {
+      "titre": "New York says new stablecoin regime meets GENIUS Act standards",
+      "source": "CoinDesk",
+      "date": "2026-12-30T16:47:55+00:00"
+     },
      {
       "titre": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
       "source": "Cointelegraph",
@@ -14800,294 +14874,298 @@ window.TRADING_DATA = {
       "titre": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
       "source": "CoinDesk",
       "date": "2026-12-30T13:01:01+00:00"
-     },
-     {
-      "titre": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
-      "source": "CoinDesk",
-      "date": "2026-12-30T11:55:26+00:00"
-     },
-     {
-      "titre": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-      "source": "Cointelegraph",
-      "date": "2026-12-30T11:44:23+00:00"
-     },
-     {
-      "titre": "Three ways crypto could deepen its ties with Wall Street in 2027",
-      "source": "Cointelegraph",
-      "date": "2026-12-30T11:00:00+00:00"
-     },
-     {
-      "titre": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-      "source": "Cointelegraph",
-      "date": "2026-12-30T10:25:56+00:00"
      }
     ],
     "presélection": {
-     "WIF/USD": [
-      "hausse"
-     ],
-     "HYPE/USD": [
+     "UNI/USD": [
+      "hausse",
       "tendance"
      ],
      "XTZ/USD": [
       "hausse"
      ],
-     "BONK/USD": [
+     "POL/USD": [
       "hausse"
      ],
      "SUSHI/USD": [
       "hausse"
      ],
-     "UNI/USD": [
+     "PEPE/USD": [
       "hausse"
+     ],
+     "ETH/USD": [
+      "tendance"
      ],
      "BTC/USD": [
       "tendance"
      ],
+     "HYPE/USD": [
+      "tendance"
+     ],
      "XRP/USD": [
+      "tendance"
+     ],
+     "SOL/USD": [
       "tendance"
      ]
     },
     "tri_sonnet": {
-     "WIF/USD": {
-      "note": 1,
-      "type": "hausse",
-      "resume": "+5,8% sur 24 h et +6,8% sur 7 j, aucun titre. Environ 5% déjà rendus depuis le plus haut 24 h."
-     },
-     "HYPE/USD": {
-      "note": 1,
-      "type": "rien",
-      "resume": "Tendance rang 6 mais -4,3% sur 24 h et -2,5% sur 7 j. Aucun titre ne la cite, cause inconnue."
+     "UNI/USD": {
+      "note": 3,
+      "type": "hype",
+      "resume": "En tendance (rang 12), +5,04% sur 24 h et +8,67% sur 7 j, près du plus haut ; aucun titre de presse."
      },
      "XTZ/USD": {
       "note": 1,
       "type": "hausse",
-      "resume": "+4,3% sur 24 h, +1,6% sur 7 j, proche du plus haut. Cause inconnue, mouvement propre."
+      "resume": "+4,39% sur 24 h, 7 j stable, mouvement propre mais cause inconnue."
      },
-     "BONK/USD": {
-      "note": 1,
+     "POL/USD": {
+      "note": 2,
       "type": "hausse",
-      "resume": "+4% sur 24 h, +2,6% sur 7 j, proche du plus haut. Cause inconnue, sans mauvaise nouvelle."
+      "resume": "+4,36% sur 24 h, au plus haut ; un titre sur l'année à 1 000 Md$ de stablecoins et le virage paiements."
      },
      "SUSHI/USD": {
       "note": 1,
       "type": "hausse",
-      "resume": "+3,5% sur 24 h, +2,1% sur 7 j, proche du plus haut. Cause inconnue, sans mauvaise nouvelle."
+      "resume": "+3,69% sur 24 h, mouvement propre, cause inconnue."
      },
-     "UNI/USD": {
+     "PEPE/USD": {
       "note": 1,
       "type": "hausse",
-      "resume": "+3,3% sur 24 h et +10,9% sur 7 j, proche du plus haut. Aucun titre, cause inconnue."
+      "resume": "+3,09% sur 24 h mais -2,17% sur 7 j ; cause inconnue."
      },
-     "BTC/USD": {
+     "ETH/USD": {
       "note": 2,
       "type": "hausse",
-      "resume": "Tendance rang 10, +0,9% sur 24 h, +4,1% sur 7 j. Test des 49 000 $ avant les minutes de la Fed."
+      "resume": "En tendance (rang 14), +2,07% sur 24 h et +3,16% sur 7 j ; titres sur sécurité et IA, sans piratage."
+     },
+     "BTC/USD": {
+      "note": 3,
+      "type": "hype",
+      "resume": "En tendance (rang 9), +1,19% sur 24 h et +2,83% sur 7 j ; teste 49 000 $ avant les minutes de la Fed."
+     },
+     "HYPE/USD": {
+      "note": 1,
+      "type": "rien",
+      "resume": "En tendance (rang 6) mais +0,87% sur 24 h et -5,15% sur 7 j ; cause inconnue."
      },
      "XRP/USD": {
       "note": 1,
       "type": "rien",
-      "resume": "Tendance rang 13, léger recul (-0,6% sur 24 h, -2,1% sur 7 j). Titres sans événement précis."
+      "resume": "En tendance (rang 13), -0,46% sur 24 h et -3,48% sur 7 j ; titres sur validateurs et marché baissier, rien de précis."
+     },
+     "SOL/USD": {
+      "note": 0,
+      "type": "rien",
+      "resume": "Mauvaises nouvelles propres : bug de dépôt à 87,5 M$, prêteur Save fermé après exploit, ETF SOL de 21Shares fermé."
      }
     }
    },
    "recherche": {
-    "resume": "S&P 500 en baisse de 0.65 % aujourd'hui. Plus forte hausse des titres suivis : RPD (+8.31 %). Plus forte baisse : FUL (-1.68 %). 10 actualité(s) collectée(s).",
+    "resume": "S&P 500 en baisse de 1.10 % aujourd'hui. Plus forte hausse des titres suivis : S (+7.59 %). Plus forte baisse : SHAZ (-5.44 %). 12 actualité(s) collectée(s).",
     "snapshots": {
-     "FUL": {
-      "prix": 45.93,
-      "variation_jour_pct": -1.68,
-      "variation_depuis_ouverture_pct": -2.13,
-      "volume": 29410,
-      "plus_haut": 47.71,
-      "plus_bas": 45.83
-     },
-     "IHG": {
-      "prix": 173.64,
-      "variation_jour_pct": 0.34,
-      "variation_depuis_ouverture_pct": 0.27,
-      "volume": 2839,
-      "plus_haut": 173.86,
-      "plus_bas": 173.18
-     },
-     "TENB": {
-      "prix": 63.25,
-      "variation_jour_pct": 6.23,
-      "variation_depuis_ouverture_pct": 3.18,
-      "volume": 142778,
-      "plus_haut": 63.91,
-      "plus_bas": 60.81
-     },
-     "XOM": {
-      "prix": 161.97,
-      "variation_jour_pct": -0.53,
-      "variation_depuis_ouverture_pct": 0.05,
-      "volume": 180993,
-      "plus_haut": 162.54,
-      "plus_bas": 161.35
-     },
-     "OXY": {
-      "prix": 52.83,
-      "variation_jour_pct": -0.97,
-      "variation_depuis_ouverture_pct": -0.4,
-      "volume": 74543,
-      "plus_haut": 53.1,
-      "plus_bas": 52.74
-     },
-     "KTOS": {
-      "prix": 32,
-      "variation_jour_pct": -0.48,
-      "variation_depuis_ouverture_pct": 0.47,
-      "volume": 73512,
-      "plus_haut": 32.7,
-      "plus_bas": 31.68
-     },
      "ESLT": {
-      "prix": 855.06,
-      "variation_jour_pct": 1.71,
-      "variation_depuis_ouverture_pct": 2.17,
-      "volume": 2954,
+      "prix": 850.94,
+      "variation_jour_pct": 1.22,
+      "variation_depuis_ouverture_pct": 1.68,
+      "volume": 4418,
       "plus_haut": 858.63,
       "plus_bas": 836.86
      },
-     "ASML": {
-      "prix": 1370.63,
-      "variation_jour_pct": -0.44,
-      "variation_depuis_ouverture_pct": -0.87,
-      "volume": 13511,
-      "plus_haut": 1384.54,
-      "plus_bas": 1368.74
+     "ULCC": {
+      "prix": 8.67,
+      "variation_jour_pct": 6.91,
+      "variation_depuis_ouverture_pct": 5.28,
+      "volume": 105096,
+      "plus_haut": 8.74,
+      "plus_bas": 8.235
      },
-     "KODK": {
-      "prix": 11.14,
-      "variation_jour_pct": 2.48,
-      "variation_depuis_ouverture_pct": 1.83,
-      "volume": 87157,
-      "plus_haut": 11.62,
-      "plus_bas": 10.895
+     "GEN": {
+      "prix": 34.455,
+      "variation_jour_pct": 3.38,
+      "variation_depuis_ouverture_pct": 0.98,
+      "volume": 480427,
+      "plus_haut": 35.195,
+      "plus_bas": 34.12
      },
-     "FRO": {
-      "prix": 55.02,
-      "variation_jour_pct": 1.44,
-      "variation_depuis_ouverture_pct": 1.64,
-      "volume": 77607,
-      "plus_haut": 55.145,
-      "plus_bas": 54.075
+     "IHG": {
+      "prix": 173.41,
+      "variation_jour_pct": 0.2,
+      "variation_depuis_ouverture_pct": 0.13,
+      "volume": 4428,
+      "plus_haut": 173.86,
+      "plus_bas": 173.18
      },
-     "HXL": {
-      "prix": 82.23,
-      "variation_jour_pct": 0.92,
-      "variation_depuis_ouverture_pct": 0.74,
-      "volume": 40966,
-      "plus_haut": 84.24,
-      "plus_bas": 81.63
+     "TSLA": {
+      "prix": 384.24,
+      "variation_jour_pct": 0.04,
+      "variation_depuis_ouverture_pct": -0.96,
+      "volume": 291806,
+      "plus_haut": 390.5,
+      "plus_bas": 382.35
      },
-     "BRZE": {
-      "prix": 46.675,
-      "variation_jour_pct": -0.03,
-      "variation_depuis_ouverture_pct": -0.03,
-      "volume": 89915,
-      "plus_haut": 46.715,
-      "plus_bas": 46.67
+     "PLTR": {
+      "prix": 210.695,
+      "variation_jour_pct": 1.04,
+      "variation_depuis_ouverture_pct": 0.3,
+      "volume": 349008,
+      "plus_haut": 216.06,
+      "plus_bas": 208.27
+     },
+     "PANW": {
+      "prix": 520.18,
+      "variation_jour_pct": 2.47,
+      "variation_depuis_ouverture_pct": 0.46,
+      "volume": 143206,
+      "plus_haut": 535.645,
+      "plus_bas": 517.81
+     },
+     "XOM": {
+      "prix": 161.715,
+      "variation_jour_pct": -0.69,
+      "variation_depuis_ouverture_pct": -0.11,
+      "volume": 288415,
+      "plus_haut": 162.54,
+      "plus_bas": 161.35
+     },
+     "CMBT": {
+      "prix": 21.755,
+      "variation_jour_pct": 0.18,
+      "variation_depuis_ouverture_pct": -0.09,
+      "volume": 126642,
+      "plus_haut": 22.105,
+      "plus_bas": 21.745
+     },
+     "KTOS": {
+      "prix": 32.005,
+      "variation_jour_pct": -0.47,
+      "variation_depuis_ouverture_pct": 0.49,
+      "volume": 158835,
+      "plus_haut": 32.7,
+      "plus_bas": 31.68
      },
      "BWIN": {
-      "prix": 32.44,
-      "variation_jour_pct": 0.31,
-      "variation_depuis_ouverture_pct": 0.12,
-      "volume": 40776,
+      "prix": 32.425,
+      "variation_jour_pct": 0.26,
+      "variation_depuis_ouverture_pct": 0.08,
+      "volume": 74311,
       "plus_haut": 32.47,
       "plus_bas": 32.395
      },
-     "MRNA": {
-      "prix": 259.7,
-      "variation_jour_pct": 3.52,
-      "variation_depuis_ouverture_pct": 2.88,
-      "volume": 93830,
-      "plus_haut": 265.28,
-      "plus_bas": 251.09
+     "ASML": {
+      "prix": 1365.17,
+      "variation_jour_pct": -0.84,
+      "variation_depuis_ouverture_pct": -1.27,
+      "volume": 18802,
+      "plus_haut": 1384.54,
+      "plus_bas": 1362.22
      },
-     "ANT": {
-      "prix": 152.57,
-      "variation_jour_pct": 1.5,
-      "variation_depuis_ouverture_pct": -0.2,
-      "volume": 1320529,
-      "plus_haut": 154.82,
-      "plus_bas": 147.76
+     "S": {
+      "prix": 39.34,
+      "variation_jour_pct": 7.59,
+      "variation_depuis_ouverture_pct": 4.43,
+      "volume": 1237296,
+      "plus_haut": 41.23,
+      "plus_bas": 37.67
      },
-     "RPD": {
-      "prix": 24.64,
-      "variation_jour_pct": 8.31,
-      "variation_depuis_ouverture_pct": 4.85,
-      "volume": 79812,
-      "plus_haut": 25.19,
-      "plus_bas": 23.48
+     "FRO": {
+      "prix": 54.23,
+      "variation_jour_pct": -0.02,
+      "variation_depuis_ouverture_pct": 0.18,
+      "volume": 155644,
+      "plus_haut": 55.145,
+      "plus_bas": 53.98
      },
-     "CSCO": {
-      "prix": 138.67,
-      "variation_jour_pct": 2.76,
-      "variation_depuis_ouverture_pct": 1.52,
-      "volume": 490031,
-      "plus_haut": 140,
-      "plus_bas": 136.505
-     },
-     "NRG": {
-      "prix": 107.33,
-      "variation_jour_pct": -0.25,
-      "variation_depuis_ouverture_pct": -2.94,
-      "volume": 106549,
-      "plus_haut": 112.345,
-      "plus_bas": 107.25
-     },
-     "TRMD": {
-      "prix": 40.605,
-      "variation_jour_pct": -0.17,
-      "variation_depuis_ouverture_pct": 0.68,
-      "volume": 47636,
-      "plus_haut": 40.84,
-      "plus_bas": 40.245
+     "SHAZ": {
+      "prix": 28.84,
+      "variation_jour_pct": -5.44,
+      "variation_depuis_ouverture_pct": -8.56,
+      "volume": 81462,
+      "plus_haut": 33.02,
+      "plus_bas": 28.75
      },
      "CVLT": {
-      "prix": 200.595,
-      "variation_jour_pct": 6.43,
-      "variation_depuis_ouverture_pct": 4.3,
-      "volume": 37812,
+      "prix": 196.94,
+      "variation_jour_pct": 4.49,
+      "variation_depuis_ouverture_pct": 2.4,
+      "volume": 64803,
       "plus_haut": 200.79,
       "plus_bas": 192.33
      },
-     "APPN": {
-      "prix": 58.36,
-      "variation_jour_pct": 0.76,
-      "variation_depuis_ouverture_pct": 1.65,
-      "volume": 45076,
-      "plus_haut": 59.765,
-      "plus_bas": 57.415
-     },
      "ECO": {
-      "prix": 96.93,
-      "variation_jour_pct": 0.96,
-      "variation_depuis_ouverture_pct": 1.11,
-      "volume": 10639,
+      "prix": 95.64,
+      "variation_jour_pct": -0.38,
+      "variation_depuis_ouverture_pct": -0.24,
+      "volume": 20466,
       "plus_haut": 97.355,
-      "plus_bas": 95.87
+      "plus_bas": 94.64
      },
-     "CMBT": {
-      "prix": 22.04,
-      "variation_jour_pct": 1.5,
-      "variation_depuis_ouverture_pct": 1.22,
-      "volume": 94234,
-      "plus_haut": 22.105,
-      "plus_bas": 21.76
+     "TRMD": {
+      "prix": 40.11,
+      "variation_jour_pct": -1.39,
+      "variation_depuis_ouverture_pct": -0.55,
+      "volume": 69406,
+      "plus_haut": 40.84,
+      "plus_bas": 40.11
+     },
+     "NRG": {
+      "prix": 106.37,
+      "variation_jour_pct": -1.14,
+      "variation_depuis_ouverture_pct": -3.81,
+      "volume": 149238,
+      "plus_haut": 112.345,
+      "plus_bas": 106.265
+     },
+     "ABT": {
+      "prix": 110.91,
+      "variation_jour_pct": 3.63,
+      "variation_depuis_ouverture_pct": 0.3,
+      "volume": 662309,
+      "plus_haut": 113.25,
+      "plus_bas": 110.48
+     },
+     "TSM": {
+      "prix": 340.54,
+      "variation_jour_pct": -0.63,
+      "variation_depuis_ouverture_pct": -1.97,
+      "volume": 159377,
+      "plus_haut": 348.36,
+      "plus_bas": 339.97
      },
      "JBS": {
-      "prix": 14.29,
-      "variation_jour_pct": 4.77,
-      "variation_depuis_ouverture_pct": 2.51,
-      "volume": 478006,
+      "prix": 14.24,
+      "variation_jour_pct": 4.4,
+      "variation_depuis_ouverture_pct": 2.15,
+      "volume": 709891,
       "plus_haut": 14.635,
       "plus_bas": 13.93
+     },
+     "CME": {
+      "prix": 322.915,
+      "variation_jour_pct": -0.24,
+      "variation_depuis_ouverture_pct": -0.51,
+      "volume": 22388,
+      "plus_haut": 325.21,
+      "plus_bas": 322.16
+     },
+     "HXL": {
+      "prix": 81.96,
+      "variation_jour_pct": 0.59,
+      "variation_depuis_ouverture_pct": 0.4,
+      "volume": 79458,
+      "plus_haut": 84.24,
+      "plus_bas": 81.63
      }
     },
     "news": [
+     {
+      "symbol": "TSM",
+      "titre": "Taiwan Semiconductor Manufacturing Plans 25% Boost in 2027 Capital Outlays",
+      "source": "fiscal.ai",
+      "date": "2026-12-30T09:31:32Z",
+      "url": "https://www.marketscreener.com/news/taiwan-semiconductor-manufacturing-plans-25-boost-in-2027-capital-outlays-ce7959d8df8efe20"
+     },
      {
       "symbol": "ASML",
       "titre": "SK Hynix to Purchase DUV Lithography Equipment from ASML for 9.31 Trillion KRW",
@@ -15096,32 +15174,39 @@ window.TRADING_DATA = {
       "url": "https://www.marketscreener.com/news/sk-hynix-to-buy-asml-deep-ultraviolet-scanners-for-eur6-5-billion-ce7959d8df8ef520"
      },
      {
-      "symbol": "MRNA",
-      "titre": "Moderna Wins Appeals Court Ruling in Covid Vaccine Patent Case",
+      "symbol": "SHAZ",
+      "titre": "SharonAI Announces $330 Million Strategic Financing for Albury Technology Park",
       "source": "fiscal.ai",
-      "date": "2026-12-29T19:02:06Z",
-      "url": "https://www.marketscreener.com/news/moderna-wins-appeals-court-ruling-in-covid-vaccine-patent-case-ce7959d8da80f624"
+      "date": "2026-12-30T14:02:06Z",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261230cn27749/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park"
      },
      {
-      "symbol": "ANT",
-      "titre": "Rosenblatt Securities Raises Anthropic Price Target to $165",
+      "symbol": "SHAZ",
+      "titre": "SharonAI Signs $920 Million GPU Capacity Agreement",
       "source": "fiscal.ai",
-      "date": "2026-12-30T14:32:19Z",
-      "url": "https://www.marketscreener.com/news/rosenblatt-adjusts-price-target-on-anthropic-to-165-from-145-maintains-buy-rating-ce7959d8d189f02d"
+      "date": "2026-12-30T14:02:06Z",
+      "url": "https://www.techflowpost.com/en-US/newsletter/151751/sharon-ai-signs-920-million-gpu-contract-4-75-years-10-6-megawatts"
      },
      {
-      "symbol": "ANT",
-      "titre": "Anthropic Signs $5.2 Billion Computing Power Agreement with Cipher Digital",
+      "symbol": "CME",
+      "titre": "US District Court Rules Against CFTC in Case Involving CME Group",
       "source": "fiscal.ai",
-      "date": "2026-12-29T21:32:00Z",
-      "url": "https://www.futunn.com/hk/stock/ANT-US/news"
+      "date": "2026-12-30T19:01:44Z",
+      "url": "https://www.manilatimes.net/2026/12/31/business/foreign-business/us-judge-blocks-kalshi-coinbase-stock-perpetuals/2499212"
      },
      {
-      "symbol": "ANT",
-      "titre": "Anthropic CEO Dario Amodei Scheduled to Testify Before House Panel",
+      "symbol": "PLTR",
+      "titre": "Surf Air Mobility to Acquire Tuvoli, Expanding SurfOS Capabilities Powered by Palantir",
       "source": "fiscal.ai",
-      "date": "2026-12-29T21:32:00Z",
-      "url": "https://www.moomoo.com/stock/ANT-US?chain_id=Name1K9-3FXPhg.1lj80pg&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2F76821047%22%7D"
+      "date": "2026-12-29T22:31:58Z",
+      "url": "https://www.nasdaq.com/articles/surf-air-mobility-acquire-tuvoli-deal-valued-307-mln"
+     },
+     {
+      "symbol": "KTOS",
+      "titre": "Kratos Defense & Security Solutions Receives $84.6 Million Order",
+      "source": "fiscal.ai",
+      "date": "2026-12-30T14:31:53Z",
+      "url": "https://www.wallstreet-online.de/aktien/branche"
      },
      {
       "symbol": "NRG",
@@ -15131,471 +15216,428 @@ window.TRADING_DATA = {
       "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas"
      },
      {
+      "symbol": "TSLA",
+      "titre": "Tesla Reports Near-Sellout of Megapack Energy Storage for 2027",
+      "source": "fiscal.ai",
+      "date": "2026-12-30T20:01:31Z",
+      "url": "https://teslanewswire.com/section/energy"
+     },
+     {
+      "symbol": "PANW",
+      "titre": "StoneX Downgrades Palo Alto Networks to Hold",
+      "source": "fiscal.ai",
+      "date": "2026-12-30T12:31:41Z",
+      "url": "https://www.moomoo.com/hans/news/flash/1008855325/palo-alto-networks-inc-stonex-cuts-to-hold-from-buy"
+     },
+     {
+      "symbol": "XOM",
+      "titre": "ExxonMobil Executive Comments on Papua LNG Project Strategy",
+      "source": "fiscal.ai",
+      "date": "2026-12-30T19:01:54Z",
+      "url": "https://esgnews.com/papua-lng-exxonmobil-totalenergies-investment-decision/"
+     },
+     {
       "symbol": "XOM",
       "titre": "ExxonMobil Commences Oil Production at Liza Field in Guyana",
       "source": "fiscal.ai",
       "date": "2026-12-30T03:01:53Z",
       "url": "https://caribbeannewsglobal.com/category/news/caribbean-news/page/749/?filter_by=popular7"
-     },
-     {
-      "symbol": "OXY",
-      "titre": "Occidental Petroleum Announces New Algeria Deal",
-      "source": "fiscal.ai",
-      "date": "2026-12-30T14:31:29Z",
-      "url": "https://www.wallstreet-online.de/aktien/branche"
-     },
-     {
-      "symbol": "FUL",
-      "titre": "Activist Investor Ancora Plans to Nominate Three Directors to H.B. Fuller Board",
-      "source": "fiscal.ai",
-      "date": "2026-12-29T19:02:34Z",
-      "url": "https://www.marketscreener.com/news/h-b-fuller-activist-investor-ancora-plans-to-nominate-three-directors-to-board-ce7959d8da8ff121"
-     },
-     {
-      "symbol": "KTOS",
-      "titre": "Kratos Defense & Security Solutions Receives $84.6 Million Order",
-      "source": "fiscal.ai",
-      "date": "2026-12-30T14:31:53Z",
-      "url": "https://www.wallstreet-online.de/aktien/branche"
      }
     ],
     "placements_refuges": {
-     "SPY": {
-      "prix": 731.53,
-      "variation_jour_pct": -0.64,
-      "variation_depuis_ouverture_pct": -0.66,
-      "volume": 295667,
-      "plus_haut": 736.925,
-      "plus_bas": 731.235
-     },
      "GLD": {
-      "prix": 322.07,
-      "variation_jour_pct": -0.67,
-      "variation_depuis_ouverture_pct": -0.69,
-      "volume": 85590,
+      "prix": 322.34,
+      "variation_jour_pct": -0.59,
+      "variation_depuis_ouverture_pct": -0.6,
+      "volume": 113248,
       "plus_haut": 325.7,
-      "plus_bas": 321.85
+      "plus_bas": 321.615
      },
      "IEF": {
-      "prix": 90.57,
-      "variation_jour_pct": 0.04,
-      "variation_depuis_ouverture_pct": 0.09,
-      "volume": 108763,
-      "plus_haut": 90.635,
+      "prix": 90.585,
+      "variation_jour_pct": 0.06,
+      "variation_depuis_ouverture_pct": 0.1,
+      "volume": 192084,
+      "plus_haut": 90.66,
       "plus_bas": 90.49
      },
      "SGOV": {
       "prix": 100.405,
       "variation_jour_pct": 0.01,
       "variation_depuis_ouverture_pct": 0.0,
-      "volume": 104630,
+      "volume": 118263,
       "plus_haut": 100.405,
       "plus_bas": 100.405
+     },
+     "SPY": {
+      "prix": 728.14,
+      "variation_jour_pct": -1.1,
+      "variation_depuis_ouverture_pct": -1.12,
+      "volume": 573491,
+      "plus_haut": 736.925,
+      "plus_bas": 726.96
      }
     }
    },
    "selection": {
     "fiches": {
+     "TSM": {
+      "societe": "Taiwan Semiconductor Manufacturing Company Ltd.",
+      "famille": "Tech & Médias",
+      "pourquoi_ici": "news importante et récente",
+      "priorite_examen": 11,
+      "variation_5_seances_pct": -1.89,
+      "variation_20_seances_pct": -6.8,
+      "volume_relatif": 1.38,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": -0.17,
+      "mouvement_5_seances_en_atr": -0.24,
+      "ecart_au_plus_haut_20_seances_pct": -10.83,
+      "deja_beaucoup_monte": false,
+      "news_importante": "TSMC prévoit une hausse de 25 % de ses investissements en 2027."
+     },
+     "CVLT": {
+      "societe": "Commvault Systems, Inc. Common Stock",
+      "famille": "Tech & Médias",
+      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
+      "priorite_examen": 91,
+      "variation_5_seances_pct": 9.2,
+      "variation_20_seances_pct": 19.32,
+      "volume_relatif": 3.81,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": 1.29,
+      "mouvement_5_seances_en_atr": 1.17,
+      "ecart_au_plus_haut_20_seances_pct": 3.91,
+      "deja_beaucoup_monte": false
+     },
+     "BWIN": {
+      "societe": "The Baldwin Insurance Group, Inc. Class A Common Stock",
+      "famille": "Finance",
+      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
+      "priorite_examen": 67,
+      "variation_5_seances_pct": 0.2,
+      "variation_20_seances_pct": 0.61,
+      "volume_relatif": 4.14,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": 0.29,
+      "mouvement_5_seances_en_atr": 0.11,
+      "ecart_au_plus_haut_20_seances_pct": 0.11,
+      "deja_beaucoup_monte": false
+     },
      "ASML": {
       "societe": "ASML Holding N.V. New York Registry Shares",
       "famille": "Tech & Médias",
       "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 9,
-      "variation_5_seances_pct": 1.64,
-      "variation_20_seances_pct": 4.25,
-      "volume_relatif": 1.2,
+      "priorite_examen": 4,
+      "variation_5_seances_pct": 1.05,
+      "variation_20_seances_pct": 3.65,
+      "volume_relatif": 0.88,
       "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.06,
-      "mouvement_5_seances_en_atr": 0.18,
-      "ecart_au_plus_haut_20_seances_pct": -4.79,
+      "mouvement_du_jour_en_atr": -0.21,
+      "mouvement_5_seances_en_atr": 0.12,
+      "ecart_au_plus_haut_20_seances_pct": -5.34,
       "deja_beaucoup_monte": false,
-      "news_importante": "SK Hynix achète des équipements DUV d'ASML pour 9,31 billions de wons."
+      "news_importante": "SK Hynix achète des équipements DUV à ASML pour 9,31 billions de wons."
      },
-     "TENB": {
-      "societe": "Tenable Holdings, Inc. Common Stock",
+     "GEN": {
+      "societe": "Gen Digital Inc. Common Stock",
       "famille": "Tech & Médias",
       "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 92,
-      "variation_5_seances_pct": 15.78,
-      "variation_20_seances_pct": 29.35,
-      "volume_relatif": 4.42,
+      "priorite_examen": 82,
+      "variation_5_seances_pct": 6.26,
+      "variation_20_seances_pct": 15.08,
+      "volume_relatif": 2.73,
       "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.31,
-      "mouvement_5_seances_en_atr": 1.35,
-      "ecart_au_plus_haut_20_seances_pct": 5.39,
+      "mouvement_du_jour_en_atr": 1.35,
+      "mouvement_5_seances_en_atr": 1.03,
+      "ecart_au_plus_haut_20_seances_pct": 3.37,
       "deja_beaucoup_monte": false
      },
      "TRMD": {
       "societe": "TORM plc Class A Common Stock",
       "famille": "inconnue",
       "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 53,
-      "variation_5_seances_pct": 6.63,
-      "variation_20_seances_pct": 15.81,
-      "volume_relatif": 5.73,
+      "priorite_examen": 49,
+      "variation_5_seances_pct": 5.67,
+      "variation_20_seances_pct": 14.77,
+      "volume_relatif": 3.94,
       "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.05,
-      "mouvement_5_seances_en_atr": 0.91,
-      "ecart_au_plus_haut_20_seances_pct": -0.62,
+      "mouvement_du_jour_en_atr": -0.35,
+      "mouvement_5_seances_en_atr": 0.77,
+      "ecart_au_plus_haut_20_seances_pct": -1.52,
       "deja_beaucoup_monte": false
      },
-     "MRNA": {
-      "societe": "Moderna, Inc. Common Stock",
+     "SHAZ": {
+      "societe": "SharonAI Holdings, Inc. Class A Common Stock",
       "famille": "Tech & Médias",
       "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 45,
-      "variation_5_seances_pct": 3.57,
-      "variation_20_seances_pct": 5.91,
-      "volume_relatif": 2.56,
+      "priorite_examen": 0,
+      "variation_5_seances_pct": -0.94,
+      "variation_20_seances_pct": 33.56,
+      "volume_relatif": 4.63,
       "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.37,
-      "mouvement_5_seances_en_atr": 0.2,
-      "ecart_au_plus_haut_20_seances_pct": -8.6,
+      "mouvement_du_jour_en_atr": -0.51,
+      "mouvement_5_seances_en_atr": -0.04,
+      "ecart_au_plus_haut_20_seances_pct": -15.77,
       "deja_beaucoup_monte": false,
-      "news_importante": "Victoire en appel dans le litige de brevets sur le vaccin Covid."
+      "news_importante": "Contrat de capacité GPU de 920 M$ et financement de 330 M$"
      },
-     "CVLT": {
-      "societe": "Commvault Systems, Inc. Common Stock",
+     "S": {
+      "societe": "SentinelOne, Inc.",
       "famille": "Tech & Médias",
       "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 90,
-      "variation_5_seances_pct": 11.35,
-      "variation_20_seances_pct": 21.66,
-      "volume_relatif": 4.51,
+      "priorite_examen": 81,
+      "variation_5_seances_pct": 15.55,
+      "variation_20_seances_pct": 51.83,
+      "volume_relatif": 5.93,
       "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.9,
-      "mouvement_5_seances_en_atr": 1.45,
-      "ecart_au_plus_haut_20_seances_pct": 5.96,
+      "mouvement_du_jour_en_atr": 1.78,
+      "mouvement_5_seances_en_atr": 1.54,
+      "ecart_au_plus_haut_20_seances_pct": 7.38,
       "deja_beaucoup_monte": true
-     },
-     "APPN": {
-      "societe": "Appian Corporation Class A Common Stock",
-      "famille": "inconnue",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 56,
-      "variation_5_seances_pct": 3.06,
-      "variation_20_seances_pct": 6.79,
-      "volume_relatif": 4.93,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.34,
-      "mouvement_5_seances_en_atr": 0.34,
-      "ecart_au_plus_haut_20_seances_pct": -0.17,
-      "deja_beaucoup_monte": false
-     },
-     "ANT": {
-      "societe": "Anthropic, PBC Class A Common Stock",
-      "famille": "Tech & Médias",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 41,
-      "variation_5_seances_pct": 10.76,
-      "variation_20_seances_pct": 43.43,
-      "volume_relatif": 2.22,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.21,
-      "mouvement_5_seances_en_atr": 0.58,
-      "ecart_au_plus_haut_20_seances_pct": -5.68,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Accord de 5,2 Md$ de puissance de calcul avec Cipher Digital."
-     },
-     "RPD": {
-      "societe": "Rapid7, Inc. Common Stock",
-      "famille": "Tech & Médias",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 88,
-      "variation_5_seances_pct": 22.49,
-      "variation_20_seances_pct": 43.03,
-      "volume_relatif": 4.53,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.32,
-      "mouvement_5_seances_en_atr": 1.36,
-      "ecart_au_plus_haut_20_seances_pct": 8.11,
-      "deja_beaucoup_monte": false
      },
      "HXL": {
       "societe": "Hexcel Corporation",
       "famille": "inconnue",
       "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 54,
-      "variation_5_seances_pct": 2.31,
-      "variation_20_seances_pct": 7.71,
-      "volume_relatif": 4.21,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.29,
-      "mouvement_5_seances_en_atr": 0.4,
-      "ecart_au_plus_haut_20_seances_pct": -0.54,
-      "deja_beaucoup_monte": false
-     },
-     "NRG": {
-      "societe": "NRG Energy, Inc.",
-      "famille": "Énergie & Matériaux",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 28,
-      "variation_5_seances_pct": -0.08,
-      "variation_20_seances_pct": 12.1,
-      "volume_relatif": 2.44,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.03,
-      "mouvement_5_seances_en_atr": -0.01,
-      "ecart_au_plus_haut_20_seances_pct": -2.51,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Contrat d'achat d'électricité et centrale gaz de 1,2 GW au Texas."
-     },
-     "JBS": {
-      "societe": "JBS N.V.",
-      "famille": "Consommation",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 80,
-      "variation_5_seances_pct": 5.22,
-      "variation_20_seances_pct": 11.98,
-      "volume_relatif": 3.65,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.26,
-      "mouvement_5_seances_en_atr": 0.62,
-      "ecart_au_plus_haut_20_seances_pct": 2.66,
-      "deja_beaucoup_monte": false
-     },
-     "BWIN": {
-      "societe": "The Baldwin Insurance Group, Inc. Class A Common Stock",
-      "famille": "inconnue",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 54,
-      "variation_5_seances_pct": 0.23,
-      "variation_20_seances_pct": 0.64,
-      "volume_relatif": 4.11,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.33,
-      "mouvement_5_seances_en_atr": 0.13,
-      "ecart_au_plus_haut_20_seances_pct": 0.14,
-      "deja_beaucoup_monte": false
-     },
-     "XOM": {
-      "societe": "ExxonMobil Holdings Corporation",
-      "famille": "Énergie & Matériaux",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 12,
-      "variation_5_seances_pct": 2.12,
-      "variation_20_seances_pct": 0.33,
-      "volume_relatif": 1.2,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.25,
-      "mouvement_5_seances_en_atr": 0.46,
-      "ecart_au_plus_haut_20_seances_pct": -2.41,
-      "deja_beaucoup_monte": false,
-      "news_importante": "ExxonMobil démarre la production pétrolière du champ Liza au Guyana."
-     },
-     "ESLT": {
-      "societe": "Elbit Systems Ltd. Ordinary Shares",
-      "famille": "Industrie & Transport",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 64,
-      "variation_5_seances_pct": 0.81,
-      "variation_20_seances_pct": 22.0,
-      "volume_relatif": 6.33,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.56,
-      "mouvement_5_seances_en_atr": 0.13,
-      "ecart_au_plus_haut_20_seances_pct": -1.66,
-      "deja_beaucoup_monte": false
-     },
-     "KODK": {
-      "societe": "EASTMAN KODAK COMPANY",
-      "famille": "inconnue",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 46,
-      "variation_5_seances_pct": 1.74,
-      "variation_20_seances_pct": 35.28,
-      "volume_relatif": 3.7,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.28,
-      "mouvement_5_seances_en_atr": 0.1,
-      "ecart_au_plus_haut_20_seances_pct": -2.88,
-      "deja_beaucoup_monte": false
-     },
-     "OXY": {
-      "societe": "Occidental Petroleum Corporation",
-      "famille": "Énergie & Matériaux",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 2,
-      "variation_5_seances_pct": 0.88,
-      "variation_20_seances_pct": -4.17,
-      "volume_relatif": 0.91,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.42,
-      "mouvement_5_seances_en_atr": 0.17,
-      "ecart_au_plus_haut_20_seances_pct": -7.32,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Occidental annonce un nouvel accord en Algérie."
-     },
-     "CMBT": {
-      "societe": "CMB.TECH NV",
-      "famille": "Énergie & Matériaux",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 63,
-      "variation_5_seances_pct": 7.77,
-      "variation_20_seances_pct": 21.05,
-      "volume_relatif": 3.49,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.42,
-      "mouvement_5_seances_en_atr": 1.04,
-      "ecart_au_plus_haut_20_seances_pct": 0.83,
-      "deja_beaucoup_monte": false
-     },
-     "ECO": {
-      "societe": "Okeanis Eco Tankers Corp.",
-      "famille": "Énergie & Matériaux",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 56,
-      "variation_5_seances_pct": 10.76,
-      "variation_20_seances_pct": 16.37,
-      "volume_relatif": 3.13,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.31,
-      "mouvement_5_seances_en_atr": 1.1,
-      "ecart_au_plus_haut_20_seances_pct": 0.79,
-      "deja_beaucoup_monte": false
-     },
-     "FUL": {
-      "societe": "H.B. Fuller Company",
-      "famille": "Énergie & Matériaux",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 0,
-      "variation_5_seances_pct": 0.54,
-      "variation_20_seances_pct": -8.44,
-      "volume_relatif": 3.16,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.51,
-      "mouvement_5_seances_en_atr": 0.07,
-      "ecart_au_plus_haut_20_seances_pct": -11.3,
-      "deja_beaucoup_monte": false,
-      "news_importante": "L'activiste Ancora veut nommer trois administrateurs au conseil de H.B. Fuller."
-     },
-     "CSCO": {
-      "societe": "Cisco Systems, Inc. Common Stock (DE)",
-      "famille": "inconnue",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 56,
-      "variation_5_seances_pct": 6.25,
-      "variation_20_seances_pct": 41.43,
-      "volume_relatif": 1.9,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.88,
-      "mouvement_5_seances_en_atr": 0.83,
-      "ecart_au_plus_haut_20_seances_pct": 2.59,
-      "deja_beaucoup_monte": false
-     },
-     "FRO": {
-      "societe": "Frontline Plc",
-      "famille": "inconnue",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
       "priorite_examen": 52,
-      "variation_5_seances_pct": 9.3,
-      "variation_20_seances_pct": 13.9,
-      "volume_relatif": 2.72,
+      "variation_5_seances_pct": 1.94,
+      "variation_20_seances_pct": 7.32,
+      "volume_relatif": 3.29,
       "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.41,
-      "mouvement_5_seances_en_atr": 0.93,
-      "ecart_au_plus_haut_20_seances_pct": 1.24,
+      "mouvement_du_jour_en_atr": 0.14,
+      "mouvement_5_seances_en_atr": 0.34,
+      "ecart_au_plus_haut_20_seances_pct": -0.89,
+      "deja_beaucoup_monte": false
+     },
+     "CME": {
+      "societe": "CME Group Inc. Class A Common Stock",
+      "famille": "Finance",
+      "pourquoi_ici": "news importante et récente",
+      "priorite_examen": 26,
+      "variation_5_seances_pct": 1.74,
+      "variation_20_seances_pct": 1.77,
+      "volume_relatif": 0.67,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": -0.2,
+      "mouvement_5_seances_en_atr": 0.56,
+      "ecart_au_plus_haut_20_seances_pct": -0.54,
+      "deja_beaucoup_monte": false,
+      "news_importante": "Un tribunal fédéral tranche contre la CFTC dans une affaire impliquant CME Group."
+     },
+     "ABT": {
+      "societe": "Abbott Laboratories",
+      "famille": "Santé",
+      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
+      "priorite_examen": 78,
+      "variation_5_seances_pct": 4.72,
+      "variation_20_seances_pct": 4.47,
+      "volume_relatif": 3.07,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": 1.93,
+      "mouvement_5_seances_en_atr": 1.08,
+      "ecart_au_plus_haut_20_seances_pct": 1.93,
+      "deja_beaucoup_monte": true
+     },
+     "PLTR": {
+      "societe": "Palantir Technologies Inc. Class A Common Stock",
+      "famille": "inconnue",
+      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
+      "priorite_examen": 41,
+      "variation_5_seances_pct": 2.0,
+      "variation_20_seances_pct": 24.63,
+      "volume_relatif": 2.66,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": 0.19,
+      "mouvement_5_seances_en_atr": 0.26,
+      "ecart_au_plus_haut_20_seances_pct": -0.52,
       "deja_beaucoup_monte": false
      },
      "KTOS": {
       "societe": "Kratos Defense & Security Solutions, Inc. Common Stock",
       "famille": "Industrie & Transport",
       "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 0,
-      "variation_5_seances_pct": -7.3,
-      "variation_20_seances_pct": 4.02,
-      "volume_relatif": 2.3,
+      "priorite_examen": 18,
+      "variation_5_seances_pct": -7.52,
+      "variation_20_seances_pct": 3.78,
+      "volume_relatif": 1.95,
       "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.14,
-      "mouvement_5_seances_en_atr": -0.75,
-      "ecart_au_plus_haut_20_seances_pct": -9.62,
+      "mouvement_du_jour_en_atr": -0.19,
+      "mouvement_5_seances_en_atr": -0.77,
+      "ecart_au_plus_haut_20_seances_pct": -9.83,
       "deja_beaucoup_monte": false,
-      "news_importante": "Commande de 84,6 millions de dollars reçue par Kratos."
+      "news_importante": "Commande de 84,6 M$, significative pour une société de cette taille."
+     },
+     "JBS": {
+      "societe": "JBS N.V.",
+      "famille": "Consommation",
+      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
+      "priorite_examen": 76,
+      "variation_5_seances_pct": 5.04,
+      "variation_20_seances_pct": 11.79,
+      "volume_relatif": 2.98,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": 1.22,
+      "mouvement_5_seances_en_atr": 0.6,
+      "ecart_au_plus_haut_20_seances_pct": 2.48,
+      "deja_beaucoup_monte": false
+     },
+     "ECO": {
+      "societe": "Okeanis Eco Tankers Corp.",
+      "famille": "inconnue",
+      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
+      "priorite_examen": 44,
+      "variation_5_seances_pct": 8.95,
+      "variation_20_seances_pct": 14.48,
+      "volume_relatif": 2.6,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": -0.1,
+      "mouvement_5_seances_en_atr": 0.92,
+      "ecart_au_plus_haut_20_seances_pct": -0.85,
+      "deja_beaucoup_monte": false
+     },
+     "NRG": {
+      "societe": "NRG Energy, Inc.",
+      "famille": "Énergie & Matériaux",
+      "pourquoi_ici": "news importante et récente",
+      "priorite_examen": 17,
+      "variation_5_seances_pct": -1.22,
+      "variation_20_seances_pct": 10.83,
+      "volume_relatif": 1.9,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": -0.3,
+      "mouvement_5_seances_en_atr": -0.16,
+      "ecart_au_plus_haut_20_seances_pct": -3.62,
+      "deja_beaucoup_monte": false,
+      "news_importante": "Contrat d'achat d'électricité et centrale à gaz de 1,2 GW au Texas."
+     },
+     "ESLT": {
+      "societe": "Elbit Systems Ltd. Ordinary Shares",
+      "famille": "Industrie & Transport",
+      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
+      "priorite_examen": 62,
+      "variation_5_seances_pct": 0.23,
+      "variation_20_seances_pct": 21.3,
+      "volume_relatif": 4.32,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": 0.35,
+      "mouvement_5_seances_en_atr": 0.04,
+      "ecart_au_plus_haut_20_seances_pct": -2.22,
+      "deja_beaucoup_monte": false
+     },
+     "CMBT": {
+      "societe": "CMB.TECH NV",
+      "famille": "Énergie & Matériaux",
+      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
+      "priorite_examen": 53,
+      "variation_5_seances_pct": 6.93,
+      "variation_20_seances_pct": 20.12,
+      "volume_relatif": 2.56,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": 0.17,
+      "mouvement_5_seances_en_atr": 0.93,
+      "ecart_au_plus_haut_20_seances_pct": 0.05,
+      "deja_beaucoup_monte": false
+     },
+     "TSLA": {
+      "societe": "Tesla, Inc. Common Stock",
+      "famille": "Industrie & Transport",
+      "pourquoi_ici": "news importante et récente",
+      "priorite_examen": 15,
+      "variation_5_seances_pct": -1.91,
+      "variation_20_seances_pct": -7.02,
+      "volume_relatif": 1.39,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": 0.03,
+      "mouvement_5_seances_en_atr": -0.24,
+      "ecart_au_plus_haut_20_seances_pct": -10.64,
+      "deja_beaucoup_monte": false,
+      "news_importante": "Megapack quasiment épuisé pour 2027, forte demande de stockage d'énergie."
      },
      "IHG": {
       "societe": "InterContinental Hotels Group Plc",
-      "famille": "inconnue",
+      "famille": "Consommation",
       "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 54,
-      "variation_5_seances_pct": 0.73,
-      "variation_20_seances_pct": -1.37,
-      "volume_relatif": 4.47,
+      "priorite_examen": 55,
+      "variation_5_seances_pct": 0.5,
+      "variation_20_seances_pct": -1.6,
+      "volume_relatif": 3.02,
       "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.18,
-      "mouvement_5_seances_en_atr": 0.23,
-      "ecart_au_plus_haut_20_seances_pct": -5.95,
+      "mouvement_du_jour_en_atr": 0.02,
+      "mouvement_5_seances_en_atr": 0.16,
+      "ecart_au_plus_haut_20_seances_pct": -6.17,
       "deja_beaucoup_monte": false
      },
-     "BRZE": {
-      "societe": "Braze, Inc. Class A Common Stock",
+     "PANW": {
+      "societe": "Palo Alto Networks, Inc. Common Stock",
       "famille": "inconnue",
       "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 35,
-      "variation_5_seances_pct": -0.16,
-      "variation_20_seances_pct": 0.27,
-      "volume_relatif": 2.49,
+      "priorite_examen": 50,
+      "variation_5_seances_pct": 5.63,
+      "variation_20_seances_pct": 28.88,
+      "volume_relatif": 2.45,
       "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.06,
-      "mouvement_5_seances_en_atr": -0.09,
-      "ecart_au_plus_haut_20_seances_pct": -0.22,
+      "mouvement_du_jour_en_atr": 0.65,
+      "mouvement_5_seances_en_atr": 0.62,
+      "ecart_au_plus_haut_20_seances_pct": 1.35,
+      "deja_beaucoup_monte": false
+     },
+     "XOM": {
+      "societe": "ExxonMobil Holdings Corporation",
+      "famille": "Énergie & Matériaux",
+      "pourquoi_ici": "news importante et récente",
+      "priorite_examen": 14,
+      "variation_5_seances_pct": 1.97,
+      "variation_20_seances_pct": 0.19,
+      "volume_relatif": 1.04,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": -0.32,
+      "mouvement_5_seances_en_atr": 0.43,
+      "ecart_au_plus_haut_20_seances_pct": -2.55,
+      "deja_beaucoup_monte": false,
+      "news_importante": "Démarrage de la production pétrolière au champ de Liza en Guyana."
+     },
+     "ULCC": {
+      "societe": "Frontier Group Holdings, Inc. Common Stock",
+      "famille": "Industrie & Transport",
+      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
+      "priorite_examen": 52,
+      "variation_5_seances_pct": 6.94,
+      "variation_20_seances_pct": 8.55,
+      "volume_relatif": 1.74,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": 1.0,
+      "mouvement_5_seances_en_atr": 0.48,
+      "ecart_au_plus_haut_20_seances_pct": -10.06,
+      "deja_beaucoup_monte": false
+     },
+     "FRO": {
+      "societe": "Frontline Plc",
+      "famille": "inconnue",
+      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
+      "priorite_examen": 41,
+      "variation_5_seances_pct": 7.71,
+      "variation_20_seances_pct": 12.25,
+      "volume_relatif": 2.34,
+      "volume_mesure_sur": "la séance en cours",
+      "mouvement_du_jour_en_atr": 0.05,
+      "mouvement_5_seances_en_atr": 0.77,
+      "ecart_au_plus_haut_20_seances_pct": -0.23,
       "deja_beaucoup_monte": false
      }
     },
-    "actions_examinees": 1889,
-    "finalistes": 204,
+    "actions_examinees": 1896,
+    "finalistes": 205,
     "retenues": 24
    },
-   "gestion_positions": {
-    "par": "claude",
-    "revue": [
-     {
-      "symbol": "BTC/USD",
-      "avis": "vendre",
-      "raison": "L'achat du 25/12 avait une condition de sortie explicite : vendre si 50 000 $ ne tient pas. BTC cote 48 600 $, à -3,45 %, et les minutes de la Fed ainsi que le pont du Nouvel An imposeraient de porter la position deux jours sans surveillance. La thèse est invalidée par son propre critère : on solde."
-     },
-     {
-      "symbol": "SGOV",
-      "avis": "vendre",
-      "raison": "Le desk n'a aucune vraie position et seulement environ 555 $ de cash disponible au-dessus du plancher de 15 %. Le mandat vise 3 à 6 positions et des idées sont à l'étude (ANT, armateurs, TENB) : SGOV est le premier refuge à vendre pour les financer. C'est du quasi-cash, donc la vente ne coûte rien m"
-     },
-     {
-      "symbol": "SPY",
-      "avis": "garder",
-      "raison": "Refuge actions à +3,98 %, sans thèse à invalider. Le repli du jour (-0,65 %) est ordinaire. On garde par défaut : il ne sera vendu qu'après SGOV si une autre idée l'exige."
-     },
-     {
-      "symbol": "IEF",
-      "avis": "garder",
-      "raison": "Refuge obligataire quasi à l'équilibre (-0,18 %), stable aujourd'hui. Il diversifie la poche refuge face à un marché actions un peu nerveux."
-     },
-     {
-      "symbol": "GLD",
-      "avis": "garder",
-      "raison": "Refuge or à -2,38 %, sans limite de durée ni thèse à invalider. On le garde comme diversification, plafond de 10 % respecté."
-     }
-    ],
-    "ventes": [
-     {
-      "symbol": "BTC/USD",
-      "avis": "vendre",
-      "raison": "L'achat du 25/12 avait une condition de sortie explicite : vendre si 50 000 $ ne tient pas. BTC cote 48 600 $, à -3,45 %, et les minutes de la Fed ainsi que le pont du Nouvel An imposeraient de porter la position deux jours sans surveillance. La thèse est invalidée par son propre critère : on solde."
-     },
-     {
-      "symbol": "SGOV",
-      "avis": "vendre",
-      "raison": "Le desk n'a aucune vraie position et seulement environ 555 $ de cash disponible au-dessus du plancher de 15 %. Le mandat vise 3 à 6 positions et des idées sont à l'étude (ANT, armateurs, TENB) : SGOV est le premier refuge à vendre pour les financer. C'est du quasi-cash, donc la vente ne coûte rien m"
-     }
-    ],
-    "prolongations_demandees": []
-   },
    "analyse_claude": {
-    "these": "Séance de fin d'année nerveuse : le SPY recule de 0,65 % avant les minutes de la Fed et le pont du Nouvel An. Deux rotations sectorielles se dégagent. La première touche la cybersécurité et le logiciel (TENB, RPD, CVLT) : forte hausse sans aucune news, donc statistiquement fragile. La seconde touche les pétroliers (FRO, ECO, CMBT, TRMD) : tendance de plusieurs jours avec du volume contre un marché baissier. Plusieurs bonnes nouvelles s'accompagnent d'un cours en baisse (ASML, NRG, FUL, KTOS), ce qui est un signal d'évitement. Je retiens les catalyseurs que le prix confirme (ANT, MRNA) et la tendance des pétroliers, financés par SGOV et par la sortie de BTC.",
+    "these": "Séance nerveuse : SPY à -1,1 %, collé à son plus bas, sans cause fournie au dossier, à la veille du dernier jour de l'année. Je n'achète que deux titres qui ont à la fois une news datée du jour et un cours qui résiste à la baisse (CME, KTOS), financés par SGOV. J'écarte les bonnes nouvelles vendues par le marché (SHAZ -8,6 % et NRG -3,8 % depuis l'ouverture), les hausses sans cause (cybersécurité S/PANW/CVLT/GEN, pétroliers FRO/ECO/CMBT/TRMD, ABT, JBS, ULCC) et ASML, dont la commande SK Hynix n'a produit ni gap ni volume.",
     "propositions": [
      {
       "action": "vendre",
       "symbol": "BTC/USD",
       "poids_pct": 0.0,
-      "raison": "La condition de sortie fixée le 25/12 (« vendre si 50 000 $ ne tient pas ») est remplie à 48 600 $, soit -3,45 %. Garder exposerait la position deux jours sans surveillance, entre les minutes de la Fed et le pont férié.",
+      "raison": "La condition de sortie fixée à l'achat (« si 50 000 $ ne tient pas ») est remplie à 48 363 $. L'échéance tombe pendant le pont du 1er janvier, sans surveillance, et l'achat de crypto n'a plus d'avantage statistique à 7 jours.",
       "horizon_jours": 0,
       "confiance": 6,
       "categorie": "autre"
@@ -15603,198 +15645,189 @@ window.TRADING_DATA = {
      {
       "action": "vendre",
       "symbol": "SGOV",
-      "poids_pct": 0.0,
-      "raison": "C'est le premier refuge à vendre pour financer trois vraies positions. Le desk n'en détient aucune, contre 3 à 6 visées par le mandat. Vente quasi neutre en coût.",
+      "poids_pct": 7.0,
+      "raison": "Vente PARTIELLE : 18 parts sur 25, pour ramener la ligne à environ 7 % et financer CME et KTOS. Le cash resterait vers 17-20 %, au-dessus du minimum de 15 %.",
       "horizon_jours": 0,
-      "confiance": 7,
+      "confiance": 8,
       "categorie": "autre"
      },
      {
       "action": "acheter",
-      "symbol": "ANT",
+      "symbol": "CME",
       "poids_pct": 11.0,
-      "raison": "Deux catalyseurs datés : un accord de calcul de 5,2 Md$ avec Cipher Digital et l'objectif de Rosenblatt relevé à 165 $, au-dessus du cours. Le titre monte de 1,5 % dans un marché baissier, sur un volume 2,2 fois la normale, et reste 5,7 % sous son plus haut de 20 séances, donc sans extension excessive. La mémoire du desk montre que les hausses d'ANT appuyées sur des news ont tenu plusieurs séances.",
+      "raison": "Un juge fédéral gèle le même jour les approbations de contrats perpétuels sur actions chez Coinbase et Kalshi, ce qui protège la position de CME. Le titre ne cède que 0,24 % dans un marché à -1,1 %, à 0,5 % de son plus haut de 20 séances ; sa faible volatilité rend le stop de 7 % peu probable, mais le volume (0,67x) montre que le marché ne réagit pas encore.",
       "horizon_jours": 5,
       "confiance": 6,
       "categorie": "momentum_news"
      },
      {
       "action": "acheter",
-      "symbol": "FRO",
+      "symbol": "KTOS",
       "poids_pct": 10.0,
-      "raison": "Le transport pétrolier monte en bloc pour la deuxième séance contre un SPY en baisse (+9,3 % sur 5 séances, volume 2,7 fois la normale, au plus haut de 20 séances). Je prends le plus liquide du panier. J'achète sans connaître la cause exacte, mais la tendance est multi-séances et non isolée.",
-      "horizon_jours": 5,
-      "confiance": 5,
-      "categorie": "suiveur_sectoriel"
-     },
-     {
-      "action": "acheter",
-      "symbol": "MRNA",
-      "poids_pct": 10.0,
-      "raison": "La victoire en appel sur les brevets Covid est confirmée par le prix : +2,1 % hier puis +3,5 % aujourd'hui, sur un volume 2,6 fois la normale. Il reste 8,6 % jusqu'au plus haut de 20 séances. La position est courte : sortie visée à J+1/J+3 selon la statistique « +3 à 8 % avec news ».",
+      "raison": "Commande de 84,6 M$ annoncée à l'ouverture, après un repli de 7,5 % en 5 séances ; le titre fait +0,5 % depuis l'ouverture quand le SPY perd 1,1 %, sur volume 1,95x. Sortie si le plus bas du jour (31,68 $) casse, et prise de profit dès +5 %, car l'avantage sur news dure une à deux séances.",
       "horizon_jours": 3,
-      "confiance": 5,
-      "categorie": "momentum_news"
+      "confiance": 6,
+      "categorie": "achat_de_repli"
      },
      {
       "action": "garder",
       "symbol": "SPY",
-      "poids_pct": 28.6,
-      "raison": "Refuge actions à +4 %. Le repli du jour est ordinaire et le marché reste porteur sur 20 séances.",
-      "horizon_jours": 0,
+      "poids_pct": 28.5,
+      "raison": "Une séance à -1,1 % ne casse pas la tendance et la ligne garde +3,5 % avec un stop à 683,83 $. Je ne renforce pas dans un marché nerveux.",
+      "horizon_jours": 7,
       "confiance": 6,
       "categorie": "autre"
      },
      {
       "action": "garder",
       "symbol": "IEF",
-      "poids_pct": 14.2,
-      "raison": "Diversification obligataire stable, utile face à la nervosité avant les minutes de la Fed.",
-      "horizon_jours": 0,
-      "confiance": 5,
+      "poids_pct": 14.0,
+      "raison": "Stable (+0,06 %) pendant que les actions baissent : la ligne joue son rôle d'amortisseur.",
+      "horizon_jours": 7,
+      "confiance": 6,
       "categorie": "autre"
      },
      {
       "action": "garder",
       "symbol": "GLD",
-      "poids_pct": 9.4,
-      "raison": "Refuge or sous son plafond de 10 % et loin de son filet. Il diversifie la poche refuge.",
-      "horizon_jours": 0,
+      "poids_pct": 9.5,
+      "raison": "En recul de 2,3 % mais loin du stop à 308,72 $ ; elle reste une diversification utile, sans renfort.",
+      "horizon_jours": 7,
       "confiance": 5,
       "categorie": "autre"
      }
     ],
     "previsions": {
-     "ASML": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 55,
-      "plus5_avant_stop": 40
-     },
-     "TENB": {
-      "hausse_demain": 47,
-      "hausse_7_seances": 45,
-      "plus5_avant_stop": 45
-     },
-     "TRMD": {
-      "hausse_demain": 52,
-      "hausse_7_seances": 54,
-      "plus5_avant_stop": 50
-     },
-     "MRNA": {
+     "TSM": {
       "hausse_demain": 53,
-      "hausse_7_seances": 52,
-      "plus5_avant_stop": 52
+      "hausse_7_seances": 56,
+      "plus5_avant_stop": 48
      },
      "CVLT": {
-      "hausse_demain": 45,
-      "hausse_7_seances": 44,
+      "hausse_demain": 49,
+      "hausse_7_seances": 52,
+      "plus5_avant_stop": 48
+     },
+     "BWIN": {
+      "hausse_demain": 52,
+      "hausse_7_seances": 55,
+      "plus5_avant_stop": 6
+     },
+     "ASML": {
+      "hausse_demain": 54,
+      "hausse_7_seances": 58,
+      "plus5_avant_stop": 50
+     },
+     "GEN": {
+      "hausse_demain": 49,
+      "hausse_7_seances": 53,
       "plus5_avant_stop": 40
      },
-     "APPN": {
+     "TRMD": {
       "hausse_demain": 50,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 45
+      "hausse_7_seances": 53,
+      "plus5_avant_stop": 46
      },
-     "ANT": {
-      "hausse_demain": 55,
-      "hausse_7_seances": 57,
-      "plus5_avant_stop": 58
+     "SHAZ": {
+      "hausse_demain": 44,
+      "hausse_7_seances": 45,
+      "plus5_avant_stop": 48
      },
-     "RPD": {
-      "hausse_demain": 45,
-      "hausse_7_seances": 44,
-      "plus5_avant_stop": 47
+     "S": {
+      "hausse_demain": 46,
+      "hausse_7_seances": 47,
+      "plus5_avant_stop": 52
      },
      "HXL": {
-      "hausse_demain": 51,
-      "hausse_7_seances": 52,
-      "plus5_avant_stop": 38
+      "hausse_demain": 52,
+      "hausse_7_seances": 56,
+      "plus5_avant_stop": 35
      },
-     "NRG": {
+     "CME": {
+      "hausse_demain": 55,
+      "hausse_7_seances": 60,
+      "plus5_avant_stop": 14
+     },
+     "ABT": {
       "hausse_demain": 48,
       "hausse_7_seances": 52,
-      "plus5_avant_stop": 42
+      "plus5_avant_stop": 25
+     },
+     "PLTR": {
+      "hausse_demain": 53,
+      "hausse_7_seances": 56,
+      "plus5_avant_stop": 52
+     },
+     "KTOS": {
+      "hausse_demain": 54,
+      "hausse_7_seances": 57,
+      "plus5_avant_stop": 55
      },
      "JBS": {
       "hausse_demain": 48,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 45
-     },
-     "BWIN": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 35
-     },
-     "XOM": {
-      "hausse_demain": 51,
-      "hausse_7_seances": 53,
-      "plus5_avant_stop": 30
-     },
-     "ESLT": {
-      "hausse_demain": 51,
-      "hausse_7_seances": 53,
-      "plus5_avant_stop": 40
-     },
-     "KODK": {
-      "hausse_demain": 49,
-      "hausse_7_seances": 48,
-      "plus5_avant_stop": 45
-     },
-     "OXY": {
-      "hausse_demain": 49,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 33
-     },
-     "CMBT": {
-      "hausse_demain": 52,
-      "hausse_7_seances": 53,
-      "plus5_avant_stop": 50
+      "hausse_7_seances": 52,
+      "plus5_avant_stop": 42
      },
      "ECO": {
-      "hausse_demain": 52,
-      "hausse_7_seances": 53,
-      "plus5_avant_stop": 48
-     },
-     "FUL": {
-      "hausse_demain": 48,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 35
-     },
-     "CSCO": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 38
-     },
-     "FRO": {
-      "hausse_demain": 53,
+      "hausse_demain": 51,
       "hausse_7_seances": 54,
       "plus5_avant_stop": 50
      },
-     "KTOS": {
-      "hausse_demain": 49,
+     "NRG": {
+      "hausse_demain": 46,
       "hausse_7_seances": 50,
-      "plus5_avant_stop": 42
+      "plus5_avant_stop": 46
+     },
+     "ESLT": {
+      "hausse_demain": 52,
+      "hausse_7_seances": 55,
+      "plus5_avant_stop": 48
+     },
+     "CMBT": {
+      "hausse_demain": 52,
+      "hausse_7_seances": 55,
+      "plus5_avant_stop": 50
+     },
+     "TSLA": {
+      "hausse_demain": 52,
+      "hausse_7_seances": 54,
+      "plus5_avant_stop": 52
      },
      "IHG": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 51,
-      "plus5_avant_stop": 28
+      "hausse_demain": 52,
+      "hausse_7_seances": 55,
+      "plus5_avant_stop": 14
      },
-     "BRZE": {
-      "hausse_demain": 48,
+     "PANW": {
+      "hausse_demain": 50,
+      "hausse_7_seances": 54,
+      "plus5_avant_stop": 50
+     },
+     "XOM": {
+      "hausse_demain": 53,
+      "hausse_7_seances": 57,
+      "plus5_avant_stop": 22
+     },
+     "ULCC": {
+      "hausse_demain": 47,
       "hausse_7_seances": 48,
-      "plus5_avant_stop": 30
+      "plus5_avant_stop": 52
+     },
+     "FRO": {
+      "hausse_demain": 52,
+      "hausse_7_seances": 55,
+      "plus5_avant_stop": 50
      }
     }
    },
    "decision_commune": {
-    "resume": "[Mode dégradé — une seule IA disponible, achats suspendus] Séance de fin d'année nerveuse : le SPY recule de 0,65 % avant les minutes de la Fed et le pont du Nouvel An. Deux rotations sectorielles se dégagent. La première touche la cybersécurité et le logiciel (TENB, RPD, CVLT) : forte hausse sans aucune news, donc statistiquement fragile. La seconde touche les pétroliers (FRO, ECO, CMBT, TRMD) : tendance de plusieurs jours avec du volume contre un marché baissier. Plusieurs bonnes nouvelles s'accompagnent d'un cours en baisse (ASML, NRG, FUL, KTOS), ce qui est un signal d'évitement. Je retiens les catalyseurs que le prix confirme (ANT, MRNA) et la tendance des pétroliers, financés par SGOV et par la sortie de BTC.",
+    "resume": "[Mode dégradé — une seule IA disponible, achats suspendus] Séance nerveuse : SPY à -1,1 %, collé à son plus bas, sans cause fournie au dossier, à la veille du dernier jour de l'année. Je n'achète que deux titres qui ont à la fois une news datée du jour et un cours qui résiste à la baisse (CME, KTOS), financés par SGOV. J'écarte les bonnes nouvelles vendues par le marché (SHAZ -8,6 % et NRG -3,8 % depuis l'ouverture), les hausses sans cause (cybersécurité S/PANW/CVLT/GEN, pétroliers FRO/ECO/CMBT/TRMD, ABT, JBS, ULCC) et ASML, dont la commande SK Hynix n'a produit ni gap ni volume.",
     "ordres": [
      {
       "action": "vendre",
       "symbol": "BTC/USD",
       "poids_pct": 0.0,
-      "raison": "La condition de sortie fixée le 25/12 (« vendre si 50 000 $ ne tient pas ») est remplie à 48 600 $, soit -3,45 %. Garder exposerait la position deux jours sans surveillance, entre les minutes de la Fed et le pont férié.",
+      "raison": "La condition de sortie fixée à l'achat (« si 50 000 $ ne tient pas ») est remplie à 48 363 $. L'échéance tombe pendant le pont du 1er janvier, sans surveillance, et l'achat de crypto n'a plus d'avantage statistique à 7 jours.",
       "horizon_jours": 0,
       "confiance": 6,
       "categorie": "autre"
@@ -15802,10 +15835,10 @@ window.TRADING_DATA = {
      {
       "action": "vendre",
       "symbol": "SGOV",
-      "poids_pct": 0.0,
-      "raison": "C'est le premier refuge à vendre pour financer trois vraies positions. Le desk n'en détient aucune, contre 3 à 6 visées par le mandat. Vente quasi neutre en coût.",
+      "poids_pct": 7.0,
+      "raison": "Vente PARTIELLE : 18 parts sur 25, pour ramener la ligne à environ 7 % et financer CME et KTOS. Le cash resterait vers 17-20 %, au-dessus du minimum de 15 %.",
       "horizon_jours": 0,
-      "confiance": 7,
+      "confiance": 8,
       "categorie": "autre"
      }
     ]
@@ -15821,7 +15854,7 @@ window.TRADING_DATA = {
        "action": "vendre",
        "symbol": "BTC/USD",
        "poids_pct": 0.0,
-       "raison": "La condition de sortie fixée le 25/12 (« vendre si 50 000 $ ne tient pas ») est remplie à 48 600 $, soit -3,45 %. Garder exposerait la position deux jours sans surveillance, entre les minutes de la Fed et le pont férié.",
+       "raison": "La condition de sortie fixée à l'achat (« si 50 000 $ ne tient pas ») est remplie à 48 363 $. L'échéance tombe pendant le pont du 1er janvier, sans surveillance, et l'achat de crypto n'a plus d'avantage statistique à 7 jours.",
        "horizon_jours": 0,
        "confiance": 6,
        "categorie": "autre"
@@ -15832,10 +15865,10 @@ window.TRADING_DATA = {
       "ordre": {
        "action": "vendre",
        "symbol": "SGOV",
-       "poids_pct": 0.0,
-       "raison": "C'est le premier refuge à vendre pour financer trois vraies positions. Le desk n'en détient aucune, contre 3 à 6 visées par le mandat. Vente quasi neutre en coût.",
+       "poids_pct": 7.0,
+       "raison": "Vente PARTIELLE : 18 parts sur 25, pour ramener la ligne à environ 7 % et financer CME et KTOS. Le cash resterait vers 17-20 %, au-dessus du minimum de 15 %.",
        "horizon_jours": 0,
-       "confiance": 7,
+       "confiance": 8,
        "categorie": "autre"
       },
       "raison": "risk manager indisponible"
@@ -15853,43 +15886,43 @@ window.TRADING_DATA = {
    "execution": []
   },
   "modeles": {
-   "claude": "claude-opus-5-5",
-   "gpt": "gpt-6.2-sol"
+   "claude": "claude-fable-5-2",
+   "gpt": "gpt-6.3-astra"
   },
   "univers": [
-   "ASML",
-   "TENB",
-   "TRMD",
-   "MRNA",
+   "TSM",
    "CVLT",
-   "APPN",
-   "ANT",
-   "RPD",
-   "HXL",
-   "NRG",
-   "JBS",
    "BWIN",
-   "XOM",
-   "ESLT",
-   "KODK",
-   "OXY",
-   "CMBT",
-   "ECO",
-   "FUL",
-   "CSCO",
-   "FRO",
+   "ASML",
+   "GEN",
+   "TRMD",
+   "SHAZ",
+   "S",
+   "HXL",
+   "CME",
+   "ABT",
+   "PLTR",
    "KTOS",
+   "JBS",
+   "ECO",
+   "NRG",
+   "ESLT",
+   "CMBT",
+   "TSLA",
    "IHG",
-   "BRZE",
+   "PANW",
+   "XOM",
+   "ULCC",
+   "FRO",
+   "UNI/USD",
    "BTC/USD",
-   "WIF/USD",
-   "HYPE/USD",
-   "XTZ/USD",
-   "BONK/USD"
+   "POL/USD",
+   "ETH/USD",
+   "XTZ/USD"
   ],
   "compte": {
    "cash": 2090.23,
-   "equity": 10234.68
+   "equity": 10219.92
   },
   "mode_degrade": "Claude seul (l'autre IA est indisponible) — achats suspendus, ventes permises"
  }
