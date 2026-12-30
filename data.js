@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-29T22:55:27.152184+00:00",
+ "genere_le": "2026-12-30T06:01:24.135699+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10253.79,
+ "equity": 10271.12,
  "cash": 2090.23,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 48060.332,
-   "valeur": 289.233566,
-   "pl_usd": -13.720554,
-   "pl_pct": -4.53,
+   "prix_actuel": 48586.68,
+   "valeur": 292.401199,
+   "pl_usd": -10.552921,
+   "pl_pct": -3.48,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 324.54,
-   "valeur": 973.62,
-   "pl_usd": -16.239999,
-   "pl_pct": -1.64,
+   "prix_actuel": 326.4,
+   "valeur": 979.2,
+   "pl_usd": -10.659999,
+   "pl_pct": -1.08,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 90.52,
-   "valeur": 1448.32,
-   "pl_usd": -3.78,
-   "pl_pct": -0.26,
+   "prix_actuel": 90.54,
+   "valeur": 1448.64,
+   "pl_usd": -3.46,
+   "pl_pct": -0.24,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -134,10 +134,10 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.39,
-   "valeur": 2509.75,
-   "pl_usd": 2.08,
-   "pl_pct": 0.08,
+   "prix_actuel": 100.41,
+   "valeur": 2510.25,
+   "pl_usd": 2.58,
+   "pl_pct": 0.1,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
   },
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 735.66,
-   "valeur": 2942.64,
-   "pl_usd": 128.73,
-   "pl_pct": 4.58,
+   "prix_actuel": 737.6,
+   "valeur": 2950.4,
+   "pl_usd": 136.49,
+   "pl_pct": 4.85,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2476,6 +2476,11 @@ window.TRADING_DATA = {
    "portefeuille": 10253.79,
    "benchmark": 10678.54,
    "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2026-12-30T06:00:49.871460+00:00",
+   "portefeuille": 10271.12,
+   "benchmark": 10678.54
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -2848,6 +2853,15 @@ window.TRADING_DATA = {
    "n_rejetes": 0,
    "n_erreurs": 0,
    "equity": 10255.35
+  },
+  {
+   "id": "2026-12-30_0600",
+   "t": "2026-12-30T06:00:49.871460+00:00",
+   "president": "claude",
+   "n_executes": 0,
+   "n_rejetes": 0,
+   "n_erreurs": 0,
+   "equity": 10271.12
   }
  ],
  "incidents": [
@@ -3355,7 +3369,7 @@ window.TRADING_DATA = {
  "carnet_crypto": {
   "depuis": "2026-12-16",
   "tout_le_marche": {
-   "cas": 71,
+   "cas": 72,
    "mesures": 58,
    "moyenne_j1_pct": -2.8,
    "moyenne_j3_pct": -3.5,
@@ -3365,7 +3379,7 @@ window.TRADING_DATA = {
    "resultat_moyen_3j_avec_stop_pct": -1.8
   },
   "hors_alpaca": {
-   "cas": 70,
+   "cas": 71,
    "mesures": 57,
    "moyenne_j1_pct": -2.7,
    "moyenne_j3_pct": -3.5,
@@ -3385,6 +3399,17 @@ window.TRADING_DATA = {
    "resultat_moyen_3j_avec_stop_pct": -4.7
   },
   "dernieres": [
+   {
+    "id": "magma-finance",
+    "symbol": "MAGMA",
+    "nom": "Magma Finance",
+    "prix": 3.93,
+    "variation_24h_pct": 308.3,
+    "rang": 71,
+    "chez_alpaca": false,
+    "jour": "2026-12-30",
+    "t": "2026-12-30T06:00:49.871460+00:00"
+   },
    {
     "id": "yei-finance",
     "symbol": "CLO",
@@ -3629,23 +3654,6 @@ window.TRADING_DATA = {
      "stop_touche_avant_j3": false,
      "resultat_3j_avec_stop": 9.6
     }
-   },
-   {
-    "id": "efficientfrontier",
-    "symbol": "SN53",
-    "nom": "engy",
-    "prix": 5.6,
-    "variation_24h_pct": 22.0,
-    "rang": 475,
-    "chez_alpaca": false,
-    "jour": "2026-12-24",
-    "t": "2026-12-24T14:10:33.726320+00:00",
-    "suite": {
-     "j1": -2.0,
-     "j3": 9.0,
-     "stop_touche_avant_j3": false,
-     "resultat_3j_avec_stop": 9.0
-    }
    }
   ]
  },
@@ -3679,7 +3687,7 @@ window.TRADING_DATA = {
     "trades_gagnes": 9,
     "pl_usd_attribue": 161.82,
     "vetos_poses": 1,
-    "cycles_presides": 25,
+    "cycles_presides": 26,
     "taux_reussite_pct": 69.2
    },
    "gpt": {
@@ -6623,122 +6631,6 @@ window.TRADING_DATA = {
   "BTC/USD": {
    "points": [
     {
-     "t": "2026-12-27T23:00:00Z",
-     "c": 49199.428
-    },
-    {
-     "t": "2026-12-27T23:15:00Z",
-     "c": 49078.947
-    },
-    {
-     "t": "2026-12-27T23:30:00Z",
-     "c": 49157.8415
-    },
-    {
-     "t": "2026-12-27T23:45:00Z",
-     "c": 49247.43
-    },
-    {
-     "t": "2026-12-28T00:00:00Z",
-     "c": 49036.325
-    },
-    {
-     "t": "2026-12-28T00:15:00Z",
-     "c": 49142.813
-    },
-    {
-     "t": "2026-12-28T00:30:00Z",
-     "c": 49049.9285
-    },
-    {
-     "t": "2026-12-28T00:45:00Z",
-     "c": 49180.9265
-    },
-    {
-     "t": "2026-12-28T01:00:00Z",
-     "c": 49137.385
-    },
-    {
-     "t": "2026-12-28T01:15:00Z",
-     "c": 49000.6875
-    },
-    {
-     "t": "2026-12-28T01:30:00Z",
-     "c": 48916.297
-    },
-    {
-     "t": "2026-12-28T01:45:00Z",
-     "c": 48773.8395
-    },
-    {
-     "t": "2026-12-28T02:00:00Z",
-     "c": 48671.735
-    },
-    {
-     "t": "2026-12-28T02:15:00Z",
-     "c": 48721.425
-    },
-    {
-     "t": "2026-12-28T02:30:00Z",
-     "c": 48606.155
-    },
-    {
-     "t": "2026-12-28T02:45:00Z",
-     "c": 48479.34
-    },
-    {
-     "t": "2026-12-28T03:00:00Z",
-     "c": 48477.3545
-    },
-    {
-     "t": "2026-12-28T03:15:00Z",
-     "c": 48498.6865
-    },
-    {
-     "t": "2026-12-28T03:30:00Z",
-     "c": 48488.198
-    },
-    {
-     "t": "2026-12-28T03:45:00Z",
-     "c": 48552.85
-    },
-    {
-     "t": "2026-12-28T04:00:00Z",
-     "c": 48401.526
-    },
-    {
-     "t": "2026-12-28T04:15:00Z",
-     "c": 48306.299
-    },
-    {
-     "t": "2026-12-28T04:30:00Z",
-     "c": 48316.575
-    },
-    {
-     "t": "2026-12-28T04:45:00Z",
-     "c": 48299.955
-    },
-    {
-     "t": "2026-12-28T05:00:00Z",
-     "c": 48277.942
-    },
-    {
-     "t": "2026-12-28T05:15:00Z",
-     "c": 48293.1485
-    },
-    {
-     "t": "2026-12-28T05:30:00Z",
-     "c": 48381.483
-    },
-    {
-     "t": "2026-12-28T05:45:00Z",
-     "c": 48370.7845
-    },
-    {
-     "t": "2026-12-28T06:00:00Z",
-     "c": 48362.1265
-    },
-    {
      "t": "2026-12-28T06:15:00Z",
      "c": 48365.35
     },
@@ -7388,12 +7280,128 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-29T22:45:00Z",
-     "c": 48050.87
+     "c": 48108.57
+    },
+    {
+     "t": "2026-12-29T23:00:00Z",
+     "c": 48109.0885
+    },
+    {
+     "t": "2026-12-29T23:15:00Z",
+     "c": 48074.535
+    },
+    {
+     "t": "2026-12-29T23:30:00Z",
+     "c": 48031.185
+    },
+    {
+     "t": "2026-12-29T23:45:00Z",
+     "c": 48028.665
+    },
+    {
+     "t": "2026-12-30T00:00:00Z",
+     "c": 48047.15
+    },
+    {
+     "t": "2026-12-30T00:15:00Z",
+     "c": 48038.8015
+    },
+    {
+     "t": "2026-12-30T00:30:00Z",
+     "c": 48118.85
+    },
+    {
+     "t": "2026-12-30T00:45:00Z",
+     "c": 48143.42
+    },
+    {
+     "t": "2026-12-30T01:00:00Z",
+     "c": 47998.813
+    },
+    {
+     "t": "2026-12-30T01:15:00Z",
+     "c": 48173.3
+    },
+    {
+     "t": "2026-12-30T01:30:00Z",
+     "c": 48244.295
+    },
+    {
+     "t": "2026-12-30T01:45:00Z",
+     "c": 48134.6455
+    },
+    {
+     "t": "2026-12-30T02:00:00Z",
+     "c": 48163.6605
+    },
+    {
+     "t": "2026-12-30T02:15:00Z",
+     "c": 48385.556
+    },
+    {
+     "t": "2026-12-30T02:30:00Z",
+     "c": 48084.4195
+    },
+    {
+     "t": "2026-12-30T02:45:00Z",
+     "c": 48181.275
+    },
+    {
+     "t": "2026-12-30T03:00:00Z",
+     "c": 48282.675
+    },
+    {
+     "t": "2026-12-30T03:15:00Z",
+     "c": 48197.11
+    },
+    {
+     "t": "2026-12-30T03:30:00Z",
+     "c": 48100.7555
+    },
+    {
+     "t": "2026-12-30T03:45:00Z",
+     "c": 47847.4035
+    },
+    {
+     "t": "2026-12-30T04:00:00Z",
+     "c": 47839.1505
+    },
+    {
+     "t": "2026-12-30T04:15:00Z",
+     "c": 47953.015
+    },
+    {
+     "t": "2026-12-30T04:30:00Z",
+     "c": 47904.723
+    },
+    {
+     "t": "2026-12-30T04:45:00Z",
+     "c": 47879.37
+    },
+    {
+     "t": "2026-12-30T05:00:00Z",
+     "c": 48367.445
+    },
+    {
+     "t": "2026-12-30T05:15:00Z",
+     "c": 48666.1505
+    },
+    {
+     "t": "2026-12-30T05:30:00Z",
+     "c": 48634.67
+    },
+    {
+     "t": "2026-12-30T05:45:00Z",
+     "c": 48631.295
+    },
+    {
+     "t": "2026-12-30T06:00:00Z",
+     "c": 48645.8665
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -4.53
+   "pl_pct": -3.48
   },
   "GLD": {
    "points": [
@@ -7608,7 +7616,7 @@ window.TRADING_DATA = {
    ],
    "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -1.64
+   "pl_pct": -1.08
   },
   "IEF": {
    "points": [
@@ -7827,7 +7835,7 @@ window.TRADING_DATA = {
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -0.26
+   "pl_pct": -0.24
   },
   "SGOV": {
    "points": [
@@ -8034,7 +8042,7 @@ window.TRADING_DATA = {
    ],
    "entree": 100.3068,
    "stop": 93.27,
-   "pl_pct": 0.08
+   "pl_pct": 0.1
   },
   "SPY": {
    "points": [
@@ -8265,35 +8273,10 @@ window.TRADING_DATA = {
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 4.58
+   "pl_pct": 4.85
   }
  },
  "decisions": [
-  {
-   "id": "2026-12-22_0509",
-   "timestamp": "2026-12-22T05:09:07.863832+00:00",
-   "president": "claude",
-   "declencheur": "réunion d'urgence : ONDO/USD -19.2 % en 24 h (seuil crypto : 10 %), Bourse fermée",
-   "modeles": null,
-   "steps": {
-    "decision_commune": {
-     "resume": "Aucune des cinq cryptos ne présente un signal exploitable : pas de baisse d'au moins 10% en 24 h (donc pas de rebond statistique à jouer), et pas de hype avec cause identifiée. Ce sont des replis modestes (-1% à -4%) après une semaine de hausse (+4% à +14%), et les titres du jour (sécurité quantique d'Ethereum, évaluation de risque des fonds Solana, réglementation) n'expliquent aucun de ces mouvements. Acheter ici reviendrait à courir après une hausse hebdomadaire de cause inconnue, sans surveillance pendant la nuit, dans un marché de fond baissier : je ne prends aucune position crypto.",
-     "ordres": []
-    },
-    "analyse_claude": {
-     "propositions": []
-    },
-    "analyse_gpt": {
-     "propositions": []
-    },
-    "risk_manager": {
-     "rejetes": []
-    },
-    "verification": {
-     "ok": null
-    }
-   }
-  },
   {
    "id": "2026-12-22_1410",
    "timestamp": "2026-12-22T14:10:50.386236+00:00",
@@ -10554,6 +10537,31 @@ window.TRADING_DATA = {
      "ok": null
     }
    }
+  },
+  {
+   "id": "2026-12-30_0600",
+   "timestamp": "2026-12-30T06:00:49.871460+00:00",
+   "president": "claude",
+   "declencheur": "réunion d'urgence : WIF/USD +12.0 % en 24 h (seuil crypto : 10 %), Bourse fermée",
+   "modeles": null,
+   "steps": {
+    "decision_commune": {
+     "resume": "Marché crypto sans direction et plutôt fragile : BTC s'effrite (-0,7 % sur 24 h) sur fond de hausse des taux, avec des titres défavorables (exploit Coinbase de 87,5 M$, fermeture d'ETF par 21Shares, fermeture du prêteur Solana Save). Aucune crypto de la liste n'offre de rebond statistique (aucune baisse de 10 % ou plus), et la seule hausse marquée, WIF à +11,9 %, n'a ni cause identifiée ni vraie tendance de recherche. Je n'achète rien et je conserve BTC.",
+     "ordres": []
+    },
+    "analyse_claude": {
+     "propositions": []
+    },
+    "analyse_gpt": {
+     "propositions": []
+    },
+    "risk_manager": {
+     "rejetes": []
+    },
+    "verification": {
+     "ok": null
+    }
+   }
   }
  ],
  "societes": {
@@ -10594,18 +10602,6 @@ window.TRADING_DATA = {
   "CMBT": "Armateur de navires pour transporter pétrole, gaz et vrac maritime"
  },
  "veille": [
-  {
-   "t": "2026-12-17T19:10:47.847900+00:00",
-   "haiku": {
-    "suspect": true,
-    "raison": "Positions CTAS (+3,37 %) et TSLA (+3,01 %) au-dessus du seuil de ±3 %. Candidats scanner en mouvement exceptionnel avec news identifiables : MEI (+40,16 %, cession de Hetronic), SKIL (+39,56 %, résultats T3), WOLF (+34,72 %, résultats T3), MLKN (-23,8 %, résultats trimestriels), OCC (+60,42 %)."
-   },
-   "sonnet": {
-    "reveil": false,
-    "raison": "CTAS (+3,37 %) et TSLA (+3,01 %) affichent leur variation du jour, pas depuis la dernière réunion, tenue il y a 38 min. Leur P&L depuis l'entrée est de -0,62 % et +2,65 %, et les résultats CTAS étaient déjà connus du comité. Aucune consigne n'est remplie : TSLA est à 374 pour 390, ALKS à 68,5 pour 72, et CTRI, HAE et MRK restent au-dessus de leurs seuils. Côté scanner, MEI est le seul candidat avec un catalyseur net, mais c'est une petite capitalisation dont le gap s'est fait en pré-marché. SKIL a pour seule news des résultats vieux de 7 jours, OCC n'a aucun catalyseur clair, et le comité a dé"
-   },
-   "note": ""
-  },
   {
    "t": "2026-12-17T19:19:43.977815+00:00",
    "haiku": {
@@ -12763,6 +12759,12 @@ window.TRADING_DATA = {
    "haiku": null,
    "sonnet": null,
    "note": "réveil crypto : WIF/USD +11.1 % en 24 h"
+  },
+  {
+   "t": "2026-12-30T06:00:49.814389+00:00",
+   "haiku": null,
+   "sonnet": null,
+   "note": "réveil crypto : WIF/USD +12.0 % en 24 h"
   }
  ],
  "autopsies": [
@@ -14513,8 +14515,8 @@ window.TRADING_DATA = {
   }
  },
  "dernier_cycle": {
-  "id": "2026-12-29_2225",
-  "timestamp": "2026-12-29T22:25:37.511404+00:00",
+  "id": "2026-12-30_0600",
+  "timestamp": "2026-12-30T06:00:49.871460+00:00",
   "president": "claude",
   "risk_level": "equilibre",
   "style": "swing",
@@ -14524,103 +14526,151 @@ window.TRADING_DATA = {
     "fiches": {
      "BTC/USD": {
       "nom": "Bitcoin",
-      "prix": 48174.68,
+      "prix": 48645.6,
       "ecart_cotation_pct": 0.02,
-      "variation_24h_pct": -0.85,
-      "variation_7j_pct": 0.4,
-      "depuis_le_plus_haut_24h_pct": -1.96,
-      "en_portefeuille": true,
-      "pourquoi_ici": [
-       "tendance"
-      ],
-      "rang_tendance": 8,
-      "titres_qui_la_citent": [
-       "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-       "Bitcoin faces $45K downside risk as US Treasury yields climb",
-       "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-       "Kazakhstan starts adding locally mined bitcoin to state crypto reserve"
-      ],
-      "avis_sonnet": {
-       "note": 1,
-       "type": "rien",
-       "resume": "Variation faible (-0,85 %). Le piratage cité touche la plateforme Brasil Bitcoin, pas le BTC. Risque de repli vers 45 000 $ évoqué."
-      }
+      "variation_24h_pct": -0.7,
+      "variation_7j_pct": 3.38,
+      "depuis_le_plus_haut_24h_pct": 0.0,
+      "en_portefeuille": true
      },
      "WIF/USD": {
       "nom": "dogwifhat",
-      "prix": 0.119195,
-      "ecart_cotation_pct": 0.33,
-      "variation_24h_pct": 10.94,
-      "variation_7j_pct": 6.73,
-      "depuis_le_plus_haut_24h_pct": -0.07,
+      "prix": 0.12203,
+      "ecart_cotation_pct": 0.31,
+      "variation_24h_pct": 11.94,
+      "variation_7j_pct": 14.11,
+      "depuis_le_plus_haut_24h_pct": 0.0,
       "pourquoi_ici": [
        "hausse"
       ],
       "avis_sonnet": {
        "note": 1,
        "type": "hausse",
-       "resume": "+10,9 % en 24 h et +6,7 % sur 7 j, tenu près du plus haut. Aucun titre de presse : cause inconnue."
-      }
-     },
-     "FIL/USD": {
-      "nom": "Filecoin",
-      "prix": 0.4315025,
-      "ecart_cotation_pct": 0.28,
-      "variation_24h_pct": 4.56,
-      "variation_7j_pct": -6.8,
-      "depuis_le_plus_haut_24h_pct": -3.21,
-      "pourquoi_ici": [
-       "hausse"
-      ],
-      "avis_sonnet": {
-       "note": 1,
-       "type": "hausse",
-       "resume": "+4,6 % en 24 h après -6,8 % sur 7 j, sans titre de presse : cause inconnue, mouvement propre."
+       "resume": "+11,9% sur 24 h et +14,1% sur 7 j, au plus haut du jour, sans titre de presse ni mauvaise nouvelle: cause inconnue."
       }
      },
      "HYPE/USD": {
       "nom": "Hype",
-      "prix": 65.26150000000001,
-      "ecart_cotation_pct": 0.43,
-      "variation_24h_pct": -3.95,
-      "variation_7j_pct": -5.32,
-      "depuis_le_plus_haut_24h_pct": -5.57,
+      "prix": 65.912,
+      "ecart_cotation_pct": 0.47,
+      "variation_24h_pct": -4.06,
+      "variation_7j_pct": -0.27,
+      "depuis_le_plus_haut_24h_pct": -3.37,
       "pourquoi_ici": [
        "tendance"
       ],
-      "rang_tendance": 6,
+      "rang_tendance": 10,
       "avis_sonnet": {
        "note": 1,
        "type": "rien",
-       "resume": "En tendance (rang 6) mais en baisse de 4 % sur 24 h et de 5,3 % sur 7 j. Cause inconnue."
+       "resume": "Cause inconnue: -4,1% sur 24 h, quasi stable sur 7 j, aucun titre de presse, pas de mauvaise nouvelle."
       }
      },
-     "XTZ/USD": {
-      "nom": "Tezos",
-      "prix": 0.17735499999999998,
-      "ecart_cotation_pct": 0.62,
-      "variation_24h_pct": 0.37,
-      "variation_7j_pct": -5.49,
-      "depuis_le_plus_haut_24h_pct": -2.72,
+     "ONDO/USD": {
+      "nom": "Ondo",
+      "prix": 0.14611849999999998,
+      "ecart_cotation_pct": 0.51,
+      "variation_24h_pct": -2.13,
+      "variation_7j_pct": -5.6,
+      "depuis_le_plus_haut_24h_pct": -1.67,
       "pourquoi_ici": [
        "tendance"
       ],
-      "rang_tendance": 1,
+      "rang_tendance": 15,
       "avis_sonnet": {
        "note": 1,
        "type": "rien",
-       "resume": "Première des tendances, mais prix quasi stable (+0,4 %) et -5,5 % sur 7 j. Aucun titre : cause inconnue."
+       "resume": "Cause inconnue: -2,1% sur 24 h et -5,6% sur 7 j, aucun titre, mouvement faible et propre."
+      }
+     },
+     "XRP/USD": {
+      "nom": "Ripple",
+      "prix": 0.7564854999999999,
+      "ecart_cotation_pct": 0.39,
+      "variation_24h_pct": -1.33,
+      "variation_7j_pct": -0.93,
+      "depuis_le_plus_haut_24h_pct": -0.62,
+      "pourquoi_ici": [
+       "tendance"
+      ],
+      "rang_tendance": 11,
+      "avis_sonnet": {
+       "note": 1,
+       "type": "rien",
+       "resume": "Cause inconnue: -1,3% sur 24 h, mouvement négligeable, aucun titre, pas de mauvaise nouvelle."
+      }
+     },
+     "SOL/USD": {
+      "nom": "Solana",
+      "prix": 60.16265,
+      "ecart_cotation_pct": 0.08,
+      "variation_24h_pct": 0.14,
+      "variation_7j_pct": 3.13,
+      "depuis_le_plus_haut_24h_pct": 0.0,
+      "pourquoi_ici": [
+       "tendance"
+      ],
+      "rang_tendance": 12,
+      "titres_qui_la_citent": [
+       "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+       "Solana lender Save to shut down after exploit, citing AI security risks",
+       "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks"
+      ],
+      "avis_sonnet": {
+       "note": 1,
+       "type": "rien",
+       "resume": "Quasi stable (+0,1% sur 24 h, +3,1% sur 7 j). Fermeture de ses ETF par 21Shares, mais choix de l'émetteur; hausse du marché citée."
       }
      }
     },
     "achetables": [
      "WIF/USD",
-     "FIL/USD",
      "HYPE/USD",
-     "BTC/USD",
-     "XTZ/USD"
+     "ONDO/USD",
+     "XRP/USD",
+     "SOL/USD"
     ],
     "news": [
+     {
+      "titre": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "source": "CoinDesk",
+      "date": "2026-12-30T05:04:37+00:00"
+     },
+     {
+      "titre": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "source": "CoinDesk",
+      "date": "2026-12-30T04:50:01+00:00"
+     },
+     {
+      "titre": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "source": "Cointelegraph",
+      "date": "2026-12-30T03:58:16+00:00"
+     },
+     {
+      "titre": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+      "source": "Cointelegraph",
+      "date": "2026-12-30T01:54:18+00:00"
+     },
+     {
+      "titre": "21Shares to shutter 9 US crypto ETFs in January",
+      "source": "Cointelegraph",
+      "date": "2026-12-29T23:02:40+00:00"
+     },
+     {
+      "titre": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "source": "Cointelegraph",
+      "date": "2026-12-29T22:12:43+00:00"
+     },
+     {
+      "titre": "Polygon’s $1T stablecoin year follows shift toward payments",
+      "source": "Cointelegraph",
+      "date": "2026-12-29T22:09:54+00:00"
+     },
+     {
+      "titre": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "source": "Cointelegraph",
+      "date": "2026-12-29T21:59:45+00:00"
+     },
      {
       "titre": "BitMart liquidators, founder clash over unauthorized crypto transfers",
       "source": "Cointelegraph",
@@ -14640,65 +14690,25 @@ window.TRADING_DATA = {
       "titre": "Argentina rules out crypto payments for citizenship amid economic recession",
       "source": "Cointelegraph",
       "date": "2026-12-29T19:07:10+00:00"
-     },
-     {
-      "titre": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "source": "Cointelegraph",
-      "date": "2026-12-29T17:41:49+00:00"
-     },
-     {
-      "titre": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "source": "Cointelegraph",
-      "date": "2026-12-29T16:52:31+00:00"
-     },
-     {
-      "titre": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-      "source": "CoinDesk",
-      "date": "2026-12-29T15:36:05+00:00"
-     },
-     {
-      "titre": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-      "source": "Cointelegraph",
-      "date": "2026-12-29T15:00:00+00:00"
-     },
-     {
-      "titre": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-      "source": "Cointelegraph",
-      "date": "2026-12-29T13:46:45+00:00"
-     },
-     {
-      "titre": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-      "source": "CoinDesk",
-      "date": "2026-12-29T12:58:52+00:00"
-     },
-     {
-      "titre": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-      "source": "Cointelegraph",
-      "date": "2026-12-29T12:51:46+00:00"
-     },
-     {
-      "titre": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-      "source": "Cointelegraph",
-      "date": "2026-12-29T12:11:54+00:00"
      }
     ],
     "presélection": {
      "WIF/USD": [
       "hausse"
      ],
-     "LDO/USD": [
-      "hausse"
-     ],
-     "FIL/USD": [
-      "hausse"
+     "AAVE/USD": [
+      "tendance"
      ],
      "HYPE/USD": [
       "tendance"
      ],
-     "BTC/USD": [
+     "ONDO/USD": [
       "tendance"
      ],
-     "XTZ/USD": [
+     "XRP/USD": [
+      "tendance"
+     ],
+     "SOL/USD": [
       "tendance"
      ]
     },
@@ -14706,57 +14716,47 @@ window.TRADING_DATA = {
      "WIF/USD": {
       "note": 1,
       "type": "hausse",
-      "resume": "+10,9 % en 24 h et +6,7 % sur 7 j, tenu près du plus haut. Aucun titre de presse : cause inconnue."
+      "resume": "+11,9% sur 24 h et +14,1% sur 7 j, au plus haut du jour, sans titre de presse ni mauvaise nouvelle: cause inconnue."
      },
-     "LDO/USD": {
+     "AAVE/USD": {
       "note": 0,
       "type": "rien",
-      "resume": "Hausse de 4,6 %, mais un titre évoque une faille chez un prestataire de Lido, avec des rendements de staking réduits."
-     },
-     "FIL/USD": {
-      "note": 1,
-      "type": "hausse",
-      "resume": "+4,6 % en 24 h après -6,8 % sur 7 j, sans titre de presse : cause inconnue, mouvement propre."
+      "resume": "En tendance après -5,3%: le vote pour couvrir jusqu'à 63 M$ de dette de l'exploit Kelp et un déleveraging de 477 M$ sont des mauvaises nouvelles propres."
      },
      "HYPE/USD": {
       "note": 1,
       "type": "rien",
-      "resume": "En tendance (rang 6) mais en baisse de 4 % sur 24 h et de 5,3 % sur 7 j. Cause inconnue."
+      "resume": "Cause inconnue: -4,1% sur 24 h, quasi stable sur 7 j, aucun titre de presse, pas de mauvaise nouvelle."
      },
-     "BTC/USD": {
+     "ONDO/USD": {
       "note": 1,
       "type": "rien",
-      "resume": "Variation faible (-0,85 %). Le piratage cité touche la plateforme Brasil Bitcoin, pas le BTC. Risque de repli vers 45 000 $ évoqué."
+      "resume": "Cause inconnue: -2,1% sur 24 h et -5,6% sur 7 j, aucun titre, mouvement faible et propre."
      },
-     "XTZ/USD": {
+     "XRP/USD": {
       "note": 1,
       "type": "rien",
-      "resume": "Première des tendances, mais prix quasi stable (+0,4 %) et -5,5 % sur 7 j. Aucun titre : cause inconnue."
+      "resume": "Cause inconnue: -1,3% sur 24 h, mouvement négligeable, aucun titre, pas de mauvaise nouvelle."
+     },
+     "SOL/USD": {
+      "note": 1,
+      "type": "rien",
+      "resume": "Quasi stable (+0,1% sur 24 h, +3,1% sur 7 j). Fermeture de ses ETF par 21Shares, mais choix de l'émetteur; hausse du marché citée."
      }
     }
    },
    "recherche": {
-    "resume": "Réunion crypto hors séance. Achetables : WIF/USD, FIL/USD, HYPE/USD, BTC/USD, XTZ/USD.",
+    "resume": "Réunion crypto hors séance. Achetables : WIF/USD, HYPE/USD, ONDO/USD, XRP/USD, SOL/USD.",
     "snapshots": {},
     "news": []
    },
    "analyse_claude": {
-    "these": "Le marché crypto est sans direction : BTC est plat sur 7 jours (+0,4 %) et la seule news macro est négative (hausse des taux américains, risque évoqué vers 45 000 $). Aucune crypto de la liste n'a perdu 10 % en 24 h, donc aucun achat de rebond n'est justifié. La seule hausse marquée, WIF (+10,9 %), n'a ni titre de presse ni rang de tendance, un cas où la majorité des hausses baisse ensuite (41 % de gagnants à trois jours). Je n'achète donc rien et je conserve la petite ligne BTC sous son stop fixe.",
-    "propositions": [
-     {
-      "action": "garder",
-      "symbol": "BTC/USD",
-      "poids_pct": 2.8,
-      "raison": "La position perd 4,29 % mais reste loin du stop fixe de 12 % (vers 44 300 $), et aucune news ne vise l'actif lui-même : le piratage concerne la plateforme Brasil Bitcoin, et le Kazakhstan comme Metaplanet sont plutôt des soutiens. La ligne est petite (2,8 %) ; je la réexaminerai à l'échéance des 7 jours et la vendrai si le prix n'a pas repris d'ici là.",
-      "horizon_jours": 2,
-      "confiance": 5,
-      "categorie": "autre"
-     }
-    ],
+    "these": "Marché crypto sans direction et plutôt fragile : BTC s'effrite (-0,7 % sur 24 h) sur fond de hausse des taux, avec des titres défavorables (exploit Coinbase de 87,5 M$, fermeture d'ETF par 21Shares, fermeture du prêteur Solana Save). Aucune crypto de la liste n'offre de rebond statistique (aucune baisse de 10 % ou plus), et la seule hausse marquée, WIF à +11,9 %, n'a ni cause identifiée ni vraie tendance de recherche. Je n'achète rien et je conserve BTC.",
+    "propositions": [],
     "previsions": {}
    },
    "decision_commune": {
-    "resume": "Le marché crypto est sans direction : BTC est plat sur 7 jours (+0,4 %) et la seule news macro est négative (hausse des taux américains, risque évoqué vers 45 000 $). Aucune crypto de la liste n'a perdu 10 % en 24 h, donc aucun achat de rebond n'est justifié. La seule hausse marquée, WIF (+10,9 %), n'a ni titre de presse ni rang de tendance, un cas où la majorité des hausses baisse ensuite (41 % de gagnants à trois jours). Je n'achète donc rien et je conserve la petite ligne BTC sous son stop fixe.",
+    "resume": "Marché crypto sans direction et plutôt fragile : BTC s'effrite (-0,7 % sur 24 h) sur fond de hausse des taux, avec des titres défavorables (exploit Coinbase de 87,5 M$, fermeture d'ETF par 21Shares, fermeture du prêteur Solana Save). Aucune crypto de la liste n'offre de rebond statistique (aucune baisse de 10 % ou plus), et la seule hausse marquée, WIF à +11,9 %, n'a ni cause identifiée ni vraie tendance de recherche. Je n'achète rien et je conserve BTC.",
     "ordres": []
    },
    "risk_manager": {
@@ -14767,18 +14767,18 @@ window.TRADING_DATA = {
    },
    "execution": []
   },
-  "declencheur": "réunion d'urgence : WIF/USD +11.1 % en 24 h (seuil crypto : 10 %), Bourse fermée",
+  "declencheur": "réunion d'urgence : WIF/USD +12.0 % en 24 h (seuil crypto : 10 %), Bourse fermée",
   "hors_seance": true,
   "univers": [
    "WIF/USD",
-   "FIL/USD",
    "HYPE/USD",
-   "BTC/USD",
-   "XTZ/USD"
+   "ONDO/USD",
+   "XRP/USD",
+   "SOL/USD"
   ],
   "compte": {
    "cash": 2090.23,
-   "equity": 10255.32
+   "equity": 10271.76
   },
   "decideur": "Fable seul (hors séance) : pas de débat ni de risk manager IA, garde-fous du code"
  }
