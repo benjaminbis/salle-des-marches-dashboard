@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-30T17:10:41.764370+00:00",
+ "genere_le": "2026-12-30T17:25:42.367453+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10235.67,
+ "equity": 10234.46,
  "cash": 2090.23,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 48618.61,
-   "valeur": 292.593358,
-   "pl_usd": -10.360762,
-   "pl_pct": -3.42,
+   "prix_actuel": 48564.67,
+   "valeur": 292.26874,
+   "pl_usd": -10.68538,
+   "pl_pct": -3.53,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 322.33,
-   "valeur": 966.99,
-   "pl_usd": -22.869999,
-   "pl_pct": -2.31,
+   "prix_actuel": 321.96,
+   "valeur": 965.88,
+   "pl_usd": -23.979999,
+   "pl_pct": -2.42,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 90.6161,
-   "valeur": 1449.8576,
-   "pl_usd": -2.2424,
-   "pl_pct": -0.15,
+   "prix_actuel": 90.5701,
+   "valeur": 1449.1216,
+   "pl_usd": -2.9784,
+   "pl_pct": -0.21,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -134,10 +134,10 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.4,
-   "valeur": 2510.0,
-   "pl_usd": 2.33,
-   "pl_pct": 0.09,
+   "prix_actuel": 100.4095,
+   "valeur": 2510.2375,
+   "pl_usd": 2.5675,
+   "pl_pct": 0.1,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
   },
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 731.5,
-   "valeur": 2926.0,
-   "pl_usd": 112.09,
-   "pl_pct": 3.98,
+   "prix_actuel": 731.68,
+   "valeur": 2926.72,
+   "pl_usd": 112.81,
+   "pl_pct": 4.01,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2588,6 +2588,12 @@ window.TRADING_DATA = {
    "portefeuille": 10235.67,
    "benchmark": 10610.66,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-30T17:25:42.360504+00:00",
+   "portefeuille": 10234.46,
+   "benchmark": 10613.41,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -4202,7 +4208,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10069.11,
+   "equity": 10072.49,
    "cash": 4209.35,
    "n_positions": 6,
    "positions": [
@@ -4250,10 +4256,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-18T18:40:35.276068+00:00",
-     "equity": 10318.12
-    },
     {
      "t": "2026-12-18T18:51:03.735389+00:00",
      "equity": 10318.56
@@ -5049,6 +5051,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-30T17:10:29.814234+00:00",
      "equity": 10069.11
+    },
+    {
+     "t": "2026-12-30T17:25:29.121295+00:00",
+     "equity": 10072.49
     }
    ]
   },
@@ -5058,10 +5064,6 @@ window.TRADING_DATA = {
    "n_positions": 0,
    "positions": [],
    "history": [
-    {
-     "t": "2026-12-18T18:40:35.276125+00:00",
-     "equity": 10356.56
-    },
     {
      "t": "2026-12-18T18:51:03.735440+00:00",
      "equity": 10356.35
@@ -5857,11 +5859,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-30T17:10:29.814283+00:00",
      "equity": 10480.31
+    },
+    {
+     "t": "2026-12-30T17:25:29.121346+00:00",
+     "equity": 10480.31
     }
    ]
   },
   "temoin": {
-   "equity": 10156.81,
+   "equity": 10159.05,
    "cash": 3945.97,
    "n_positions": 6,
    "positions": [
@@ -5909,10 +5915,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-18T18:40:35.276145+00:00",
-     "equity": 10338.13
-    },
     {
      "t": "2026-12-18T18:51:03.735459+00:00",
      "equity": 10338.63
@@ -6708,6 +6710,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-30T17:10:29.814289+00:00",
      "equity": 10156.81
+    },
+    {
+     "t": "2026-12-30T17:25:29.121352+00:00",
+     "equity": 10159.05
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -6716,10 +6722,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "BTC/USD": {
    "points": [
-    {
-     "t": "2026-12-28T17:15:00Z",
-     "c": 48574.1975
-    },
     {
      "t": "2026-12-28T17:30:00Z",
      "c": 48564.06
@@ -7482,19 +7484,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-30T17:00:00Z",
-     "c": 48627.307
+     "c": 48654.09
+    },
+    {
+     "t": "2026-12-30T17:15:00Z",
+     "c": 48550.754
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -3.42
+   "pl_pct": -3.53
   },
   "GLD": {
    "points": [
-    {
-     "t": "2026-12-28T17:15:00Z",
-     "c": 328.72
-    },
     {
      "t": "2026-12-28T17:30:00Z",
      "c": 328.49
@@ -7701,19 +7703,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-30T17:00:00Z",
-     "c": 322.31
+     "c": 322.3
+    },
+    {
+     "t": "2026-12-30T17:15:00Z",
+     "c": 322
     }
    ],
    "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -2.31
+   "pl_pct": -2.42
   },
   "IEF": {
    "points": [
-    {
-     "t": "2026-12-28T17:15:00Z",
-     "c": 90.69
-    },
     {
      "t": "2026-12-28T17:30:00Z",
      "c": 90.665
@@ -7928,19 +7930,15 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-30T17:00:00Z",
-     "c": 90.63
+     "c": 90.605
     }
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -0.15
+   "pl_pct": -0.21
   },
   "SGOV": {
    "points": [
-    {
-     "t": "2026-12-28T17:15:00Z",
-     "c": 100.38
-    },
     {
      "t": "2026-12-28T17:30:00Z",
      "c": 100.375
@@ -8120,14 +8118,10 @@ window.TRADING_DATA = {
    ],
    "entree": 100.3068,
    "stop": 93.27,
-   "pl_pct": 0.09
+   "pl_pct": 0.1
   },
   "SPY": {
    "points": [
-    {
-     "t": "2026-12-28T17:15:00Z",
-     "c": 737.36
-    },
     {
      "t": "2026-12-28T17:30:00Z",
      "c": 737.16
@@ -8342,12 +8336,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-30T17:00:00Z",
-     "c": 731.46
+     "c": 731.43
+    },
+    {
+     "t": "2026-12-30T17:15:00Z",
+     "c": 731.83
     }
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 3.98
+   "pl_pct": 4.01
   }
  },
  "decisions": [
@@ -10649,15 +10647,6 @@ window.TRADING_DATA = {
  },
  "veille": [
   {
-   "t": "2026-12-18T15:40:46.959786+00:00",
-   "haiku": null,
-   "sonnet": {
-    "reveil": false,
-    "raison": "Aucune consigne du comité n'est remplie : ALKS est à 68,98 $ (seuil 72 $), CTAS reste très au-dessus de 218,3 $, et l'incident Cybercab de TSLA n'a pas de suite réglementaire. Aucune position ne bouge de façon anormale (KMX +3,4 % depuis l'entrée, sur un relèvement déjà connu du comité). Les titres cybersécurité (+8 % sur le jour, +4 à +6 % depuis l'ouverture) n'ont que des relèvements d'objectif comme catalyseur, ce qui est insuffisant. BB n'a pas de catalyseur clair (objectif RBC à 11 $ sous le cours). MU, en baisse, n'est pas porté. Pas de résultat imminent."
-   },
-   "note": "ronde horaire"
-  },
-  {
    "t": "2026-12-18T15:55:57.381554+00:00",
    "haiku": {
     "suspect": true,
@@ -12808,6 +12797,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "Aucune position du portefeuille ne bouge de ±3 % (SPY -0,64 %, GLD -0,6 %, BTC +1,31 %), aucun résultat imminent ni consigne du comité. CYPH (+25,8 %) n'a pas de catalyseur frais : le split inversé date du 9/12 et la news Zcash du 16/12, déjà vus lors du pic du 29/12. USAR n'est pas en portefeuille."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-30T17:25:41.692100+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "Titres suivis en mouvement de plus de 5% : CYPH (+27,6%) et USAR (-9,0%). Opportunités scanner avec raison identifiable : CYPH, RBRK (+11,6%, note Morgan Stanley), OKTA (+8,6%, initiation BofA)."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position ne bouge de ±3 % depuis la dernière réunion, il y a 195 min : SPY -0,61 %, GLD -0,7 %, BTC +1,14 % sur 24 h, très loin du seuil crypto de 10 %. CYPH (+18 % depuis l'ouverture) n'a aucune news du jour : la dernière date du 16/12, et un cas identique du 29/12 est déjà en mémoire. RBRK et OKTA reposent sur des notes d'analystes anciennes (17 et 24/12) et ont déjà fait leur mouvement. Aucun résultat imminent, aucune consigne du comité remplie."
    },
    "note": ""
   }
