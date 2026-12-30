@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-30T14:25:27.009955+00:00",
+ "genere_le": "2026-12-30T14:25:59.153699+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,7 +93,7 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10263.22,
+ "equity": 10262.97,
  "cash": 2090.23,
  "positions": [
   {
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 324.3896,
-   "valeur": 973.1688,
-   "pl_usd": -16.691199,
-   "pl_pct": -1.69,
+   "prix_actuel": 324.4,
+   "valeur": 973.2,
+   "pl_usd": -16.659999,
+   "pl_pct": -1.68,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -134,10 +134,10 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.4083,
-   "valeur": 2510.2075,
-   "pl_usd": 2.5375,
-   "pl_pct": 0.1,
+   "prix_actuel": 100.4003,
+   "valeur": 2510.0075,
+   "pl_usd": 2.3375,
+   "pl_pct": 0.09,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
   },
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 736.86,
-   "valeur": 2947.44,
-   "pl_usd": 133.53,
-   "pl_pct": 4.75,
+   "prix_actuel": 736.828,
+   "valeur": 2947.312,
+   "pl_usd": 133.402,
+   "pl_pct": 4.74,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2514,6 +2514,12 @@ window.TRADING_DATA = {
   {
    "t": "2026-12-30T14:25:26.999001+00:00",
    "portefeuille": 10263.22,
+   "benchmark": 10677.24,
+   "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2026-12-30T14:25:59.138445+00:00",
+   "portefeuille": 10262.97,
    "benchmark": 10677.24,
    "note": "garde crypto hors séance"
   }
@@ -7634,7 +7640,7 @@ window.TRADING_DATA = {
    ],
    "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -1.69
+   "pl_pct": -1.68
   },
   "IEF": {
    "points": [
@@ -8068,7 +8074,7 @@ window.TRADING_DATA = {
    ],
    "entree": 100.3068,
    "stop": 93.27,
-   "pl_pct": 0.1
+   "pl_pct": 0.09
   },
   "SPY": {
    "points": [
@@ -8295,7 +8301,7 @@ window.TRADING_DATA = {
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 4.75
+   "pl_pct": 4.74
   }
  },
  "decisions": [
