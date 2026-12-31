@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-31T20:24:52.145118+00:00",
+ "genere_le": "2026-12-31T20:25:40.101478+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,7 +93,7 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10208.1,
+ "equity": 10208.53,
  "cash": 2090.23,
  "positions": [
   {
@@ -112,10 +112,10 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 327.43,
-   "valeur": 982.29,
-   "pl_usd": -7.569999,
-   "pl_pct": -0.77,
+   "prix_actuel": 327.469,
+   "valeur": 982.407,
+   "pl_usd": -7.452999,
+   "pl_pct": -0.75,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
   },
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 89.71,
-   "valeur": 1435.36,
-   "pl_usd": -16.74,
-   "pl_pct": -1.15,
+   "prix_actuel": 89.705,
+   "valeur": 1435.28,
+   "pl_usd": -16.82,
+   "pl_pct": -1.16,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -134,9 +134,9 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.4577,
-   "valeur": 2511.4425,
-   "pl_usd": 3.7725,
+   "prix_actuel": 100.4561,
+   "valeur": 2511.4025,
+   "pl_usd": 3.7325,
    "pl_pct": 0.15,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 723.09,
-   "valeur": 2892.36,
-   "pl_usd": 78.45,
-   "pl_pct": 2.79,
+   "prix_actuel": 723.2,
+   "valeur": 2892.8,
+   "pl_usd": 78.89,
+   "pl_pct": 2.8,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2917,6 +2917,12 @@ window.TRADING_DATA = {
    "t": "2026-12-31T20:19:36.802402+00:00",
    "portefeuille": 10208.1,
    "benchmark": 10488.45
+  },
+  {
+   "t": "2026-12-31T20:25:40.092985+00:00",
+   "portefeuille": 10208.53,
+   "benchmark": 10490.05,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -4588,7 +4594,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10026.99,
+   "equity": 10026.72,
    "cash": 4090.93,
    "n_positions": 6,
    "positions": [
@@ -4636,10 +4642,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-21T20:55:31.285572+00:00",
-     "equity": 10328.1
-    },
     {
      "t": "2026-12-22T14:16:14.144374+00:00",
      "equity": 10315.57
@@ -5435,6 +5437,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-31T20:24:51.277614+00:00",
      "equity": 10026.99
+    },
+    {
+     "t": "2026-12-31T20:25:28.874119+00:00",
+     "equity": 10026.72
     }
    ]
   },
@@ -5444,10 +5450,6 @@ window.TRADING_DATA = {
    "n_positions": 0,
    "positions": [],
    "history": [
-    {
-     "t": "2026-12-21T20:55:31.285659+00:00",
-     "equity": 10351.08
-    },
     {
      "t": "2026-12-22T14:16:14.144456+00:00",
      "equity": 10323.19
@@ -6243,11 +6245,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-31T20:24:51.277668+00:00",
      "equity": 10480.31
+    },
+    {
+     "t": "2026-12-31T20:25:28.874168+00:00",
+     "equity": 10480.31
     }
    ]
   },
   "temoin": {
-   "equity": 10122.72,
+   "equity": 10123.05,
    "cash": 4137.72,
    "n_positions": 6,
    "positions": [
@@ -6295,10 +6301,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-21T20:55:31.285738+00:00",
-     "equity": 10278.16
-    },
     {
      "t": "2026-12-22T14:16:14.144483+00:00",
      "equity": 10261.41
@@ -7094,6 +7096,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-31T20:24:51.277678+00:00",
      "equity": 10122.72
+    },
+    {
+     "t": "2026-12-31T20:25:28.874176+00:00",
+     "equity": 10123.05
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -7868,7 +7874,7 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-31T20:15:00Z",
-     "c": 49243.4885
+     "c": 49240.4345
     }
    ],
    "entree": 50340.2,
@@ -8091,12 +8097,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-31T20:15:00Z",
-     "c": 327.57
+     "c": 327.5
     }
    ],
    "entree": 329.953333,
    "stop": 308.72,
-   "pl_pct": -0.77
+   "pl_pct": -0.75
   },
   "IEF": {
    "points": [
@@ -8331,7 +8337,7 @@ window.TRADING_DATA = {
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -1.15
+   "pl_pct": -1.16
   },
   "SGOV": {
    "points": [
@@ -8684,12 +8690,12 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-31T20:15:00Z",
-     "c": 723.37
+     "c": 722.99
     }
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 2.79
+   "pl_pct": 2.8
   }
  },
  "decisions": [
@@ -10993,12 +10999,6 @@ window.TRADING_DATA = {
  },
  "veille": [
   {
-   "t": "2026-12-21T17:55:32.036745+00:00",
-   "haiku": null,
-   "sonnet": null,
-   "note": "plafond de réunions d'urgence atteint pour aujourd'hui"
-  },
-  {
    "t": "2026-12-21T18:10:36.829477+00:00",
    "haiku": null,
    "sonnet": null,
@@ -13206,6 +13206,18 @@ window.TRADING_DATA = {
    "sonnet": {
     "reveil": false,
     "raison": "Aucune position ne bouge de ±3 % depuis la dernière réunion (SPY -1,01 %, BTC -1,6 %, GLD, IEF et SGOV stables), aucun résultat imminent et aucune consigne du comité. FCX (+13 %, tarif sur le cuivre) a fait son mouvement avant l'ouverture : +1,56 % seulement depuis l'ouverture, le gain n'est plus accessible. Les autres candidats (WNW, JEM, DFLI, TGB) n'ont pas de catalyseur exploitable ou ont déjà fini leur mouvement."
+   },
+   "note": ""
+  },
+  {
+   "t": "2026-12-31T20:25:39.481877+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "Candidat scanner FCX +13,3% avec raison identifiée (tarif 15% cuivre raffiné) ; titre suivi OLN +6,1% sur la journée ; CVLT visé par une annonce d'enquête."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position ne bouge de ±3 % (SPY -0,89 %, GLD +1,62 %, BTC -1,41 %), pas de résultats imminents, aucune consigne du comité. FCX +13,3 % (tarif cuivre) ne vaut que +1,74 % depuis l'ouverture : le gain s'est fait pendant la nuit et n'est plus accessible. La réunion date de 6 minutes. OLN et CVLT sont suivis mais non portés, sans news majeure."
    },
    "note": ""
   }
