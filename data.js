@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2026-12-31T17:40:39.701680+00:00",
+ "genere_le": "2026-12-31T17:55:41.925997+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10193.84,
+ "equity": 10192.08,
  "cash": 2090.23,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 49128.4,
-   "valeur": 295.661344,
-   "pl_usd": -7.292776,
-   "pl_pct": -2.41,
+   "prix_actuel": 49020.474,
+   "valeur": 295.01183,
+   "pl_usd": -7.94229,
+   "pl_pct": -2.62,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -112,9 +112,9 @@ window.TRADING_DATA = {
    "symbol": "GLD",
    "qty": 3.0,
    "prix_entree": 329.953333,
-   "prix_actuel": 327.16,
-   "valeur": 981.48,
-   "pl_usd": -8.379999,
+   "prix_actuel": 327.14,
+   "valeur": 981.42,
+   "pl_usd": -8.439999,
    "pl_pct": -0.85,
    "ouverte_le": "2026-12-16T17:22:44.561939+00:00",
    "prolongations": 0
@@ -123,10 +123,10 @@ window.TRADING_DATA = {
    "symbol": "IEF",
    "qty": 16.0,
    "prix_entree": 90.75625,
-   "prix_actuel": 89.81,
-   "valeur": 1436.96,
-   "pl_usd": -15.14,
-   "pl_pct": -1.04,
+   "prix_actuel": 89.7912,
+   "valeur": 1436.6592,
+   "pl_usd": -15.4408,
+   "pl_pct": -1.06,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
   },
@@ -134,10 +134,10 @@ window.TRADING_DATA = {
    "symbol": "SGOV",
    "qty": 25.0,
    "prix_entree": 100.3068,
-   "prix_actuel": 100.45,
-   "valeur": 2511.25,
-   "pl_usd": 3.58,
-   "pl_pct": 0.14,
+   "prix_actuel": 100.44,
+   "valeur": 2511.0,
+   "pl_usd": 3.33,
+   "pl_pct": 0.13,
    "ouverte_le": "2026-12-18T17:46:18.309121+00:00",
    "prolongations": 0
   },
@@ -145,10 +145,10 @@ window.TRADING_DATA = {
    "symbol": "SPY",
    "qty": 4.0,
    "prix_entree": 703.4775,
-   "prix_actuel": 719.57,
-   "valeur": 2878.28,
-   "pl_usd": 64.37,
-   "pl_pct": 2.29,
+   "prix_actuel": 719.47,
+   "valeur": 2877.88,
+   "pl_usd": 63.97,
+   "pl_pct": 2.27,
    "ouverte_le": "2026-12-16T17:22:36.972500+00:00",
    "prolongations": 0
   }
@@ -2852,6 +2852,12 @@ window.TRADING_DATA = {
    "portefeuille": 10193.84,
    "benchmark": 10437.18,
    "note": "garde"
+  },
+  {
+   "t": "2026-12-31T17:55:41.915411+00:00",
+   "portefeuille": 10192.08,
+   "benchmark": 10435.44,
+   "note": "garde"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -4514,7 +4520,7 @@ window.TRADING_DATA = {
  },
  "fantomes": {
   "claude": {
-   "equity": 10009.01,
+   "equity": 9997.68,
    "cash": 4090.93,
    "n_positions": 6,
    "positions": [
@@ -4562,10 +4568,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-21T18:25:30.741514+00:00",
-     "equity": 10323.34
-    },
     {
      "t": "2026-12-21T18:40:36.606836+00:00",
      "equity": 10324.82
@@ -5361,6 +5363,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-31T17:40:31.530891+00:00",
      "equity": 10009.01
+    },
+    {
+     "t": "2026-12-31T17:55:27.136265+00:00",
+     "equity": 9997.68
     }
    ]
   },
@@ -5370,10 +5376,6 @@ window.TRADING_DATA = {
    "n_positions": 0,
    "positions": [],
    "history": [
-    {
-     "t": "2026-12-21T18:25:30.741588+00:00",
-     "equity": 10362.34
-    },
     {
      "t": "2026-12-21T18:40:36.606901+00:00",
      "equity": 10363.91
@@ -6169,11 +6171,15 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-31T17:40:31.530935+00:00",
      "equity": 10480.31
+    },
+    {
+     "t": "2026-12-31T17:55:27.136321+00:00",
+     "equity": 10480.31
     }
    ]
   },
   "temoin": {
-   "equity": 10090.3,
+   "equity": 10081.88,
    "cash": 4137.72,
    "n_positions": 6,
    "positions": [
@@ -6221,10 +6227,6 @@ window.TRADING_DATA = {
     }
    ],
    "history": [
-    {
-     "t": "2026-12-21T18:25:30.741626+00:00",
-     "equity": 10281.29
-    },
     {
      "t": "2026-12-21T18:40:36.606941+00:00",
      "equity": 10268.93
@@ -7020,6 +7022,10 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-31T17:40:31.530945+00:00",
      "equity": 10090.3
+    },
+    {
+     "t": "2026-12-31T17:55:27.136331+00:00",
+     "equity": 10081.88
     }
    ],
    "depuis": "2026-12-16T17:40:31.816109+00:00"
@@ -7028,10 +7034,6 @@ window.TRADING_DATA = {
  "graphes_positions": {
   "BTC/USD": {
    "points": [
-    {
-     "t": "2026-12-29T17:45:00Z",
-     "c": 48000.854
-    },
     {
      "t": "2026-12-29T18:00:00Z",
      "c": 47901.709
@@ -7794,19 +7796,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-31T17:30:00Z",
-     "c": 49192.44
+     "c": 49167.34
+    },
+    {
+     "t": "2026-12-31T17:45:00Z",
+     "c": 48999.929
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -2.41
+   "pl_pct": -2.62
   },
   "GLD": {
    "points": [
-    {
-     "t": "2026-12-29T17:45:00Z",
-     "c": 325.04
-    },
     {
      "t": "2026-12-29T18:00:00Z",
      "c": 325.21
@@ -8017,6 +8019,10 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-31T17:30:00Z",
+     "c": 327.12
+    },
+    {
+     "t": "2026-12-31T17:45:00Z",
      "c": 327.26
     }
    ],
@@ -8026,10 +8032,6 @@ window.TRADING_DATA = {
   },
   "IEF": {
    "points": [
-    {
-     "t": "2026-12-29T17:45:00Z",
-     "c": 90.54
-    },
     {
      "t": "2026-12-29T18:00:00Z",
      "c": 90.49
@@ -8252,19 +8254,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-31T17:30:00Z",
-     "c": 89.81
+     "c": 89.825
+    },
+    {
+     "t": "2026-12-31T17:45:00Z",
+     "c": 89.8
     }
    ],
    "entree": 90.75625,
    "stop": 84.37,
-   "pl_pct": -1.04
+   "pl_pct": -1.06
   },
   "SGOV": {
    "points": [
-    {
-     "t": "2026-12-29T17:45:00Z",
-     "c": 100.39
-    },
     {
      "t": "2026-12-29T18:00:00Z",
      "c": 100.39
@@ -8384,18 +8386,18 @@ window.TRADING_DATA = {
     {
      "t": "2026-12-31T17:30:00Z",
      "c": 100.45
+    },
+    {
+     "t": "2026-12-31T17:45:00Z",
+     "c": 100.45
     }
    ],
    "entree": 100.3068,
    "stop": 93.27,
-   "pl_pct": 0.14
+   "pl_pct": 0.13
   },
   "SPY": {
    "points": [
-    {
-     "t": "2026-12-29T17:45:00Z",
-     "c": 735.99
-    },
     {
      "t": "2026-12-29T18:00:00Z",
      "c": 735.74
@@ -8618,12 +8620,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2026-12-31T17:30:00Z",
-     "c": 719.59
+     "c": 719.01
+    },
+    {
+     "t": "2026-12-31T17:45:00Z",
+     "c": 719.1
     }
    ],
    "entree": 703.4775,
    "stop": 644.37,
-   "pl_pct": 2.29
+   "pl_pct": 2.27
   }
  },
  "decisions": [
@@ -10832,12 +10838,6 @@ window.TRADING_DATA = {
  },
  "veille": [
   {
-   "t": "2026-12-21T15:25:33.257265+00:00",
-   "haiku": null,
-   "sonnet": null,
-   "note": "plafond de réunions d'urgence atteint pour aujourd'hui"
-  },
-  {
    "t": "2026-12-21T15:40:33.409099+00:00",
    "haiku": null,
    "sonnet": null,
@@ -12993,6 +12993,18 @@ window.TRADING_DATA = {
     "raison": "La réunion date de 9 minutes. Aucune position ne bouge de ±3% (SPY -1,37% sur le jour, BTC -1,56%, bien au-dessus des filets), et aucun résultat n'est imminent. FCX et IE ont fait leur mouvement cuivre/tarifs avant l'ouverture (+1,1% et +3,6% depuis l'ouverture), donc le gain n'est plus accessible. WNW et JLHL n'ont aucune news qui explique leur envolée."
    },
    "note": "ronde horaire"
+  },
+  {
+   "t": "2026-12-31T17:55:40.866837+00:00",
+   "haiku": {
+    "suspect": true,
+    "raison": "SCCO +5,04 % sur le jour (titre suivi, seuil ±5 % atteint). Opportunités scanner : FCX +12,5 % et IE +18,8 % avec une raison identifiable (droits de douane sur le cuivre), DFLI +28 % (décision de justice)."
+   },
+   "sonnet": {
+    "reveil": false,
+    "raison": "Aucune position ne bouge de ±3 % (SPY -1,39 %, GLD +1,55 %, BTC -1,85 %) et aucun résultat imminent. Les mouvements du cuivre (FCX, IE, SCCO) se sont faits avant l'ouverture : depuis l'ouverture ils sont à +1,03 %, +3,63 % et -1,05 %, donc le gain n'est plus accessible. DFLI est à -7 % depuis l'ouverture, et WNW, JLHL et TGB n'ont aucune cause identifiée. La dernière réunion date de 24 minutes."
+   },
+   "note": ""
   }
  ],
  "autopsies": [
