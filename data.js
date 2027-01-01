@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2027-01-01T19:40:31.169986+00:00",
+ "genere_le": "2027-01-01T19:55:28.920900+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10205.42,
+ "equity": 10205.14,
  "cash": 2090.23,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 49100.0,
-   "valeur": 295.490429,
-   "pl_usd": -7.463691,
-   "pl_pct": -2.46,
+   "prix_actuel": 49053.945,
+   "valeur": 295.213263,
+   "pl_usd": -7.740857,
+   "pl_pct": -2.56,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -3143,6 +3143,12 @@ window.TRADING_DATA = {
   {
    "t": "2027-01-01T19:40:31.151798+00:00",
    "portefeuille": 10205.42,
+   "benchmark": 10467.93,
+   "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2027-01-01T19:55:28.909188+00:00",
+   "portefeuille": 10205.14,
    "benchmark": 10467.93,
    "note": "garde crypto hors séance"
   }
@@ -7291,10 +7297,6 @@ window.TRADING_DATA = {
   "BTC/USD": {
    "points": [
     {
-     "t": "2026-12-30T19:45:00Z",
-     "c": 48354.37
-    },
-    {
      "t": "2026-12-30T20:00:00Z",
      "c": 48363.03
     },
@@ -8056,19 +8058,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2027-01-01T19:30:00Z",
-     "c": 49086.814
+     "c": 49079.218
+    },
+    {
+     "t": "2027-01-01T19:45:00Z",
+     "c": 49015.8955
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -2.46
+   "pl_pct": -2.56
   },
   "GLD": {
    "points": [
-    {
-     "t": "2026-12-30T19:45:00Z",
-     "c": 322.245
-    },
     {
      "t": "2026-12-30T20:00:00Z",
      "c": 321.91
@@ -8200,10 +8202,6 @@ window.TRADING_DATA = {
   },
   "IEF": {
    "points": [
-    {
-     "t": "2026-12-30T19:45:00Z",
-     "c": 90.595
-    },
     {
      "t": "2026-12-30T20:00:00Z",
      "c": 90.585
@@ -8438,10 +8436,6 @@ window.TRADING_DATA = {
   },
   "SPY": {
    "points": [
-    {
-     "t": "2026-12-30T19:45:00Z",
-     "c": 728.32
-    },
     {
      "t": "2026-12-30T20:00:00Z",
      "c": 727.81
