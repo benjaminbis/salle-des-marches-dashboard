@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2027-01-01T21:28:10.706534+00:00",
+ "genere_le": "2027-01-01T21:39:25.576052+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10198.25,
+ "equity": 10198.12,
  "cash": 2090.23,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 47908.8,
-   "valeur": 288.321626,
-   "pl_usd": -14.632494,
-   "pl_pct": -4.83,
+   "prix_actuel": 47887.4,
+   "valeur": 288.192838,
+   "pl_usd": -14.761282,
+   "pl_pct": -4.87,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -3197,6 +3197,12 @@ window.TRADING_DATA = {
   {
    "t": "2027-01-01T21:28:10.655232+00:00",
    "portefeuille": 10198.25,
+   "benchmark": 10467.93,
+   "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2027-01-01T21:39:25.566058+00:00",
+   "portefeuille": 10198.12,
    "benchmark": 10467.93,
    "note": "garde crypto hors séance"
   }
@@ -7325,10 +7331,6 @@ window.TRADING_DATA = {
   "BTC/USD": {
    "points": [
     {
-     "t": "2026-12-30T21:30:00Z",
-     "c": 48965.53
-    },
-    {
      "t": "2026-12-30T21:45:00Z",
      "c": 48817.4585
     },
@@ -8090,12 +8092,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2027-01-01T21:15:00Z",
-     "c": 47834.655
+     "c": 47871.735
+    },
+    {
+     "t": "2027-01-01T21:30:00Z",
+     "c": 47968.492
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -4.83
+   "pl_pct": -4.87
   },
   "GLD": {
    "points": [
@@ -8342,10 +8348,6 @@ window.TRADING_DATA = {
   "SGOV": {
    "points": [
     {
-     "t": "2026-12-30T21:30:00Z",
-     "c": 100.41
-    },
-    {
      "t": "2026-12-31T16:30:00Z",
      "c": 100.45
     },
@@ -8416,10 +8418,6 @@ window.TRADING_DATA = {
   },
   "SPY": {
    "points": [
-    {
-     "t": "2026-12-30T21:30:00Z",
-     "c": 729.65
-    },
     {
      "t": "2026-12-31T13:45:00Z",
      "c": 727.34
