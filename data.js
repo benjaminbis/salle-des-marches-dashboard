@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2027-01-01T16:25:30.560851+00:00",
+ "genere_le": "2027-01-01T16:40:32.097042+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10205.29,
+ "equity": 10205.02,
  "cash": 2090.23,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 49078.77,
-   "valeur": 295.362663,
-   "pl_usd": -7.591457,
-   "pl_pct": -2.51,
+   "prix_actuel": 49033.0,
+   "valeur": 295.087213,
+   "pl_usd": -7.866907,
+   "pl_pct": -2.6,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -3071,6 +3071,12 @@ window.TRADING_DATA = {
   {
    "t": "2027-01-01T16:25:30.551896+00:00",
    "portefeuille": 10205.29,
+   "benchmark": 10467.93,
+   "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2027-01-01T16:40:32.085636+00:00",
+   "portefeuille": 10205.02,
    "benchmark": 10467.93,
    "note": "garde crypto hors séance"
   }
@@ -7219,10 +7225,6 @@ window.TRADING_DATA = {
   "BTC/USD": {
    "points": [
     {
-     "t": "2026-12-30T16:30:00Z",
-     "c": 48689.7
-    },
-    {
      "t": "2026-12-30T16:45:00Z",
      "c": 48636.15
     },
@@ -7984,19 +7986,19 @@ window.TRADING_DATA = {
     },
     {
      "t": "2027-01-01T16:15:00Z",
-     "c": 49117.305
+     "c": 49116.22
+    },
+    {
+     "t": "2027-01-01T16:30:00Z",
+     "c": 49009.175
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -2.51
+   "pl_pct": -2.6
   },
   "GLD": {
    "points": [
-    {
-     "t": "2026-12-30T16:30:00Z",
-     "c": 322.805
-    },
     {
      "t": "2026-12-30T16:45:00Z",
      "c": 322.32
@@ -8180,10 +8182,6 @@ window.TRADING_DATA = {
   },
   "IEF": {
    "points": [
-    {
-     "t": "2026-12-30T16:30:00Z",
-     "c": 90.58
-    },
     {
      "t": "2026-12-30T16:45:00Z",
      "c": 90.57
@@ -8482,10 +8480,6 @@ window.TRADING_DATA = {
   },
   "SPY": {
    "points": [
-    {
-     "t": "2026-12-30T16:30:00Z",
-     "c": 731.73
-    },
     {
      "t": "2026-12-30T16:45:00Z",
      "c": 731.65
