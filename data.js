@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2027-01-01T21:10:40.865329+00:00",
+ "genere_le": "2027-01-01T21:18:32.812794+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10200.61,
+ "equity": 10198.68,
  "cash": 2090.23,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 48300.0,
-   "valeur": 290.675921,
-   "pl_usd": -12.278199,
-   "pl_pct": -4.05,
+   "prix_actuel": 47980.295566502,
+   "valeur": 288.751896,
+   "pl_usd": -14.202224,
+   "pl_pct": -4.69,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -3181,6 +3181,12 @@ window.TRADING_DATA = {
    "portefeuille": 10200.61,
    "benchmark": 10467.93,
    "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2027-01-01T21:18:32.805640+00:00",
+   "portefeuille": 10198.68,
+   "benchmark": 10467.93,
+   "note": "garde crypto hors séance"
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -3689,26 +3695,6 @@ window.TRADING_DATA = {
   }
  ],
  "lecons": [
-  {
-   "t": "2026-12-17T21:17:08.918595+00:00",
-   "de": "gpt",
-   "lecon": "Une reprise de presse ne crée pas une première séance de réaction : MRK avait publié sa phase 3 le 16/12 à 13h02 UTC, avant l'article de 21h01. L'achat du lendemain perd 0,58 % contre +2,01 % pour le SPY. Rechercher le premier communiqué portant exactement le même résultat."
-  },
-  {
-   "t": "2026-12-17T21:17:08.918614+00:00",
-   "de": "gpt",
-   "lecon": "Ne pas confondre rejet intrajournalier et cassure définitivement invalidée : CTRI vendue en intention à 24,115 $ sous 24,18 $ a ensuite repris le seuil et atteint 24,78 $. Distinguer alerte en séance, invalidation en clôture et stop calculé depuis le sommet."
-  },
-  {
-   "t": "2026-12-17T21:17:08.918617+00:00",
-   "de": "gpt",
-   "lecon": "Mesurer le marché séparément de la conviction : 84 % de hausses sur 37 prévisions contre 50 % annoncés par Claude et 52 % par GPT ; HAE gagne 1,26 % mais perd 1,86 point face au marché. Un gain absolu ne valide pas la sélection."
-  },
-  {
-   "t": "2026-12-17T21:17:08.918620+00:00",
-   "de": "gpt",
-   "lecon": "La sélectivité de la garde doit porter sur l'examen, pas seulement sur la présence d'une news : OCC offrait +12 % sur objectif, BMNR +5,73 % en conservation et MRVL +4,91 %, mais PPCB aurait déclenché −7 %. Vérifier calendrier et force simultanée des pairs avant d'écarter un mouvement collectif."
-  },
   {
    "t": "2026-12-18T21:18:24.908035+00:00",
    "de": "gpt",
@@ -7327,10 +7313,6 @@ window.TRADING_DATA = {
   "BTC/USD": {
    "points": [
     {
-     "t": "2026-12-30T21:15:00Z",
-     "c": 48663.045
-    },
-    {
      "t": "2026-12-30T21:30:00Z",
      "c": 48965.53
     },
@@ -8092,12 +8074,16 @@ window.TRADING_DATA = {
     },
     {
      "t": "2027-01-01T21:00:00Z",
-     "c": 48329.624
+     "c": 48371.67
+    },
+    {
+     "t": "2027-01-01T21:15:00Z",
+     "c": 48087.982
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -4.05
+   "pl_pct": -4.69
   },
   "GLD": {
    "points": [
@@ -8418,10 +8404,6 @@ window.TRADING_DATA = {
   },
   "SPY": {
    "points": [
-    {
-     "t": "2026-12-30T21:15:00Z",
-     "c": 729.86
-    },
     {
      "t": "2026-12-30T21:30:00Z",
      "c": 729.65
