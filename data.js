@@ -1,5 +1,5 @@
 window.TRADING_DATA = {
- "genere_le": "2027-01-02T06:00:59.395782+00:00",
+ "genere_le": "2027-01-02T08:01:40.096100+00:00",
  "mode": "live",
  "config": {
   "risk_level": "equilibre",
@@ -93,17 +93,17 @@ window.TRADING_DATA = {
    }
   }
  },
- "equity": 10191.78,
- "cash": 2090.23,
+ "equity": 10193.82,
+ "cash": 1890.39,
  "positions": [
   {
    "symbol": "BTC/USD",
    "qty": 0.006018135,
    "prix_entree": 50340.2,
-   "prix_actuel": 46833.9,
-   "valeur": 281.852733,
-   "pl_usd": -21.101387,
-   "pl_pct": -6.97,
+   "prix_actuel": 46763.116,
+   "valeur": 281.426745,
+   "pl_usd": -21.527375,
+   "pl_pct": -7.11,
    "ouverte_le": "2026-12-25T12:01:37.459423+00:00",
    "prolongations": 0,
    "echeance_jours": 7
@@ -129,6 +129,18 @@ window.TRADING_DATA = {
    "pl_pct": -1.25,
    "ouverte_le": "2026-12-21T18:10:49.341520+00:00",
    "prolongations": 0
+  },
+  {
+   "symbol": "PEPE/USD",
+   "qty": 59153462.32179226,
+   "prix_entree": 3.37e-06,
+   "prix_actuel": 3.42e-06,
+   "valeur": 202.304841,
+   "pl_usd": 2.957673,
+   "pl_pct": 1.48,
+   "ouverte_le": "2027-01-02T08:01:39.751917+00:00",
+   "prolongations": 0,
+   "echeance_jours": 7
   },
   {
    "symbol": "SGOV",
@@ -3253,6 +3265,11 @@ window.TRADING_DATA = {
    "portefeuille": 10191.78,
    "benchmark": 10467.93,
    "note": "garde crypto hors séance"
+  },
+  {
+   "t": "2027-01-02T08:00:45.675812+00:00",
+   "portefeuille": 10193.82,
+   "benchmark": 10467.93
   }
  ],
  "benchmark_prix_initial": 689.42,
@@ -3706,6 +3723,15 @@ window.TRADING_DATA = {
    "n_rejetes": 1,
    "n_erreurs": 3,
    "equity": 10208.1
+  },
+  {
+   "id": "2027-01-02_0800",
+   "t": "2027-01-02T08:00:45.675812+00:00",
+   "president": "claude",
+   "n_executes": 1,
+   "n_rejetes": 0,
+   "n_erreurs": 0,
+   "equity": 10193.82
   }
  ],
  "incidents": [
@@ -4153,7 +4179,7 @@ window.TRADING_DATA = {
  "carnet_crypto": {
   "depuis": "2026-12-16",
   "tout_le_marche": {
-   "cas": 95,
+   "cas": 98,
    "mesures": 65,
    "moyenne_j1_pct": 2.1,
    "moyenne_j3_pct": 5.0,
@@ -4163,7 +4189,7 @@ window.TRADING_DATA = {
    "resultat_moyen_3j_avec_stop_pct": 7.6
   },
   "hors_alpaca": {
-   "cas": 94,
+   "cas": 97,
    "mesures": 64,
    "moyenne_j1_pct": 2.3,
    "moyenne_j3_pct": 5.1,
@@ -4183,6 +4209,39 @@ window.TRADING_DATA = {
    "resultat_moyen_3j_avec_stop_pct": -4.7
   },
   "dernieres": [
+   {
+    "id": "magma-finance",
+    "symbol": "MAGMA",
+    "nom": "Magma Finance",
+    "prix": 3.42,
+    "variation_24h_pct": 20.1,
+    "rang": 79,
+    "chez_alpaca": false,
+    "jour": "2027-01-02",
+    "t": "2027-01-02T08:00:45.675812+00:00"
+   },
+   {
+    "id": "memecore",
+    "symbol": "M",
+    "nom": "MemeCore",
+    "prix": 0.418039,
+    "variation_24h_pct": 27.3,
+    "rang": 62,
+    "chez_alpaca": false,
+    "jour": "2027-01-02",
+    "t": "2027-01-02T08:00:45.675812+00:00"
+   },
+   {
+    "id": "comedian",
+    "symbol": "BAN",
+    "nom": "Comedian",
+    "prix": 0.146333,
+    "variation_24h_pct": 45.7,
+    "rang": 172,
+    "chez_alpaca": false,
+    "jour": "2027-01-02",
+    "t": "2027-01-02T08:00:45.675812+00:00"
+   },
    {
     "id": "ritual",
     "symbol": "RITUAL",
@@ -4369,39 +4428,6 @@ window.TRADING_DATA = {
     "chez_alpaca": false,
     "jour": "2026-12-30",
     "t": "2026-12-30T17:31:12.377062+00:00"
-   },
-   {
-    "id": "comedian",
-    "symbol": "BAN",
-    "nom": "Comedian",
-    "prix": 0.097858,
-    "variation_24h_pct": 27.2,
-    "rang": 229,
-    "chez_alpaca": false,
-    "jour": "2026-12-30",
-    "t": "2026-12-30T17:31:12.377062+00:00"
-   },
-   {
-    "id": "zama",
-    "symbol": "ZAMA",
-    "nom": "Zama",
-    "prix": 0.03561109,
-    "variation_24h_pct": 21.0,
-    "rang": 248,
-    "chez_alpaca": false,
-    "jour": "2026-12-30",
-    "t": "2026-12-30T14:10:34.500200+00:00"
-   },
-   {
-    "id": "cow-protocol",
-    "symbol": "COW",
-    "nom": "CoW Protocol",
-    "prix": 0.133438,
-    "variation_24h_pct": 22.1,
-    "rang": 281,
-    "chez_alpaca": false,
-    "jour": "2026-12-30",
-    "t": "2026-12-30T14:10:34.500200+00:00"
    }
   ]
  },
@@ -4430,12 +4456,12 @@ window.TRADING_DATA = {
  "score": {
   "stats": {
    "claude": {
-    "propositions_adoptees": 15,
+    "propositions_adoptees": 16,
     "trades_clos": 13,
     "trades_gagnes": 9,
     "pl_usd_attribue": 161.82,
     "vetos_poses": 1,
-    "cycles_presides": 31,
+    "cycles_presides": 32,
     "taux_reussite_pct": 69.2
    },
    "gpt": {
@@ -4513,6 +4539,19 @@ window.TRADING_DATA = {
     "categorie": "autre",
     "confiance": null,
     "consigne_garde": null
+   },
+   {
+    "symbol": "PEPE/USD",
+    "qty": 59153462.32179226,
+    "prix_entree": 0.0,
+    "backers": [
+     "claude"
+    ],
+    "stop_price": 2.965e-06,
+    "cycle_entree": "2027-01-02_0800",
+    "t_entree": "2027-01-02T08:01:39.752296+00:00",
+    "categorie": "autre",
+    "confiance": null
    }
   ],
   "derniers_trades": [
@@ -7379,38 +7418,6 @@ window.TRADING_DATA = {
   "BTC/USD": {
    "points": [
     {
-     "t": "2026-12-31T06:15:00Z",
-     "c": 51137.255
-    },
-    {
-     "t": "2026-12-31T06:30:00Z",
-     "c": 51115.0465
-    },
-    {
-     "t": "2026-12-31T06:45:00Z",
-     "c": 50914.9655
-    },
-    {
-     "t": "2026-12-31T07:00:00Z",
-     "c": 50836.88
-    },
-    {
-     "t": "2026-12-31T07:15:00Z",
-     "c": 51057.785
-    },
-    {
-     "t": "2026-12-31T07:30:00Z",
-     "c": 51249.6
-    },
-    {
-     "t": "2026-12-31T07:45:00Z",
-     "c": 51207.25
-    },
-    {
-     "t": "2026-12-31T08:00:00Z",
-     "c": 51019.67
-    },
-    {
      "t": "2026-12-31T08:15:00Z",
      "c": 51098.8
     },
@@ -8141,11 +8148,47 @@ window.TRADING_DATA = {
     {
      "t": "2027-01-02T05:45:00Z",
      "c": 46813.01
+    },
+    {
+     "t": "2027-01-02T06:00:00Z",
+     "c": 46952.905
+    },
+    {
+     "t": "2027-01-02T06:15:00Z",
+     "c": 46929.976
+    },
+    {
+     "t": "2027-01-02T06:30:00Z",
+     "c": 46827.4775
+    },
+    {
+     "t": "2027-01-02T06:45:00Z",
+     "c": 46860.19
+    },
+    {
+     "t": "2027-01-02T07:00:00Z",
+     "c": 46933.4
+    },
+    {
+     "t": "2027-01-02T07:15:00Z",
+     "c": 46916.65
+    },
+    {
+     "t": "2027-01-02T07:30:00Z",
+     "c": 46796.4715
+    },
+    {
+     "t": "2027-01-02T07:45:00Z",
+     "c": 46731.94
+    },
+    {
+     "t": "2027-01-02T08:00:00Z",
+     "c": 46722.8
     }
    ],
    "entree": 50340.2,
    "stop": 44299.376,
-   "pl_pct": -6.97
+   "pl_pct": -7.11
   },
   "GLD": {
    "points": [
@@ -8389,6 +8432,781 @@ window.TRADING_DATA = {
    "stop": 84.37,
    "pl_pct": -1.25
   },
+  "PEPE/USD": {
+   "points": [
+    {
+     "t": "2026-12-31T08:15:00Z",
+     "c": 3.89e-06
+    },
+    {
+     "t": "2026-12-31T08:30:00Z",
+     "c": 3.89e-06
+    },
+    {
+     "t": "2026-12-31T08:45:00Z",
+     "c": 3.89e-06
+    },
+    {
+     "t": "2026-12-31T09:00:00Z",
+     "c": 3.9e-06
+    },
+    {
+     "t": "2026-12-31T09:15:00Z",
+     "c": 3.88e-06
+    },
+    {
+     "t": "2026-12-31T09:30:00Z",
+     "c": 3.86e-06
+    },
+    {
+     "t": "2026-12-31T09:45:00Z",
+     "c": 3.87e-06
+    },
+    {
+     "t": "2026-12-31T10:00:00Z",
+     "c": 3.87e-06
+    },
+    {
+     "t": "2026-12-31T10:15:00Z",
+     "c": 3.86e-06
+    },
+    {
+     "t": "2026-12-31T10:30:00Z",
+     "c": 3.87e-06
+    },
+    {
+     "t": "2026-12-31T10:45:00Z",
+     "c": 3.87e-06
+    },
+    {
+     "t": "2026-12-31T11:00:00Z",
+     "c": 3.89e-06
+    },
+    {
+     "t": "2026-12-31T11:15:00Z",
+     "c": 3.88e-06
+    },
+    {
+     "t": "2026-12-31T11:30:00Z",
+     "c": 3.89e-06
+    },
+    {
+     "t": "2026-12-31T11:45:00Z",
+     "c": 3.885e-06
+    },
+    {
+     "t": "2026-12-31T12:00:00Z",
+     "c": 3.88e-06
+    },
+    {
+     "t": "2026-12-31T12:15:00Z",
+     "c": 3.88e-06
+    },
+    {
+     "t": "2026-12-31T12:30:00Z",
+     "c": 3.9e-06
+    },
+    {
+     "t": "2026-12-31T12:45:00Z",
+     "c": 3.92e-06
+    },
+    {
+     "t": "2026-12-31T13:00:00Z",
+     "c": 3.94e-06
+    },
+    {
+     "t": "2026-12-31T13:15:00Z",
+     "c": 3.93e-06
+    },
+    {
+     "t": "2026-12-31T13:30:00Z",
+     "c": 3.91e-06
+    },
+    {
+     "t": "2026-12-31T13:45:00Z",
+     "c": 3.915e-06
+    },
+    {
+     "t": "2026-12-31T14:00:00Z",
+     "c": 3.89e-06
+    },
+    {
+     "t": "2026-12-31T14:15:00Z",
+     "c": 3.88e-06
+    },
+    {
+     "t": "2026-12-31T14:30:00Z",
+     "c": 3.87e-06
+    },
+    {
+     "t": "2026-12-31T14:45:00Z",
+     "c": 3.8e-06
+    },
+    {
+     "t": "2026-12-31T15:00:00Z",
+     "c": 3.81e-06
+    },
+    {
+     "t": "2026-12-31T15:15:00Z",
+     "c": 3.82e-06
+    },
+    {
+     "t": "2026-12-31T15:30:00Z",
+     "c": 3.81e-06
+    },
+    {
+     "t": "2026-12-31T15:45:00Z",
+     "c": 3.77e-06
+    },
+    {
+     "t": "2026-12-31T16:00:00Z",
+     "c": 3.76e-06
+    },
+    {
+     "t": "2026-12-31T16:15:00Z",
+     "c": 3.74e-06
+    },
+    {
+     "t": "2026-12-31T16:30:00Z",
+     "c": 3.74e-06
+    },
+    {
+     "t": "2026-12-31T16:45:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2026-12-31T17:00:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2026-12-31T17:15:00Z",
+     "c": 3.735e-06
+    },
+    {
+     "t": "2026-12-31T17:30:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2026-12-31T17:45:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2026-12-31T18:00:00Z",
+     "c": 3.745e-06
+    },
+    {
+     "t": "2026-12-31T18:15:00Z",
+     "c": 3.74e-06
+    },
+    {
+     "t": "2026-12-31T18:30:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2026-12-31T18:45:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2026-12-31T19:00:00Z",
+     "c": 3.72e-06
+    },
+    {
+     "t": "2026-12-31T19:15:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2026-12-31T19:30:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2026-12-31T19:45:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2026-12-31T20:00:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2026-12-31T20:15:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2026-12-31T20:30:00Z",
+     "c": 3.7e-06
+    },
+    {
+     "t": "2026-12-31T20:45:00Z",
+     "c": 3.71e-06
+    },
+    {
+     "t": "2026-12-31T21:00:00Z",
+     "c": 3.705e-06
+    },
+    {
+     "t": "2026-12-31T21:15:00Z",
+     "c": 3.73e-06
+    },
+    {
+     "t": "2026-12-31T21:30:00Z",
+     "c": 3.735e-06
+    },
+    {
+     "t": "2026-12-31T21:45:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2026-12-31T22:00:00Z",
+     "c": 3.735e-06
+    },
+    {
+     "t": "2026-12-31T22:15:00Z",
+     "c": 3.735e-06
+    },
+    {
+     "t": "2026-12-31T22:30:00Z",
+     "c": 3.735e-06
+    },
+    {
+     "t": "2026-12-31T22:45:00Z",
+     "c": 3.73e-06
+    },
+    {
+     "t": "2026-12-31T23:00:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2026-12-31T23:15:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2026-12-31T23:30:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2026-12-31T23:45:00Z",
+     "c": 3.71e-06
+    },
+    {
+     "t": "2027-01-01T00:00:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2027-01-01T00:15:00Z",
+     "c": 3.72e-06
+    },
+    {
+     "t": "2027-01-01T00:30:00Z",
+     "c": 3.72e-06
+    },
+    {
+     "t": "2027-01-01T00:45:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2027-01-01T01:00:00Z",
+     "c": 3.72e-06
+    },
+    {
+     "t": "2027-01-01T01:15:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2027-01-01T01:30:00Z",
+     "c": 3.705e-06
+    },
+    {
+     "t": "2027-01-01T01:45:00Z",
+     "c": 3.71e-06
+    },
+    {
+     "t": "2027-01-01T02:00:00Z",
+     "c": 3.72e-06
+    },
+    {
+     "t": "2027-01-01T02:15:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2027-01-01T02:30:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2027-01-01T02:45:00Z",
+     "c": 3.73e-06
+    },
+    {
+     "t": "2027-01-01T03:00:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2027-01-01T03:15:00Z",
+     "c": 3.72e-06
+    },
+    {
+     "t": "2027-01-01T03:30:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2027-01-01T03:45:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2027-01-01T04:00:00Z",
+     "c": 3.72e-06
+    },
+    {
+     "t": "2027-01-01T04:15:00Z",
+     "c": 3.72e-06
+    },
+    {
+     "t": "2027-01-01T04:30:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2027-01-01T04:45:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2027-01-01T05:00:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2027-01-01T05:15:00Z",
+     "c": 3.72e-06
+    },
+    {
+     "t": "2027-01-01T05:30:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2027-01-01T05:45:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2027-01-01T06:00:00Z",
+     "c": 3.72e-06
+    },
+    {
+     "t": "2027-01-01T06:15:00Z",
+     "c": 3.73e-06
+    },
+    {
+     "t": "2027-01-01T06:30:00Z",
+     "c": 3.735e-06
+    },
+    {
+     "t": "2027-01-01T06:45:00Z",
+     "c": 3.745e-06
+    },
+    {
+     "t": "2027-01-01T07:00:00Z",
+     "c": 3.74e-06
+    },
+    {
+     "t": "2027-01-01T07:15:00Z",
+     "c": 3.74e-06
+    },
+    {
+     "t": "2027-01-01T07:30:00Z",
+     "c": 3.75e-06
+    },
+    {
+     "t": "2027-01-01T07:45:00Z",
+     "c": 3.75e-06
+    },
+    {
+     "t": "2027-01-01T08:00:00Z",
+     "c": 3.745e-06
+    },
+    {
+     "t": "2027-01-01T08:15:00Z",
+     "c": 3.745e-06
+    },
+    {
+     "t": "2027-01-01T08:30:00Z",
+     "c": 3.74e-06
+    },
+    {
+     "t": "2027-01-01T08:45:00Z",
+     "c": 3.745e-06
+    },
+    {
+     "t": "2027-01-01T09:00:00Z",
+     "c": 3.745e-06
+    },
+    {
+     "t": "2027-01-01T09:15:00Z",
+     "c": 3.76e-06
+    },
+    {
+     "t": "2027-01-01T09:30:00Z",
+     "c": 3.765e-06
+    },
+    {
+     "t": "2027-01-01T09:45:00Z",
+     "c": 3.755e-06
+    },
+    {
+     "t": "2027-01-01T10:00:00Z",
+     "c": 3.755e-06
+    },
+    {
+     "t": "2027-01-01T10:15:00Z",
+     "c": 3.755e-06
+    },
+    {
+     "t": "2027-01-01T10:30:00Z",
+     "c": 3.755e-06
+    },
+    {
+     "t": "2027-01-01T10:45:00Z",
+     "c": 3.74e-06
+    },
+    {
+     "t": "2027-01-01T11:00:00Z",
+     "c": 3.75e-06
+    },
+    {
+     "t": "2027-01-01T11:15:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2027-01-01T11:30:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2027-01-01T11:45:00Z",
+     "c": 3.725e-06
+    },
+    {
+     "t": "2027-01-01T12:00:00Z",
+     "c": 3.71e-06
+    },
+    {
+     "t": "2027-01-01T12:15:00Z",
+     "c": 3.685e-06
+    },
+    {
+     "t": "2027-01-01T12:30:00Z",
+     "c": 3.705e-06
+    },
+    {
+     "t": "2027-01-01T12:45:00Z",
+     "c": 3.7e-06
+    },
+    {
+     "t": "2027-01-01T13:00:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2027-01-01T13:15:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2027-01-01T13:30:00Z",
+     "c": 3.73e-06
+    },
+    {
+     "t": "2027-01-01T13:45:00Z",
+     "c": 3.73e-06
+    },
+    {
+     "t": "2027-01-01T14:00:00Z",
+     "c": 3.72e-06
+    },
+    {
+     "t": "2027-01-01T14:15:00Z",
+     "c": 3.71e-06
+    },
+    {
+     "t": "2027-01-01T14:30:00Z",
+     "c": 3.665e-06
+    },
+    {
+     "t": "2027-01-01T14:45:00Z",
+     "c": 3.665e-06
+    },
+    {
+     "t": "2027-01-01T15:00:00Z",
+     "c": 3.665e-06
+    },
+    {
+     "t": "2027-01-01T15:15:00Z",
+     "c": 3.655e-06
+    },
+    {
+     "t": "2027-01-01T15:30:00Z",
+     "c": 3.66e-06
+    },
+    {
+     "t": "2027-01-01T15:45:00Z",
+     "c": 3.655e-06
+    },
+    {
+     "t": "2027-01-01T16:00:00Z",
+     "c": 3.67e-06
+    },
+    {
+     "t": "2027-01-01T16:15:00Z",
+     "c": 3.685e-06
+    },
+    {
+     "t": "2027-01-01T16:30:00Z",
+     "c": 3.665e-06
+    },
+    {
+     "t": "2027-01-01T16:45:00Z",
+     "c": 3.675e-06
+    },
+    {
+     "t": "2027-01-01T17:00:00Z",
+     "c": 3.705e-06
+    },
+    {
+     "t": "2027-01-01T17:15:00Z",
+     "c": 3.715e-06
+    },
+    {
+     "t": "2027-01-01T17:30:00Z",
+     "c": 3.71e-06
+    },
+    {
+     "t": "2027-01-01T17:45:00Z",
+     "c": 3.695e-06
+    },
+    {
+     "t": "2027-01-01T18:00:00Z",
+     "c": 3.665e-06
+    },
+    {
+     "t": "2027-01-01T18:15:00Z",
+     "c": 3.665e-06
+    },
+    {
+     "t": "2027-01-01T18:30:00Z",
+     "c": 3.66e-06
+    },
+    {
+     "t": "2027-01-01T18:45:00Z",
+     "c": 3.655e-06
+    },
+    {
+     "t": "2027-01-01T19:00:00Z",
+     "c": 3.65e-06
+    },
+    {
+     "t": "2027-01-01T19:15:00Z",
+     "c": 3.66e-06
+    },
+    {
+     "t": "2027-01-01T19:30:00Z",
+     "c": 3.665e-06
+    },
+    {
+     "t": "2027-01-01T19:45:00Z",
+     "c": 3.655e-06
+    },
+    {
+     "t": "2027-01-01T20:00:00Z",
+     "c": 3.655e-06
+    },
+    {
+     "t": "2027-01-01T20:15:00Z",
+     "c": 3.64e-06
+    },
+    {
+     "t": "2027-01-01T20:30:00Z",
+     "c": 3.635e-06
+    },
+    {
+     "t": "2027-01-01T20:45:00Z",
+     "c": 3.64e-06
+    },
+    {
+     "t": "2027-01-01T21:00:00Z",
+     "c": 3.585e-06
+    },
+    {
+     "t": "2027-01-01T21:15:00Z",
+     "c": 3.555e-06
+    },
+    {
+     "t": "2027-01-01T21:30:00Z",
+     "c": 3.535e-06
+    },
+    {
+     "t": "2027-01-01T21:45:00Z",
+     "c": 3.545e-06
+    },
+    {
+     "t": "2027-01-01T22:00:00Z",
+     "c": 3.53e-06
+    },
+    {
+     "t": "2027-01-01T22:15:00Z",
+     "c": 3.535e-06
+    },
+    {
+     "t": "2027-01-01T22:30:00Z",
+     "c": 3.485e-06
+    },
+    {
+     "t": "2027-01-01T22:45:00Z",
+     "c": 3.495e-06
+    },
+    {
+     "t": "2027-01-01T23:00:00Z",
+     "c": 3.47e-06
+    },
+    {
+     "t": "2027-01-01T23:15:00Z",
+     "c": 3.47e-06
+    },
+    {
+     "t": "2027-01-01T23:30:00Z",
+     "c": 3.485e-06
+    },
+    {
+     "t": "2027-01-01T23:45:00Z",
+     "c": 3.485e-06
+    },
+    {
+     "t": "2027-01-02T00:00:00Z",
+     "c": 3.435e-06
+    },
+    {
+     "t": "2027-01-02T00:15:00Z",
+     "c": 3.445e-06
+    },
+    {
+     "t": "2027-01-02T00:30:00Z",
+     "c": 3.435e-06
+    },
+    {
+     "t": "2027-01-02T00:45:00Z",
+     "c": 3.445e-06
+    },
+    {
+     "t": "2027-01-02T01:00:00Z",
+     "c": 3.435e-06
+    },
+    {
+     "t": "2027-01-02T01:15:00Z",
+     "c": 3.445e-06
+    },
+    {
+     "t": "2027-01-02T01:30:00Z",
+     "c": 3.445e-06
+    },
+    {
+     "t": "2027-01-02T01:45:00Z",
+     "c": 3.435e-06
+    },
+    {
+     "t": "2027-01-02T02:00:00Z",
+     "c": 3.435e-06
+    },
+    {
+     "t": "2027-01-02T02:15:00Z",
+     "c": 3.425e-06
+    },
+    {
+     "t": "2027-01-02T02:30:00Z",
+     "c": 3.43e-06
+    },
+    {
+     "t": "2027-01-02T02:45:00Z",
+     "c": 3.43e-06
+    },
+    {
+     "t": "2027-01-02T03:00:00Z",
+     "c": 3.455e-06
+    },
+    {
+     "t": "2027-01-02T03:15:00Z",
+     "c": 3.455e-06
+    },
+    {
+     "t": "2027-01-02T03:30:00Z",
+     "c": 3.455e-06
+    },
+    {
+     "t": "2027-01-02T03:45:00Z",
+     "c": 3.465e-06
+    },
+    {
+     "t": "2027-01-02T04:00:00Z",
+     "c": 3.455e-06
+    },
+    {
+     "t": "2027-01-02T04:15:00Z",
+     "c": 3.445e-06
+    },
+    {
+     "t": "2027-01-02T04:30:00Z",
+     "c": 3.445e-06
+    },
+    {
+     "t": "2027-01-02T04:45:00Z",
+     "c": 3.435e-06
+    },
+    {
+     "t": "2027-01-02T05:00:00Z",
+     "c": 3.445e-06
+    },
+    {
+     "t": "2027-01-02T05:15:00Z",
+     "c": 3.42e-06
+    },
+    {
+     "t": "2027-01-02T05:30:00Z",
+     "c": 3.425e-06
+    },
+    {
+     "t": "2027-01-02T05:45:00Z",
+     "c": 3.415e-06
+    },
+    {
+     "t": "2027-01-02T06:00:00Z",
+     "c": 3.425e-06
+    },
+    {
+     "t": "2027-01-02T06:15:00Z",
+     "c": 3.425e-06
+    },
+    {
+     "t": "2027-01-02T06:30:00Z",
+     "c": 3.415e-06
+    },
+    {
+     "t": "2027-01-02T06:45:00Z",
+     "c": 3.405e-06
+    },
+    {
+     "t": "2027-01-02T07:00:00Z",
+     "c": 3.42e-06
+    },
+    {
+     "t": "2027-01-02T07:15:00Z",
+     "c": 3.415e-06
+    },
+    {
+     "t": "2027-01-02T07:30:00Z",
+     "c": 3.365e-06
+    },
+    {
+     "t": "2027-01-02T07:45:00Z",
+     "c": 3.365e-06
+    },
+    {
+     "t": "2027-01-02T08:00:00Z",
+     "c": 3.365e-06
+    }
+   ],
+   "entree": 3.37e-06,
+   "stop": 2.965e-06,
+   "pl_pct": 1.48
+  },
   "SGOV": {
    "points": [
     {
@@ -8585,127 +9403,6 @@ window.TRADING_DATA = {
   }
  },
  "decisions": [
-  {
-   "id": "2026-12-24_1410",
-   "timestamp": "2026-12-24T14:10:33.726320+00:00",
-   "president": "claude",
-   "declencheur": "réunion de pré-ouverture — ordres exécutés à la cloche",
-   "modeles": {
-    "claude": "claude-fable-5-2",
-    "gpt": "gpt-6.3-astra"
-   },
-   "steps": {
-    "decision_commune": {
-     "resume": "[Mode dégradé — une seule IA disponible, achats suspendus] Marché porteur (SPY +6 % en six séances, trêve commerciale USA-Chine), mais séance écourtée du 24/12 puis trois jours de fermeture : je privilégie les catalyseurs datés et j'impose des limites d'ouverture strictes. Nos statistiques montrent que les titres sans news font moins bien que l'indice, donc je garde SPY à 21 % et ne prends que deux dossiers à news fraîche (VG, SGRY) plus une cassure avec volume (EMBJ). Aucune crypto : les hausses de 3 à 6 % n'ont pas de cause précise, LDO à +12 % non plus, et il faudrait les porter près de quatre jours sans surveillance.",
-     "ordres": [
-      {
-       "action": "vendre",
-       "symbol": "CTRI",
-       "poids_pct": 0.0,
-       "raison": "Septième séance, donc échéance atteinte, à +6,9 % dont l'essentiel vient du marché (environ 1,5 point d'avance sur le SPY). Aucun catalyseur concret ne justifie une prolongation (relèvement UBS du 14/12 déjà ancien) : j'encaisse comme prévu.",
-       "horizon_jours": 0,
-       "confiance": 6,
-       "categorie": "prise_de_profit"
-      },
-      {
-       "action": "vendre",
-       "symbol": "SGOV",
-       "poids_pct": 10.7,
-       "raison": "VENTE PARTIELLE : 14 parts sur 25 (environ 1 405 $), poids résiduel visé d'environ 10,7 %. Elle finance les trois achats en gardant le cash autour de 16 % ; SGOV est le premier refuge à vendre selon le mandat.",
-       "horizon_jours": 0,
-       "confiance": 8,
-       "categorie": "autre"
-      }
-     ]
-    },
-    "analyse_claude": {
-     "propositions": [
-      {
-       "action": "vendre",
-       "symbol": "CTRI",
-       "poids_pct": 0.0,
-       "confiance": 6
-      },
-      {
-       "action": "vendre",
-       "symbol": "SGOV",
-       "poids_pct": 10.7,
-       "confiance": 8
-      },
-      {
-       "action": "acheter",
-       "symbol": "VG",
-       "poids_pct": 12.0,
-       "confiance": 5
-      },
-      {
-       "action": "acheter",
-       "symbol": "SGRY",
-       "poids_pct": 10.0,
-       "confiance": 5
-      },
-      {
-       "action": "acheter",
-       "symbol": "EMBJ",
-       "poids_pct": 10.0,
-       "confiance": 4
-      },
-      {
-       "action": "garder",
-       "symbol": "SPY",
-       "poids_pct": 21.4,
-       "confiance": 6
-      },
-      {
-       "action": "garder",
-       "symbol": "IEF",
-       "poids_pct": 13.2,
-       "confiance": 6
-      },
-      {
-       "action": "garder",
-       "symbol": "GLD",
-       "poids_pct": 6.5,
-       "confiance": 5
-      }
-     ]
-    },
-    "analyse_gpt": {
-     "propositions": []
-    },
-    "risk_manager": {
-     "rejetes": [
-      {
-       "ordre": {
-        "action": "vendre",
-        "symbol": "CTRI",
-        "poids_pct": 0.0,
-        "raison": "Septième séance, donc échéance atteinte, à +6,9 % dont l'essentiel vient du marché (environ 1,5 point d'avance sur le SPY). Aucun catalyseur concret ne justifie une prolongation (relèvement UBS du 14/12 déjà ancien) : j'encaisse comme prévu.",
-        "horizon_jours": 0,
-        "confiance": 6,
-        "categorie": "prise_de_profit"
-       },
-       "raison": "risk manager indisponible"
-      },
-      {
-       "ordre": {
-        "action": "vendre",
-        "symbol": "SGOV",
-        "poids_pct": 10.7,
-        "raison": "VENTE PARTIELLE : 14 parts sur 25 (environ 1 405 $), poids résiduel visé d'environ 10,7 %. Elle finance les trois achats en gardant le cash autour de 16 % ; SGOV est le premier refuge à vendre selon le mandat.",
-        "horizon_jours": 0,
-        "confiance": 8,
-        "categorie": "autre"
-       },
-       "raison": "risk manager indisponible"
-      }
-     ]
-    },
-    "verification": {
-     "ok": false
-    }
-   }
-  },
   {
    "id": "2026-12-24_1725",
    "timestamp": "2026-12-24T17:25:35.035816+00:00",
@@ -10846,19 +11543,77 @@ window.TRADING_DATA = {
      "ok": false
     }
    }
+  },
+  {
+   "id": "2027-01-02_0800",
+   "timestamp": "2027-01-02T08:00:45.675812+00:00",
+   "president": "claude",
+   "declencheur": "réunion d'urgence : PEPE/USD -10.3 % en 24 h (seuil crypto : 10 %), Bourse fermée",
+   "modeles": null,
+   "steps": {
+    "decision_commune": {
+     "resume": "Marché crypto en mode aversion au risque : BTC passe sous 50 000 $ puis 47 000 $ sur les frappes américaines en Iran, avec en toile de fond des sorties annuelles des ETF Bitcoin. La baisse est générale et d'origine macro-géopolitique, sans mauvaise nouvelle propre à PEPE ni à HYPE. Seul PEPE franchit le seuil de -10 % en 24 h qui donne un avantage statistique de rebond à 2-3 jours ; je le joue en petite taille et je conserve BTC sous son stop, sans renforcer.",
+     "ordres": [
+      {
+       "action": "acheter",
+       "symbol": "PEPE/USD",
+       "poids_pct": 2.0,
+       "raison": "Chute de 10,3 % en 24 h, entraînée par le marché (BTC -5 %) et sans nouvelle propre à PEPE : c'est le cas de rebond des statistiques du mandat (+3,2 % en moyenne à 3 jours, 69 % de gagnants). Le risque est une escalade en Iran pendant le week-end, qui toucherait aussi BTC ; je limite donc à 2 % (poche totale environ 4,8 %), stop fixe à 12 %, et je revends dès la réunion de lundi ou mardi.",
+       "horizon_jours": 3,
+       "confiance": 6,
+       "categorie": "achat_de_repli"
+      }
+     ]
+    },
+    "execution": [
+     {
+      "symbol": "PEPE/USD",
+      "action": "acheter",
+      "notional": 199.35,
+      "qty": 59153462.32179226,
+      "stop_bourse": 2.965e-06,
+      "statut": "exécuté",
+      "prix_execution": 3.37e-06
+     }
+    ],
+    "analyse_claude": {
+     "propositions": [
+      {
+       "action": "acheter",
+       "symbol": "PEPE/USD",
+       "poids_pct": 2.0,
+       "confiance": 6
+      },
+      {
+       "action": "garder",
+       "symbol": "BTC/USD",
+       "poids_pct": 2.8,
+       "confiance": 5
+      }
+     ]
+    },
+    "analyse_gpt": {
+     "propositions": []
+    },
+    "risk_manager": {
+     "rejetes": []
+    },
+    "verification": {
+     "ok": null
+    }
+   }
   }
  ],
  "societes": {
   "BTC/USD": "Monnaie numérique décentralisée, échangée sans banque centrale ni intermédiaire",
   "GLD": "Fonds qui détient de l'or physique et suit son cours",
   "IEF": "Fonds qui suit des obligations du Trésor américain à 7-10 ans",
+  "PEPE/USD": "Jeton mème sans entreprise ni produit, créé sur la blockchain Ethereum",
   "SGOV": "Fonds qui suit des bons du Trésor américain à très court terme",
   "SPY": "Fonds qui suit les 500 plus grandes entreprises américaines",
   "CTRI": "Services d'infrastructure pour réseaux de gaz et d'électricité",
-  "VG": "Exporte du gaz naturel liquéfié (GNL) produit aux États-Unis",
-  "SGRY": "Exploite des cliniques de chirurgie ambulatoire et des hôpitaux aux États-Unis",
-  "EMBJ": "Fabrique des avions de ligne, d'affaires et militaires",
   "BILI": "Plateforme chinoise de vidéos, d'animés et de jeux en ligne",
+  "VG": "Exporte du gaz naturel liquéfié (GNL) produit aux États-Unis",
   "CMPS": "Développe un traitement à base de psilocybine pour la dépression",
   "MP": "Exploite une mine de terres rares et produit des aimants magnétiques",
   "LHX": "Fabrique des systèmes électroniques de communication et de défense pour l'armée",
@@ -10884,12 +11639,6 @@ window.TRADING_DATA = {
   "ABT": "Fabrique des appareils médicaux, tests de diagnostic, produits nutritionnels et médicament"
  },
  "veille": [
-  {
-   "t": "2026-12-21T18:25:30.874207+00:00",
-   "haiku": null,
-   "sonnet": null,
-   "note": "plafond de réunions d'urgence atteint pour aujourd'hui"
-  },
   {
    "t": "2026-12-21T18:40:36.809174+00:00",
    "haiku": null,
@@ -13098,6 +13847,12 @@ window.TRADING_DATA = {
     "raison": "Aucune position du portefeuille (BTC, GLD, IEF, SGOV, SPY) ne bouge de ±3 % et le marché reste ordonné (SPY -1,07 %). FCX (+12,74 %) a fait son mouvement pendant la nuit, il n'est que de +1,25 % depuis l'ouverture, donc l'opportunité n'est plus accessible. OLN et ERO ne sont pas portés, aucun résultat n'est imminent et la dernière réunion date de 31 minutes."
    },
    "note": ""
+  },
+  {
+   "t": "2027-01-02T08:00:45.336036+00:00",
+   "haiku": null,
+   "sonnet": null,
+   "note": "réveil crypto : PEPE/USD -10.3 % en 24 h"
   }
  ],
  "autopsies": [
@@ -14881,99 +15636,124 @@ window.TRADING_DATA = {
   }
  },
  "dernier_cycle": {
-  "id": "2026-12-31_2019",
-  "timestamp": "2026-12-31T20:19:36.802402+00:00",
+  "id": "2027-01-02_0800",
+  "timestamp": "2027-01-02T08:00:45.675812+00:00",
   "president": "claude",
   "risk_level": "equilibre",
   "style": "swing",
-  "erreurs": [
-   "analyse GPT : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
-   "risk manager : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
-   "vérificateur : RateLimitError — Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
-  ],
+  "erreurs": [],
   "steps": {
    "crypto": {
     "fiches": {
      "BTC/USD": {
       "nom": "Bitcoin",
-      "prix": 49194.990000000005,
-      "ecart_cotation_pct": 0.02,
-      "variation_24h_pct": 1.74,
-      "variation_7j_pct": 1.78,
-      "depuis_le_plus_haut_24h_pct": -4.21,
+      "prix": 46691.075,
+      "ecart_cotation_pct": 0.04,
+      "variation_24h_pct": -5.39,
+      "variation_7j_pct": -5.08,
+      "depuis_le_plus_haut_24h_pct": -5.7,
       "en_portefeuille": true,
       "pourquoi_ici": [
        "tendance"
       ],
       "rang_tendance": 3,
       "titres_qui_la_citent": [
-       "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-       "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-       "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-       "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026"
+       "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+       "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+       "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+       "Bitcoin starts 2027 below $50K as economist warns of familiar risks"
       ],
       "avis_sonnet": {
        "note": 2,
-       "type": "hausse",
-       "resume": "Tendance n°3, +1,7% sur 24h et 7j. Entrées ETF de 53 M$ et liquidations de shorts, mais obligataire fragile et adresses actives au plus bas."
+       "type": "rebond",
+       "resume": "Baisse de 5% expliquée par le contexte général (frappes sur l'Iran, marché obligataire) et les sorties des ETF ; rebond possible."
+      }
+     },
+     "PEPE/USD": {
+      "nom": "Pepe",
+      "prix": 3.365e-06,
+      "ecart_cotation_pct": 0.3,
+      "variation_24h_pct": -10.27,
+      "variation_7j_pct": -13.5,
+      "depuis_le_plus_haut_24h_pct": -10.39,
+      "pourquoi_ici": [
+       "forte_baisse"
+      ],
+      "avis_sonnet": {
+       "note": 3,
+       "type": "rebond",
+       "resume": "Chute de 10% dans un marché qui baisse partout (BTC -5%), aucune mauvaise nouvelle propre à PEPE : rebond possible."
       }
      },
      "HYPE/USD": {
       "nom": "Hype",
-      "prix": 70.63499999999999,
-      "ecart_cotation_pct": 0.5,
-      "variation_24h_pct": 8.93,
-      "variation_7j_pct": 3.31,
-      "depuis_le_plus_haut_24h_pct": -1.16,
+      "prix": 67.67099999999999,
+      "ecart_cotation_pct": 0.46,
+      "variation_24h_pct": -3.7,
+      "variation_7j_pct": -1.94,
+      "depuis_le_plus_haut_24h_pct": -7.52,
       "pourquoi_ici": [
-       "hausse"
+       "tendance"
       ],
+      "rang_tendance": 12,
       "avis_sonnet": {
        "note": 1,
-       "type": "hausse",
-       "resume": "+8,9% sur 24h, +3,3% sur 7j, près du plus haut du jour. Aucun titre de presse, cause inconnue."
-      }
-     },
-     "XTZ/USD": {
-      "nom": "Tezos",
-      "prix": 0.1914765,
-      "ecart_cotation_pct": 0.6,
-      "variation_24h_pct": 4.31,
-      "variation_7j_pct": -0.41,
-      "depuis_le_plus_haut_24h_pct": -4.8,
-      "pourquoi_ici": [
-       "hausse"
-      ],
-      "avis_sonnet": {
-       "note": 1,
-       "type": "hausse",
-       "resume": "+4,3% sur 24h mais 7j à plat (-0,4%). Aucun titre ne la cite, cause inconnue."
-      }
-     },
-     "FIL/USD": {
-      "nom": "Filecoin",
-      "prix": 0.451507,
-      "ecart_cotation_pct": 0.31,
-      "variation_24h_pct": 3.27,
-      "variation_7j_pct": 3.71,
-      "depuis_le_plus_haut_24h_pct": -1.85,
-      "pourquoi_ici": [
-       "hausse"
-      ],
-      "avis_sonnet": {
-       "note": 1,
-       "type": "hausse",
-       "resume": "+3,3% sur 24h et +3,7% sur 7j, hausse propre. Aucun titre ne la cite, cause inconnue."
+       "type": "rien",
+       "resume": "Recul modéré de 3,7%, aucun titre la concernant ; cause inconnue, pas de mauvaise nouvelle propre."
       }
      }
     },
     "achetables": [
+     "PEPE/USD",
      "BTC/USD",
-     "HYPE/USD",
-     "XTZ/USD",
-     "FIL/USD"
+     "HYPE/USD"
     ],
     "news": [
+     {
+      "titre": "China proposes AI law requiring companies to keep systems under control",
+      "source": "Cointelegraph",
+      "date": "2027-01-02T07:31:00+00:00"
+     },
+     {
+      "titre": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "source": "CoinDesk",
+      "date": "2027-01-02T02:25:08+00:00"
+     },
+     {
+      "titre": "Where crypto’s biggest predictions went wrong in 2026",
+      "source": "Cointelegraph",
+      "date": "2027-01-01T17:13:39+00:00"
+     },
+     {
+      "titre": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "source": "Cointelegraph",
+      "date": "2027-01-01T16:14:13+00:00"
+     },
+     {
+      "titre": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+      "source": "CoinDesk",
+      "date": "2027-01-01T16:13:16+00:00"
+     },
+     {
+      "titre": "10 outrageous forecasts for 2027",
+      "source": "CoinDesk",
+      "date": "2027-01-01T15:46:53+00:00"
+     },
+     {
+      "titre": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "source": "Cointelegraph",
+      "date": "2027-01-01T13:33:03+00:00"
+     },
+     {
+      "titre": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "source": "Cointelegraph",
+      "date": "2027-01-01T12:20:41+00:00"
+     },
+     {
+      "titre": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "source": "Cointelegraph",
+      "date": "2027-01-01T11:43:13+00:00"
+     },
      {
       "titre": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
       "source": "Cointelegraph",
@@ -14988,1058 +15768,143 @@ window.TRADING_DATA = {
       "titre": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
       "source": "Cointelegraph",
       "date": "2026-12-31T16:59:29+00:00"
-     },
-     {
-      "titre": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-      "source": "CoinDesk",
-      "date": "2026-12-31T16:02:46+00:00"
-     },
-     {
-      "titre": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
-      "source": "CoinDesk",
-      "date": "2026-12-31T16:02:11+00:00"
-     },
-     {
-      "titre": "Crypto's center of gravity moves to New York",
-      "source": "CoinDesk",
-      "date": "2026-12-31T15:00:00+00:00"
-     },
-     {
-      "titre": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-      "source": "Cointelegraph",
-      "date": "2026-12-31T12:40:29+00:00"
-     },
-     {
-      "titre": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-      "source": "Cointelegraph",
-      "date": "2026-12-31T12:30:00+00:00"
-     },
-     {
-      "titre": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-      "source": "Cointelegraph",
-      "date": "2026-12-31T10:25:50+00:00"
-     },
-     {
-      "titre": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-      "source": "Cointelegraph",
-      "date": "2026-12-31T08:38:29+00:00"
-     },
-     {
-      "titre": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
-      "source": "CoinDesk",
-      "date": "2026-12-31T07:29:15+00:00"
-     },
-     {
-      "titre": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-      "source": "Cointelegraph",
-      "date": "2026-12-31T05:09:07+00:00"
      }
     ],
     "presélection": {
-     "HYPE/USD": [
-      "hausse"
+     "PEPE/USD": [
+      "forte_baisse"
      ],
-     "XTZ/USD": [
-      "hausse"
+     "ARB/USD": [
+      "tendance"
      ],
-     "FIL/USD": [
-      "hausse"
+     "ONDO/USD": [
+      "tendance"
      ],
      "BTC/USD": [
       "tendance"
      ],
-     "ARB/USD": [
+     "SOL/USD": [
+      "tendance"
+     ],
+     "HYPE/USD": [
       "tendance"
      ]
     },
     "tri_sonnet": {
-     "HYPE/USD": {
-      "note": 1,
-      "type": "hausse",
-      "resume": "+8,9% sur 24h, +3,3% sur 7j, près du plus haut du jour. Aucun titre de presse, cause inconnue."
-     },
-     "XTZ/USD": {
-      "note": 1,
-      "type": "hausse",
-      "resume": "+4,3% sur 24h mais 7j à plat (-0,4%). Aucun titre ne la cite, cause inconnue."
-     },
-     "FIL/USD": {
-      "note": 1,
-      "type": "hausse",
-      "resume": "+3,3% sur 24h et +3,7% sur 7j, hausse propre. Aucun titre ne la cite, cause inconnue."
-     },
-     "BTC/USD": {
-      "note": 2,
-      "type": "hausse",
-      "resume": "Tendance n°3, +1,7% sur 24h et 7j. Entrées ETF de 53 M$ et liquidations de shorts, mais obligataire fragile et adresses actives au plus bas."
+     "PEPE/USD": {
+      "note": 3,
+      "type": "rebond",
+      "resume": "Chute de 10% dans un marché qui baisse partout (BTC -5%), aucune mauvaise nouvelle propre à PEPE : rebond possible."
      },
      "ARB/USD": {
       "note": 0,
       "type": "rien",
-      "resume": "Tendance n°12 sans titre, 24h à plat, -10,4% sur 7j et -6,9% sous le plus haut. Cause inconnue."
+      "resume": "En tendance seulement parce qu'elle chute (-8% sur 24 h, -18% sur 7 j), sans explication propre."
+     },
+     "ONDO/USD": {
+      "note": 0,
+      "type": "rien",
+      "resume": "En tendance seulement parce qu'elle s'effondre (-7% sur 24 h, -17% sur 7 j), cause inconnue."
+     },
+     "BTC/USD": {
+      "note": 2,
+      "type": "rebond",
+      "resume": "Baisse de 5% expliquée par le contexte général (frappes sur l'Iran, marché obligataire) et les sorties des ETF ; rebond possible."
+     },
+     "SOL/USD": {
+      "note": 0,
+      "type": "rien",
+      "resume": "En tendance en baisse, avec un titre sur un bug de dépôt Solana à l'origine d'un piratage de 87,5 M$ chez Coinbase."
+     },
+     "HYPE/USD": {
+      "note": 1,
+      "type": "rien",
+      "resume": "Recul modéré de 3,7%, aucun titre la concernant ; cause inconnue, pas de mauvaise nouvelle propre."
      }
     }
    },
    "recherche": {
-    "resume": "S&P 500 en baisse de 0.90 % aujourd'hui. Plus forte hausse des titres suivis : OLN (+5.94 %). Plus forte baisse : CNK (-1.98 %). 12 actualité(s) collectée(s).",
-    "snapshots": {
-     "ERO": {
-      "prix": 20.27,
-      "variation_jour_pct": 5.35,
-      "variation_depuis_ouverture_pct": -1.84,
-      "volume": 64615,
-      "plus_haut": 20.69,
-      "plus_bas": 20.105
-     },
-     "ADM": {
-      "prix": 62.915,
-      "variation_jour_pct": 1.46,
-      "variation_depuis_ouverture_pct": 1.02,
-      "volume": 161753,
-      "plus_haut": 62.965,
-      "plus_bas": 62.12
-     },
-     "XEL": {
-      "prix": 78.65,
-      "variation_jour_pct": -0.24,
-      "variation_depuis_ouverture_pct": -0.61,
-      "volume": 319232,
-      "plus_haut": 79.86,
-      "plus_bas": 78.355
-     },
-     "CHRW": {
-      "prix": 150.8,
-      "variation_jour_pct": 3.68,
-      "variation_depuis_ouverture_pct": 3.4,
-      "volume": 84825,
-      "plus_haut": 151.89,
-      "plus_bas": 145.835
-     },
-     "CVLT": {
-      "prix": 199.34,
-      "variation_jour_pct": 0.64,
-      "variation_depuis_ouverture_pct": -0.95,
-      "volume": 49910,
-      "plus_haut": 202.81,
-      "plus_bas": 194.48
-     },
-     "ZIM": {
-      "prix": 34.175,
-      "variation_jour_pct": 1.44,
-      "variation_depuis_ouverture_pct": 1.08,
-      "volume": 61515,
-      "plus_haut": 34.265,
-      "plus_bas": 33.8
-     },
-     "BG": {
-      "prix": 90.82,
-      "variation_jour_pct": 3.32,
-      "variation_depuis_ouverture_pct": 2.01,
-      "volume": 35478,
-      "plus_haut": 91.34,
-      "plus_bas": 89.03
-     },
-     "PLAY": {
-      "prix": 11.125,
-      "variation_jour_pct": 4.17,
-      "variation_depuis_ouverture_pct": 3.01,
-      "volume": 99405,
-      "plus_haut": 11.13,
-      "plus_bas": 10.56
-     },
-     "ELVN": {
-      "prix": 44.5,
-      "variation_jour_pct": -1.05,
-      "variation_depuis_ouverture_pct": -1.03,
-      "volume": 31420,
-      "plus_haut": 44.965,
-      "plus_bas": 43.51
-     },
-     "SCCO": {
-      "prix": 146.41,
-      "variation_jour_pct": 4.91,
-      "variation_depuis_ouverture_pct": -1.18,
-      "volume": 138258,
-      "plus_haut": 150.855,
-      "plus_bas": 146.19
-     },
-     "PLTR": {
-      "prix": 210.53,
-      "variation_jour_pct": -1.1,
-      "variation_depuis_ouverture_pct": -1.76,
-      "volume": 234166,
-      "plus_haut": 215.145,
-      "plus_bas": 207.205
-     },
-     "RBRK": {
-      "prix": 167.64,
-      "variation_jour_pct": 1.84,
-      "variation_depuis_ouverture_pct": 0.05,
-      "volume": 167503,
-      "plus_haut": 170.12,
-      "plus_bas": 163.78
-     },
-     "WEN": {
-      "prix": 10.11,
-      "variation_jour_pct": 2.12,
-      "variation_depuis_ouverture_pct": 2.48,
-      "volume": 338299,
-      "plus_haut": 10.135,
-      "plus_bas": 9.79
-     },
-     "CNK": {
-      "prix": 38.19,
-      "variation_jour_pct": -1.98,
-      "variation_depuis_ouverture_pct": -2.39,
-      "volume": 29594,
-      "plus_haut": 39.27,
-      "plus_bas": 38.15
-     },
-     "PEN": {
-      "prix": 325.28,
-      "variation_jour_pct": 0.14,
-      "variation_depuis_ouverture_pct": 0.1,
-      "volume": 10803,
-      "plus_haut": 325.32,
-      "plus_bas": 324.29
-     },
-     "BWIN": {
-      "prix": 32.455,
-      "variation_jour_pct": 0.08,
-      "variation_depuis_ouverture_pct": 0.08,
-      "volume": 54451,
-      "plus_haut": 32.475,
-      "plus_bas": 32.43
-     },
-     "ABT": {
-      "prix": 110.175,
-      "variation_jour_pct": -1.11,
-      "variation_depuis_ouverture_pct": -0.67,
-      "volume": 210252,
-      "plus_haut": 111.35,
-      "plus_bas": 110.165
-     },
-     "ADI": {
-      "prix": 349.6,
-      "variation_jour_pct": -1.44,
-      "variation_depuis_ouverture_pct": -1.37,
-      "volume": 20965,
-      "plus_haut": 354.85,
-      "plus_bas": 347.13
-     },
-     "OLN": {
-      "prix": 14.705,
-      "variation_jour_pct": 5.94,
-      "variation_depuis_ouverture_pct": 4.44,
-      "volume": 355599,
-      "plus_haut": 14.79,
-      "plus_bas": 14.08
-     },
-     "EC": {
-      "prix": 12.29,
-      "variation_jour_pct": 0.99,
-      "variation_depuis_ouverture_pct": -0.97,
-      "volume": 55602,
-      "plus_haut": 12.47,
-      "plus_bas": 12.24
-     },
-     "RTX": {
-      "prix": 207.25,
-      "variation_jour_pct": -0.96,
-      "variation_depuis_ouverture_pct": -0.39,
-      "volume": 66630,
-      "plus_haut": 208.54,
-      "plus_bas": 206.1
-     },
-     "SGRY": {
-      "prix": 27.785,
-      "variation_jour_pct": 0.62,
-      "variation_depuis_ouverture_pct": 0.65,
-      "volume": 175283,
-      "plus_haut": 27.86,
-      "plus_bas": 27.535
-     },
-     "NTNX": {
-      "prix": 52.83,
-      "variation_jour_pct": 0.81,
-      "variation_depuis_ouverture_pct": 0.78,
-      "volume": 198407,
-      "plus_haut": 53.01,
-      "plus_bas": 52.05
-     },
-     "TECK": {
-      "prix": 50.78,
-      "variation_jour_pct": 5.06,
-      "variation_depuis_ouverture_pct": -0.37,
-      "volume": 196896,
-      "plus_haut": 51.26,
-      "plus_bas": 50.34
-     }
-    },
-    "news": [
-     {
-      "symbol": "EC",
-      "titre": "Ecopetrol Announces Continuation of Market Maker Program for 2027",
-      "source": "fiscal.ai",
-      "date": "2026-12-31T19:02:18Z",
-      "url": "https://www.prnewswire.com/news-releases/ecopetrol-announces-the-continuation-of-its-market-maker-program-for-its-shares-listed-on-the-bolsa-de-colombia-during-2027-302977034.html"
-     },
-     {
-      "symbol": "EC",
-      "titre": "Ecopetrol to Receive COP 9.93 Trillion for Fuel Price Stabilization Fund Obligations",
-      "source": "fiscal.ai",
-      "date": "2026-12-30T23:02:08Z",
-      "url": "https://www.prnewswire.com/news-releases/ecopetrol-group-and-the-national-government-make-progress-on-fepc-obligations-with-payments-for-the-first-three-quarters-of-2026-scheduled-for-2027-302976380.html"
-     },
-     {
-      "symbol": "XEL",
-      "titre": "Xcel Energy Signs 20-Year Electricity Supply Contract for Data Center",
-      "source": "fiscal.ai",
-      "date": "2026-12-31T13:02:19Z",
-      "url": "https://www.marketscreener.com/news/xcel-energy-strikes-20-year-electricity-supply-contract-for-data-center-ce7959d9db8df12d"
-     },
-     {
-      "symbol": "CVLT",
-      "titre": "Bronstein, Gewirtz & Grossman, LLC Initiates an Investigation into Allegations Against CommVault Systems, Inc.",
-      "source": "fiscal.ai",
-      "date": "2026-12-31T14:31:59Z",
-      "url": "https://stockhouse.com/news/press-releases/2026/12/31/bronstein-gewirtz-grossman-llc-initiates-an-investigation-into-allegatio11"
-     },
-     {
-      "symbol": "ABT",
-      "titre": "Abbott Laboratories Shares Rise Following CMS Reimbursement Update for Cologuard Plus",
-      "source": "fiscal.ai",
-      "date": "2026-12-31T01:01:38Z",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-new-york-schluss-schwacher-vorletzter-handelstag-2026-1036856899"
-     },
-     {
-      "symbol": "ABT",
-      "titre": "Evercore Maintains Buy Rating for Abbott Laboratories",
-      "source": "fiscal.ai",
-      "date": "2026-12-30T22:31:45Z",
-      "url": "https://www.moomoo.com/hans/news/post/1008873301/evercore-maintains-abbott-laboratories-abtus-with-buy-rating-maintains-target"
-     },
-     {
-      "symbol": "PLTR",
-      "titre": "Palantir Technologies Stock Hits Record High Amid Strong Maven Contract Projections",
-      "source": "fiscal.ai",
-      "date": "2026-12-31T11:31:29Z",
-      "url": "https://www.moomoo.com/news/post/1008931031/palantir-pltrus-shares-have-doubled-from-their-june-lows-to"
-     },
-     {
-      "symbol": "RTX",
-      "titre": "RTX's Raytheon Wins $548.5 Million US Navy Contract",
-      "source": "fiscal.ai",
-      "date": "2026-12-31T01:01:54Z",
-      "url": "https://www.marketscreener.com/news/rtx-s-raytheon-wins-548-5-million-us-navy-contract-ce7959d9d98af62c"
-     },
-     {
-      "symbol": "ADI",
-      "titre": "Analog Devices Completes Acquisition of Stratacache's Eugene, Oregon Fabrication Facility",
-      "source": "fiscal.ai",
-      "date": "2026-12-31T01:02:11Z",
-      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612301835BIZWIRE_USPR_____20261230_BW544761"
-     },
-     {
-      "symbol": "ELVN",
-      "titre": "Enliven Therapeutics Announces First Patient Dosed in the ENABLE-2 Pivotal Phase 3 Trial of Relcobatinib",
-      "source": "fiscal.ai",
-      "date": "2026-12-30T23:01:55Z",
-      "url": "https://www.prnewswire.com/news-releases/enliven-therapeutics-announces-first-patient-dosed-in-the-enable-2-pivotal-phase-3-trial-of-relcobatinib-elvn-001-in-patients-with-previously-treated-chronic-myeloid-leukemia-302976651.html"
-     },
-     {
-      "symbol": "CHRW",
-      "titre": "C.H. Robinson Provides Update on 2027 Insurance Renewal",
-      "source": "fiscal.ai",
-      "date": "2026-12-31T19:02:35Z",
-      "url": "https://ayondo.com/en/market-news/newswire?isin=KYY535491043"
-     },
-     {
-      "symbol": "CNK",
-      "titre": "Cinemark Announces Record-Breaking Domestic Box Office Performance for 2026",
-      "source": "fiscal.ai",
-      "date": "2026-12-30T23:02:13Z",
-      "url": "https://ir.cinemark.com/news-events/press-releases/detail/657/cinemark-celebrates-best-domestic-box-office-year-in"
-     }
-    ],
-    "placements_refuges": {
-     "GLD": {
-      "prix": 327.53,
-      "variation_jour_pct": 1.65,
-      "variation_depuis_ouverture_pct": -0.14,
-      "volume": 114022,
-      "plus_haut": 329.06,
-      "plus_bas": 326.49
-     },
-     "IEF": {
-      "prix": 89.695,
-      "variation_jour_pct": -0.95,
-      "variation_depuis_ouverture_pct": -0.26,
-      "volume": 262704,
-      "plus_haut": 90,
-      "plus_bas": 89.65
-     },
-     "SGOV": {
-      "prix": 100.455,
-      "variation_jour_pct": 0.05,
-      "variation_depuis_ouverture_pct": 0.0,
-      "volume": 280820,
-      "plus_haut": 100.455,
-      "plus_bas": 100.445
-     },
-     "SPY": {
-      "prix": 723.41,
-      "variation_jour_pct": -0.85,
-      "variation_depuis_ouverture_pct": -0.67,
-      "volume": 731892,
-      "plus_haut": 729.16,
-      "plus_bas": 718.72
-     }
-    }
-   },
-   "selection": {
-    "fiches": {
-     "EC": {
-      "societe": "Ecopetrol S.A",
-      "famille": "Énergie & Matériaux",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 36,
-      "variation_5_seances_pct": -0.93,
-      "variation_20_seances_pct": -12.12,
-      "volume_relatif": 1.86,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.29,
-      "mouvement_5_seances_en_atr": -0.13,
-      "ecart_au_plus_haut_20_seances_pct": -13.42,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Ecopetrol doit recevoir 9,93 billions de COP du fonds de stabilisation des prix des carburants."
-     },
-     "SCCO": {
-      "societe": "Southern Copper Corporation",
-      "famille": "Énergie & Matériaux",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 79,
-      "variation_5_seances_pct": 1.89,
-      "variation_20_seances_pct": -1.6,
-      "volume_relatif": 3.88,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.56,
-      "mouvement_5_seances_en_atr": 0.28,
-      "ecart_au_plus_haut_20_seances_pct": -5.85,
-      "deja_beaucoup_monte": true
-     },
-     "RBRK": {
-      "societe": "Rubrik, Inc.",
-      "famille": "Tech & Médias",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 63,
-      "variation_5_seances_pct": 18.15,
-      "variation_20_seances_pct": 65.48,
-      "volume_relatif": 4.4,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.29,
-      "mouvement_5_seances_en_atr": 1.44,
-      "ecart_au_plus_haut_20_seances_pct": -0.16,
-      "deja_beaucoup_monte": false
-     },
-     "XEL": {
-      "societe": "Xcel Energy Inc. Common Stock",
-      "famille": "Énergie & Matériaux",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 23,
-      "variation_5_seances_pct": -0.99,
-      "variation_20_seances_pct": -3.09,
-      "volume_relatif": 1.36,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.19,
-      "mouvement_5_seances_en_atr": -0.3,
-      "ecart_au_plus_haut_20_seances_pct": -5.24,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Xcel Energy signe un contrat de fourniture d'électricité de 20 ans pour un centre de données."
-     },
-     "ZIM": {
-      "societe": "ZIM Integrated Shipping Services Ltd.",
-      "famille": "Industrie & Transport",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 77,
-      "variation_5_seances_pct": 1.47,
-      "variation_20_seances_pct": 11.88,
-      "volume_relatif": 2.36,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.79,
-      "mouvement_5_seances_en_atr": 0.39,
-      "ecart_au_plus_haut_20_seances_pct": 0.34,
-      "deja_beaucoup_monte": false
-     },
-     "CVLT": {
-      "societe": "Commvault Systems, Inc. Common Stock",
-      "famille": "Tech & Médias",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 59,
-      "variation_5_seances_pct": 9.34,
-      "variation_20_seances_pct": 21.87,
-      "volume_relatif": 2.7,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.11,
-      "mouvement_5_seances_en_atr": 1.14,
-      "ecart_au_plus_haut_20_seances_pct": -1.07,
-      "deja_beaucoup_monte": false
-     },
-     "ABT": {
-      "societe": "Abbott Laboratories",
-      "famille": "Santé",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 19,
-      "variation_5_seances_pct": 3.28,
-      "variation_20_seances_pct": 5.17,
-      "volume_relatif": 1.19,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.52,
-      "mouvement_5_seances_en_atr": 0.69,
-      "ecart_au_plus_haut_20_seances_pct": -2.71,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Action en hausse après la mise à jour CMS sur le remboursement de Cologuard Plus."
-     },
-     "BG": {
-      "societe": "Bunge Global SA",
-      "famille": "Consommation",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 75,
-      "variation_5_seances_pct": 3.96,
-      "variation_20_seances_pct": -1.41,
-      "volume_relatif": 1.51,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.52,
-      "mouvement_5_seances_en_atr": 0.79,
-      "ecart_au_plus_haut_20_seances_pct": -3.01,
-      "deja_beaucoup_monte": true
-     },
-     "SGRY": {
-      "societe": "Surgery Partners, Inc. Common Stock",
-      "famille": "Santé",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 53,
-      "variation_5_seances_pct": -0.41,
-      "variation_20_seances_pct": 4.35,
-      "volume_relatif": 2.54,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.33,
-      "mouvement_5_seances_en_atr": -0.14,
-      "ecart_au_plus_haut_20_seances_pct": -0.63,
-      "deja_beaucoup_monte": false
-     },
-     "PLTR": {
-      "societe": "Palantir Technologies Inc. Class A Common Stock",
-      "famille": "Tech & Médias",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 7,
-      "variation_5_seances_pct": 0.97,
-      "variation_20_seances_pct": 16.22,
-      "volume_relatif": 1.84,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.43,
-      "mouvement_5_seances_en_atr": 0.12,
-      "ecart_au_plus_haut_20_seances_pct": -2.94,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Record historique du titre, soutenu par de solides projections du contrat Maven."
-     },
-     "ERO": {
-      "societe": "Ero Copper Corp.",
-      "famille": "Énergie & Matériaux",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 75,
-      "variation_5_seances_pct": 0.35,
-      "variation_20_seances_pct": -8.17,
-      "volume_relatif": 4.64,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.15,
-      "mouvement_5_seances_en_atr": 0.04,
-      "ecart_au_plus_haut_20_seances_pct": -13.19,
-      "deja_beaucoup_monte": false
-     },
-     "WEN": {
-      "societe": "Wendy's Company (The) Common Stock",
-      "famille": "Consommation",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 55,
-      "variation_5_seances_pct": 2.99,
-      "variation_20_seances_pct": 8.71,
-      "volume_relatif": 2.42,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.31,
-      "mouvement_5_seances_en_atr": 0.44,
-      "ecart_au_plus_haut_20_seances_pct": 0.5,
-      "deja_beaucoup_monte": false
-     },
-     "RTX": {
-      "societe": "RTX Corporation",
-      "famille": "Industrie & Transport",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 3,
-      "variation_5_seances_pct": -1.08,
-      "variation_20_seances_pct": 3.45,
-      "volume_relatif": 1.03,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.58,
-      "mouvement_5_seances_en_atr": -0.27,
-      "ecart_au_plus_haut_20_seances_pct": -2.9,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Raytheon remporte un contrat de 548,5 M$ avec la Marine américaine."
-     },
-     "ADM": {
-      "societe": "Archer Daniels Midland Company",
-      "famille": "Consommation",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 74,
-      "variation_5_seances_pct": 2.54,
-      "variation_20_seances_pct": -7.29,
-      "volume_relatif": 1.45,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.78,
-      "mouvement_5_seances_en_atr": 0.61,
-      "ecart_au_plus_haut_20_seances_pct": -8.64,
-      "deja_beaucoup_monte": false
-     },
-     "BWIN": {
-      "societe": "The Baldwin Insurance Group, Inc. Class A Common Stock",
-      "famille": "Finance",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 59,
-      "variation_5_seances_pct": 0.43,
-      "variation_20_seances_pct": 0.74,
-      "volume_relatif": 1.99,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.08,
-      "mouvement_5_seances_en_atr": 0.24,
-      "ecart_au_plus_haut_20_seances_pct": -0.06,
-      "deja_beaucoup_monte": false
-     },
-     "ADI": {
-      "societe": "Analog Devices, Inc. Common Stock",
-      "famille": "Tech & Médias",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 0,
-      "variation_5_seances_pct": -3.92,
-      "variation_20_seances_pct": -5.63,
-      "volume_relatif": 0.6,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.47,
-      "mouvement_5_seances_en_atr": -0.48,
-      "ecart_au_plus_haut_20_seances_pct": -5.71,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Finalisation du rachat d'une usine de fabrication à Eugene (Oregon) auprès de Stratacache."
-     },
-     "OLN": {
-      "societe": "Olin Corp.",
-      "famille": "Énergie & Matériaux",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 66,
-      "variation_5_seances_pct": 1.41,
-      "variation_20_seances_pct": -13.3,
-      "volume_relatif": 3.44,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.07,
-      "mouvement_5_seances_en_atr": 0.12,
-      "ecart_au_plus_haut_20_seances_pct": -16.15,
-      "deja_beaucoup_monte": false
-     },
-     "PLAY": {
-      "societe": "Dave & Buster's Entertainment, Inc. Common Stock",
-      "famille": "Consommation",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 53,
-      "variation_5_seances_pct": 25.83,
-      "variation_20_seances_pct": 79.9,
-      "volume_relatif": 1.9,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.38,
-      "mouvement_5_seances_en_atr": 1.22,
-      "ecart_au_plus_haut_20_seances_pct": 1.28,
-      "deja_beaucoup_monte": false
-     },
-     "ELVN": {
-      "societe": "Enliven Therapeutics, Inc. Common Stock",
-      "famille": "Santé",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 0,
-      "variation_5_seances_pct": -12.36,
-      "variation_20_seances_pct": -11.09,
-      "volume_relatif": 2.06,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.28,
-      "mouvement_5_seances_en_atr": -1.15,
-      "ecart_au_plus_haut_20_seances_pct": -19.56,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Premier patient dosé dans l'essai pivot de phase 3 ENABLE-2 du relcobatinib."
-     },
-     "TECK": {
-      "societe": "Teck Resources Limited",
-      "famille": "Énergie & Matériaux",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 65,
-      "variation_5_seances_pct": 3.93,
-      "variation_20_seances_pct": -10.07,
-      "volume_relatif": 1.95,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.22,
-      "mouvement_5_seances_en_atr": 0.46,
-      "ecart_au_plus_haut_20_seances_pct": -12.84,
-      "deja_beaucoup_monte": false
-     },
-     "CHRW": {
-      "societe": "C.H. Robinson Worldwide, Inc. Common Stock",
-      "famille": "Industrie & Transport",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 63,
-      "variation_5_seances_pct": 2.12,
-      "variation_20_seances_pct": 3.45,
-      "volume_relatif": 1.89,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 1.13,
-      "mouvement_5_seances_en_atr": 0.31,
-      "ecart_au_plus_haut_20_seances_pct": 0.68,
-      "deja_beaucoup_monte": false
-     },
-     "CNK": {
-      "societe": "Cinemark Holdings, Inc.",
-      "famille": "Tech & Médias",
-      "pourquoi_ici": "news importante et récente",
-      "priorite_examen": 0,
-      "variation_5_seances_pct": -2.82,
-      "variation_20_seances_pct": 2.29,
-      "volume_relatif": 0.72,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": -0.62,
-      "mouvement_5_seances_en_atr": -0.38,
-      "ecart_au_plus_haut_20_seances_pct": -7.18,
-      "deja_beaucoup_monte": false,
-      "news_importante": "Cinemark annonce une performance record au box-office domestique en 2026."
-     },
-     "PEN": {
-      "societe": "Penumbra, Inc.",
-      "famille": "Santé",
-      "pourquoi_ici": "mouvement et volume inhabituels pour ce titre",
-      "priorite_examen": 62,
-      "variation_5_seances_pct": -0.35,
-      "variation_20_seances_pct": 0.87,
-      "volume_relatif": 2.77,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.15,
-      "mouvement_5_seances_en_atr": -0.2,
-      "ecart_au_plus_haut_20_seances_pct": -0.67,
-      "deja_beaucoup_monte": false
-     },
-     "NTNX": {
-      "societe": "Nutanix, Inc. Class A Common Stock",
-      "famille": "inconnue",
-      "pourquoi_ici": "proche de son plus haut de 20 séances, avec du volume",
-      "priorite_examen": 45,
-      "variation_5_seances_pct": 4.75,
-      "variation_20_seances_pct": 12.39,
-      "volume_relatif": 1.64,
-      "volume_mesure_sur": "la séance en cours",
-      "mouvement_du_jour_en_atr": 0.27,
-      "mouvement_5_seances_en_atr": 0.69,
-      "ecart_au_plus_haut_20_seances_pct": 0.29,
-      "deja_beaucoup_monte": false
-     }
-    },
-    "actions_examinees": 1882,
-    "finalistes": 222,
-    "retenues": 24
-   },
-   "gestion_positions": {
-    "par": "claude",
-    "revue": [
-     {
-      "symbol": "BTC/USD",
-      "avis": "vendre",
-      "raison": "La condition de sortie fixée à l'entrée (« si 50 000 $ ne tient pas ») est remplie : cours à 49 211 $, à -4,2 % du plus haut de 24 h, sur fond de krach obligataire et d'adresses actives au plus bas depuis 2019. La position arrive à son échéance de 7 jours sans dynamique, et le desk ne se réunira pas"
-     },
-     {
-      "symbol": "SGOV",
-      "avis": "garder",
-      "raison": "Refuge monétaire stable et seul vrai quasi-cash du portefeuille, utile dans un marché nerveux. C'est le premier à vendre si le desk finance une idée du jour, le cash libre au-dessus du plancher de 15 % étant faible."
-     },
-     {
-      "symbol": "IEF",
-      "avis": "garder",
-      "raison": "Refuge gardé par défaut malgré une séance obligataire très mauvaise (-0,95 %) ; la ligne ne pèse que 14 % et reste loin de son stop. C'est le deuxième refuge à vendre après SGOV si le desk a besoin de cash, et à réexaminer si la débâcle obligataire se prolonge."
-     },
-     {
-      "symbol": "GLD",
-      "avis": "garder",
-      "raison": "Refuge gardé par défaut : l'or monte de 1,65 % aujourd'hui et joue son rôle de couverture face au risque géopolitique (Iran) et au stress obligataire. Ligne sous le plafond de 10 %."
-     },
-     {
-      "symbol": "SPY",
-      "avis": "garder",
-      "raison": "Refuge actions en gain de 2,8 %, gardé par défaut : un repli de 0,9 % en dernière séance de l'année ne justifie pas à lui seul de sortir de l'indice. Vendable après SGOV si une vraie idée demande du cash."
-     }
-    ],
-    "ventes": [
-     {
-      "symbol": "BTC/USD",
-      "avis": "vendre",
-      "raison": "La condition de sortie fixée à l'entrée (« si 50 000 $ ne tient pas ») est remplie : cours à 49 211 $, à -4,2 % du plus haut de 24 h, sur fond de krach obligataire et d'adresses actives au plus bas depuis 2019. La position arrive à son échéance de 7 jours sans dynamique, et le desk ne se réunira pas"
-     }
-    ],
-    "prolongations_demandees": []
+    "resume": "Réunion crypto hors séance. Achetables : PEPE/USD, BTC/USD, HYPE/USD.",
+    "snapshots": {},
+    "news": []
    },
    "analyse_claude": {
-    "these": "Dernière séance de l'année sous tension : SPY à -0,9 %, forte baisse des obligations (IEF -0,95 %), droits de douane sur le cuivre et frappes sur l'Iran à l'étude, avant trois jours sans Bourse. Aucun achat ne dépasse la confiance 5, donc je m'abstiens : les cuivres (SCCO, ERO, TECK) ont une cause identifiée mais toute leur hausse est dans le gap et ils refluent depuis l'ouverture, les hausses en séance (CHRW, OLN, WEN, BG) n'ont pas de cause connue, et les bonnes nouvelles (XEL, ABT, RTX, PLTR) sont accueillies par des cours en baisse. Je vends BTC et je garde les refuges ; le cash remonte vers 23 %, excédent assumé car SGOV, GLD et SPY sont à leurs plafonds et je ne veux pas rajouter d'IEF. À revoir lundi : TECK et ERO si le gap tient, RTX si le risque Iran se concrétise.",
+    "these": "Marché crypto en mode aversion au risque : BTC passe sous 50 000 $ puis 47 000 $ sur les frappes américaines en Iran, avec en toile de fond des sorties annuelles des ETF Bitcoin. La baisse est générale et d'origine macro-géopolitique, sans mauvaise nouvelle propre à PEPE ni à HYPE. Seul PEPE franchit le seuil de -10 % en 24 h qui donne un avantage statistique de rebond à 2-3 jours ; je le joue en petite taille et je conserve BTC sous son stop, sans renforcer.",
     "propositions": [
      {
-      "action": "vendre",
+      "action": "acheter",
+      "symbol": "PEPE/USD",
+      "poids_pct": 2.0,
+      "raison": "Chute de 10,3 % en 24 h, entraînée par le marché (BTC -5 %) et sans nouvelle propre à PEPE : c'est le cas de rebond des statistiques du mandat (+3,2 % en moyenne à 3 jours, 69 % de gagnants). Le risque est une escalade en Iran pendant le week-end, qui toucherait aussi BTC ; je limite donc à 2 % (poche totale environ 4,8 %), stop fixe à 12 %, et je revends dès la réunion de lundi ou mardi.",
+      "horizon_jours": 3,
+      "confiance": 6,
+      "categorie": "achat_de_repli"
+     },
+     {
+      "action": "garder",
       "symbol": "BTC/USD",
-      "poids_pct": 0.0,
-      "raison": "La condition de sortie posée à l'entrée (« si 50 000 $ ne tient pas ») est remplie : 49 200 $, à -4,2 % du plus haut de 24 h, avec des adresses actives au plus bas et l'échéance de 7 jours atteinte. Je ne veux pas la porter trois jours sans surveillance avec le risque Iran et la tension obligataire.",
-      "horizon_jours": 0,
-      "confiance": 7,
-      "categorie": "autre"
-     },
-     {
-      "action": "garder",
-      "symbol": "SGOV",
-      "poids_pct": 24.6,
-      "raison": "Quasi-cash au plafond de 25 %, première source de financement si une idée se confirme lundi.",
-      "horizon_jours": 7,
-      "confiance": 8,
-      "categorie": "autre"
-     },
-     {
-      "action": "garder",
-      "symbol": "SPY",
-      "poids_pct": 28.3,
-      "raison": "Refuge actions en gain de 2,8 %, stop loin à 683,83 $. Un repli de 0,9 % en séance de fin d'année ne suffit pas à sortir de l'indice, que nos sélections n'arrivent d'ailleurs pas à battre.",
-      "horizon_jours": 7,
-      "confiance": 6,
-      "categorie": "autre"
-     },
-     {
-      "action": "garder",
-      "symbol": "GLD",
-      "poids_pct": 9.6,
-      "raison": "L'or (+1,65 %) joue son rôle de couverture face au risque Iran et au stress obligataire pendant le long week-end.",
-      "horizon_jours": 7,
-      "confiance": 6,
-      "categorie": "autre"
-     },
-     {
-      "action": "garder",
-      "symbol": "IEF",
-      "poids_pct": 14.1,
-      "raison": "Je ne vends pas dans une chute de 0,95 % en séance de fin d'année, le stop est loin à 84,48 $. À couper lundi si la baisse obligataire se prolonge : la ligne ne protège pas quand actions et obligations baissent ensemble.",
-      "horizon_jours": 7,
+      "poids_pct": 2.8,
+      "raison": "À -7,2 %, la position reste au-dessus du stop fixe de 12 % (vers 44 300 $), qui borne la perte restante à environ 0,15 % du portefeuille. Vendre maintenant reviendrait à sortir au creux d'une purge géopolitique ; je ne renforce pas car BTC n'a pas d'avantage statistique de rebond (baisse inférieure à 10 %) et le flux des ETF est négatif. À réévaluer lundi : sortie si aucun rebond ne se dessine.",
+      "horizon_jours": 3,
       "confiance": 5,
       "categorie": "autre"
      }
     ],
-    "previsions": {
-     "EC": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 51,
-      "plus5_avant_stop": 48
-     },
-     "SCCO": {
-      "hausse_demain": 47,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 50
-     },
-     "RBRK": {
-      "hausse_demain": 48,
-      "hausse_7_seances": 47,
-      "plus5_avant_stop": 52
-     },
-     "XEL": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 53,
-      "plus5_avant_stop": 18
-     },
-     "ZIM": {
-      "hausse_demain": 52,
-      "hausse_7_seances": 55,
-      "plus5_avant_stop": 10
-     },
-     "CVLT": {
-      "hausse_demain": 48,
-      "hausse_7_seances": 48,
-      "plus5_avant_stop": 50
-     },
-     "ABT": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 52,
-      "plus5_avant_stop": 25
-     },
-     "BG": {
-      "hausse_demain": 48,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 30
-     },
-     "SGRY": {
-      "hausse_demain": 49,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 15
-     },
-     "PLTR": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 52,
-      "plus5_avant_stop": 45
-     },
-     "ERO": {
-      "hausse_demain": 47,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 52
-     },
-     "WEN": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 48
-     },
-     "RTX": {
-      "hausse_demain": 52,
-      "hausse_7_seances": 55,
-      "plus5_avant_stop": 25
-     },
-     "ADM": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 51,
-      "plus5_avant_stop": 27
-     },
-     "BWIN": {
-      "hausse_demain": 50,
-      "hausse_7_seances": 52,
-      "plus5_avant_stop": 4
-     },
-     "ADI": {
-      "hausse_demain": 49,
-      "hausse_7_seances": 51,
-      "plus5_avant_stop": 42
-     },
-     "OLN": {
-      "hausse_demain": 46,
-      "hausse_7_seances": 48,
-      "plus5_avant_stop": 52
-     },
-     "PLAY": {
-      "hausse_demain": 47,
-      "hausse_7_seances": 45,
-      "plus5_avant_stop": 52
-     },
-     "ELVN": {
-      "hausse_demain": 48,
-      "hausse_7_seances": 48,
-      "plus5_avant_stop": 47
-     },
-     "TECK": {
-      "hausse_demain": 48,
-      "hausse_7_seances": 51,
-      "plus5_avant_stop": 52
-     },
-     "CHRW": {
-      "hausse_demain": 49,
-      "hausse_7_seances": 52,
-      "plus5_avant_stop": 45
-     },
-     "CNK": {
-      "hausse_demain": 48,
-      "hausse_7_seances": 50,
-      "plus5_avant_stop": 40
-     },
-     "PEN": {
-      "hausse_demain": 51,
-      "hausse_7_seances": 53,
-      "plus5_avant_stop": 4
-     },
-     "NTNX": {
-      "hausse_demain": 51,
-      "hausse_7_seances": 53,
-      "plus5_avant_stop": 45
-     }
-    }
+    "previsions": {}
    },
    "decision_commune": {
-    "resume": "[Mode dégradé — une seule IA disponible, achats suspendus] Dernière séance de l'année sous tension : SPY à -0,9 %, forte baisse des obligations (IEF -0,95 %), droits de douane sur le cuivre et frappes sur l'Iran à l'étude, avant trois jours sans Bourse. Aucun achat ne dépasse la confiance 5, donc je m'abstiens : les cuivres (SCCO, ERO, TECK) ont une cause identifiée mais toute leur hausse est dans le gap et ils refluent depuis l'ouverture, les hausses en séance (CHRW, OLN, WEN, BG) n'ont pas de cause connue, et les bonnes nouvelles (XEL, ABT, RTX, PLTR) sont accueillies par des cours en baisse. Je vends BTC et je garde les refuges ; le cash remonte vers 23 %, excédent assumé car SGOV, GLD et SPY sont à leurs plafonds et je ne veux pas rajouter d'IEF. À revoir lundi : TECK et ERO si le gap tient, RTX si le risque Iran se concrétise.",
+    "resume": "Marché crypto en mode aversion au risque : BTC passe sous 50 000 $ puis 47 000 $ sur les frappes américaines en Iran, avec en toile de fond des sorties annuelles des ETF Bitcoin. La baisse est générale et d'origine macro-géopolitique, sans mauvaise nouvelle propre à PEPE ni à HYPE. Seul PEPE franchit le seuil de -10 % en 24 h qui donne un avantage statistique de rebond à 2-3 jours ; je le joue en petite taille et je conserve BTC sous son stop, sans renforcer.",
     "ordres": [
      {
-      "action": "vendre",
-      "symbol": "BTC/USD",
-      "poids_pct": 0.0,
-      "raison": "La condition de sortie posée à l'entrée (« si 50 000 $ ne tient pas ») est remplie : 49 200 $, à -4,2 % du plus haut de 24 h, avec des adresses actives au plus bas et l'échéance de 7 jours atteinte. Je ne veux pas la porter trois jours sans surveillance avec le risque Iran et la tension obligataire.",
-      "horizon_jours": 0,
-      "confiance": 7,
-      "categorie": "autre"
+      "action": "acheter",
+      "symbol": "PEPE/USD",
+      "poids_pct": 2.0,
+      "raison": "Chute de 10,3 % en 24 h, entraînée par le marché (BTC -5 %) et sans nouvelle propre à PEPE : c'est le cas de rebond des statistiques du mandat (+3,2 % en moyenne à 3 jours, 69 % de gagnants). Le risque est une escalade en Iran pendant le week-end, qui toucherait aussi BTC ; je limite donc à 2 % (poche totale environ 4,8 %), stop fixe à 12 %, et je revends dès la réunion de lundi ou mardi.",
+      "horizon_jours": 3,
+      "confiance": 6,
+      "categorie": "achat_de_repli"
      }
     ]
    },
    "risk_manager": {
     "par": null,
-    "verdict": "Risk manager indisponible — par prudence, aucun ordre n'est approuvé et aucune prolongation n'est accordée ce cycle.",
-    "approuves": [],
-    "prolongations_accordees": [],
-    "rejetes": [
+    "verdict": "Hors séance, Fable décide seul : seuls les garde-fous du code s'appliquent.",
+    "approuves": [
      {
-      "ordre": {
-       "action": "vendre",
-       "symbol": "BTC/USD",
-       "poids_pct": 0.0,
-       "raison": "La condition de sortie posée à l'entrée (« si 50 000 $ ne tient pas ») est remplie : 49 200 $, à -4,2 % du plus haut de 24 h, avec des adresses actives au plus bas et l'échéance de 7 jours atteinte. Je ne veux pas la porter trois jours sans surveillance avec le risque Iran et la tension obligataire.",
-       "horizon_jours": 0,
-       "confiance": 7,
-       "categorie": "autre"
-      },
-      "raison": "risk manager indisponible"
+      "action": "acheter",
+      "symbol": "PEPE/USD",
+      "poids_pct": 2.0,
+      "raison": "Chute de 10,3 % en 24 h, entraînée par le marché (BTC -5 %) et sans nouvelle propre à PEPE : c'est le cas de rebond des statistiques du mandat (+3,2 % en moyenne à 3 jours, 69 % de gagnants). Le risque est une escalade en Iran pendant le week-end, qui toucherait aussi BTC ; je limite donc à 2 % (poche totale environ 4,8 %), stop fixe à 12 %, et je revends dès la réunion de lundi ou mardi.",
+      "horizon_jours": 3,
+      "confiance": 6,
+      "categorie": "achat_de_repli"
      }
-    ]
-   },
-   "verification": {
-    "par": null,
-    "ok": false,
-    "problemes": [
-     "vérificateur indisponible — exécution bloquée par prudence"
     ],
-    "commentaire": ""
+    "rejetes": []
    },
-   "execution": []
+   "execution": [
+    {
+     "symbol": "PEPE/USD",
+     "action": "acheter",
+     "notional": 199.35,
+     "qty": 59153462.32179226,
+     "stop_bourse": 2.965e-06,
+     "statut": "exécuté",
+     "prix_execution": 3.37e-06
+    }
+   ]
   },
-  "modeles": {
-   "claude": "claude-fable-5-2",
-   "gpt": "gpt-6.3-astra"
-  },
+  "declencheur": "réunion d'urgence : PEPE/USD -10.3 % en 24 h (seuil crypto : 10 %), Bourse fermée",
+  "hors_seance": true,
   "univers": [
-   "EC",
-   "SCCO",
-   "RBRK",
-   "XEL",
-   "ZIM",
-   "CVLT",
-   "ABT",
-   "BG",
-   "SGRY",
-   "PLTR",
-   "ERO",
-   "WEN",
-   "RTX",
-   "ADM",
-   "BWIN",
-   "ADI",
-   "OLN",
-   "PLAY",
-   "ELVN",
-   "TECK",
-   "CHRW",
-   "CNK",
-   "PEN",
-   "NTNX",
+   "PEPE/USD",
    "BTC/USD",
-   "HYPE/USD",
-   "XTZ/USD",
-   "FIL/USD"
+   "HYPE/USD"
   ],
   "compte": {
    "cash": 2090.23,
-   "equity": 10208.42
+   "equity": 10190.98
   },
-  "mode_degrade": "Claude seul (l'autre IA est indisponible) — achats suspendus, ventes permises"
+  "decideur": "Fable seul (hors séance) : pas de débat ni de risk manager IA, garde-fous du code"
  }
 };
